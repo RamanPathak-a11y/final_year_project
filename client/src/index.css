@@ -1,24 +1,38 @@
 :root {
-  --bg: #f6f7f4;
+  /* Warm, minimal palette */
+  --bg: #faf9f5;
   --surface: #ffffff;
-  --text: #1c2321;
-  --muted: #55605b;
-  --line: #dde2dc;
-  --brand: #14532d;
-  --brand-ink: #ffffff;
-  --green: #166534;
-  --green-bg: #dcfce7;
-  --yellow: #854d0e;
-  --yellow-bg: #fef3c7;
-  --red: #991b1b;
-  --red-bg: #fee2e2;
-  --grey-bg: #eef0ed;
+  --sunken: #f3f1ea;
+  --text: #1f1e1b;
+  --muted: #6b6a63;
+  --faint: #9a988e;
+  --line: #e8e5da;
+  --line-strong: #d6d2c4;
+  --accent: #c96442;
+  --accent-hover: #b4552f;
+  --accent-soft: #f6e9e2;
+
+  /* Verdict colours: muted, always paired with an icon and a word */
+  --green: #2f6b3f;
+  --green-bg: #e8f1e9;
+  --yellow: #8a5a00;
+  --yellow-bg: #f8eed6;
+  --red: #a23b2a;
+  --red-bg: #f7e4df;
+  --grey-bg: #f0eee7;
+
+  --serif: ui-serif, 'Iowan Old Style', 'Source Serif Pro', Georgia, Cambria, 'Times New Roman', serif;
+  --sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+  --mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace;
+
   --radius: 12px;
-  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
-  line-height: 1.5;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.55;
   color: var(--text);
   background: var(--bg);
   -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
 }
 
 * {
@@ -33,7 +47,10 @@ body {
 h1,
 h2,
 h3 {
-  line-height: 1.25;
+  font-family: var(--serif);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
   margin: 0 0 0.4rem;
 }
 
@@ -45,14 +62,19 @@ textarea {
   color: inherit;
 }
 
+::selection {
+  background: var(--accent-soft);
+}
+
 :focus-visible {
-  outline: 3px solid #2563eb;
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
 code {
-  font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
-  font-size: 0.85em;
+  font-family: var(--mono);
+  font-size: 0.82em;
+  color: var(--muted);
 }
 
 .visually-hidden {

@@ -169,20 +169,44 @@ export default function App() {
   return (
     <div className="app">
       <header className="app-header">
-        <h1>Food Label Scanner</h1>
-        <p className="muted small">Check a packaged food against FSSAI rules. Photos stay on your phone unless you choose to send one.</p>
-        <ol className="steps" aria-label="Steps">
-          {[
-            ['photos', '1. Photos'],
-            ['review', '2. Check'],
-            ['result', '3. Result'],
-          ].map(([s, l]) => (
-            <li key={s} aria-current={step === s ? 'step' : undefined} className={step === s ? 'current' : ''}>
-              {l}
-            </li>
-          ))}
-        </ol>
+        <div className="brand">
+          <span className="logo" aria-hidden="true">
+            <i className="l-green" />
+            <i className="l-yellow" />
+            <i className="l-red" />
+          </span>
+          <div>
+            <h1>Food Label Scanner</h1>
+            <p className="tagline">Know what&apos;s inside, checked against FSSAI rules.</p>
+          </div>
+        </div>
+        <p className="privacy-pill">
+          <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" strokeWidth="1.8" />
+            <path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" fill="none" stroke="currentColor" strokeWidth="1.8" />
+          </svg>
+          Photos are read on your phone, not uploaded
+        </p>
       </header>
+
+      <ol className="steps" aria-label="Steps">
+        {[
+          ['photos', 'Photos'],
+          ['review', 'Check'],
+          ['result', 'Result'],
+        ].map(([s, l], i, all) => {
+          const at = all.findIndex(([k]) => k === step)
+          const state = i < at ? 'done' : i === at ? 'current' : 'todo'
+          return (
+            <li key={s} aria-current={state === 'current' ? 'step' : undefined} className={state}>
+              <span className="step-num" aria-hidden="true">
+                {state === 'done' ? '✓' : i + 1}
+              </span>
+              <span className="step-label">{l}</span>
+            </li>
+          )
+        })}
+      </ol>
 
       {metaError && (
         <p className="error" role="alert">

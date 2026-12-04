@@ -11,7 +11,12 @@ export default function PhotoCard({ kind, title, hint, placeholder, card, gemini
   return (
     <section className="card photo-card" aria-labelledby={`${id}-title`}>
       <div className="card-head">
-        <h2 id={`${id}-title`}>{title}</h2>
+        <h2 id={`${id}-title`}>
+          <span className={`card-icon icon-${kind}`} aria-hidden="true">
+            {kind === 'nutrition' ? '▤' : '≡'}
+          </span>
+          {title}
+        </h2>
         {card.source && (
           <span className={`source-tag source-${card.source}`}>
             {SOURCE_LABEL[card.source]}
@@ -22,9 +27,20 @@ export default function PhotoCard({ kind, title, hint, placeholder, card, gemini
       <p className="muted small">{hint}</p>
 
       <div className="photo-row">
-        <label className="btn secondary file-btn" htmlFor={`${id}-file`}>
-          {card.previewUrl ? 'Retake photo' : 'Take or choose photo'}
-        </label>
+        {card.previewUrl ? (
+          <label className="btn secondary file-btn" htmlFor={`${id}-file`}>
+            Retake photo
+          </label>
+        ) : (
+          <label className="dropzone" htmlFor={`${id}-file`}>
+            <svg className="cam" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 4.5 7.6 6.5H5A2.5 2.5 0 0 0 2.5 9v8.5A2.5 2.5 0 0 0 5 20h14a2.5 2.5 0 0 0 2.5-2.5V9A2.5 2.5 0 0 0 19 6.5h-2.6L15 4.5H9Z" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
+              <circle cx="12" cy="13" r="3.6" fill="none" stroke="currentColor" strokeWidth="1.6" />
+            </svg>
+            <span className="dz-title">Take or choose a photo</span>
+            <span className="dz-sub">Read on your phone, nothing is uploaded</span>
+          </label>
+        )}
         <input
           id={`${id}-file`}
           className="visually-hidden"
@@ -90,7 +106,7 @@ export default function PhotoCard({ kind, title, hint, placeholder, card, gemini
         <span>{card.previewUrl ? 'Text from the photo (check and correct it)' : 'Or type / paste the text'}</span>
         <textarea
           id={`${id}-text`}
-          rows={kind === 'nutrition' ? 8 : 6}
+          rows={card.text ? (kind === 'nutrition' ? 8 : 6) : 3}
           value={card.text}
           placeholder={placeholder}
           disabled={reading}
