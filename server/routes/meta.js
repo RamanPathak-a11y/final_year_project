@@ -55,6 +55,27 @@ function buildNutritionReference(thresholds) {
   };
 }
 
+// FSSAI category codes a composite food can be made of (for the optional "components" ticks).
+// Codes come from fssai_category_rules.json; names are taken from the limit rows where a clean one exists.
+function buildComponentOptions(data) {
+  const names = new Map();
+  for (const a of data.additives) {
+    for (const r of a.category_limits || []) {
+      const s = String(r.category || '');
+      const code = s.split(' ')[0];
+      const name = s.slice(code.length).trim();
+      if (code && name && !name.startsWith('(') && !names.has(code)) names.set(code, name.replace(/_/g, ' '));
+    }
+  }
+  const map = (data.rules && data.rules.project_category_to_fssai_category) || {};
+  return Object.entries(map)
+    .filter(([, codes]) => Array.isArray(codes))
+    .map(([group, codes]) => ({
+      group: group.replace(/_/g, ' '),
+      codes: codes.map((code) => ({ code, name: names.get(code) || null })),
+    }));
+}
+
 function metaRouter(engine) {
   const router = express.Router();
   const { data } = engine;
@@ -75,6 +96,12 @@ function metaRouter(engine) {
       notes: data.notes && data.notes.notes ? count(data.notes.notes) : 0,
     },
     nutritionReference: buildNutritionReference(data.thresholds),
+    componentOptions: buildComponentOptions(data),
+    // Whether the Gemini fallback is available, and whether the consent dialog must mention free-tier data use.
+    gemini: {
+      enabled: Boolean(process.env.GEMINI_API_KEY),
+      freeTier: process.env.GEMINI_TIER !== 'paid',
+    },
   };
   router.get('/', (_req, res) => res.json(body));
   return router;
