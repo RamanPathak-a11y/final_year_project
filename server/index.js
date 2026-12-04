@@ -9,6 +9,13 @@ const rateLimit = require('express-rate-limit');
 const { createEngine } = require('./lib/engine');
 const analyzeRouter = require('./routes/analyze');
 const metaRouter = require('./routes/meta');
+const extractRouter = require('./routes/extract');
+
+// Local development: read the repo-root .env when started directly (tests and Render don't use it).
+const envFile = path.join(__dirname, '..', '.env');
+if (require.main === module && fs.existsSync(envFile) && typeof process.loadEnvFile === 'function') {
+  process.loadEnvFile(envFile);
+}
 
 const isProd = process.env.NODE_ENV === 'production';
 
@@ -53,6 +60,7 @@ function createApp(options = {}) {
   app.get('/api/health', (_req, res) => res.json({ ok: true, status: 'up', dataVersion: engine.version }));
   app.use('/api/meta', metaRouter(engine));
   app.use('/api/analyze', analyzeLimiter, analyzeRouter(engine));
+  app.use('/api/extract', extractRouter(options.extract));
 
   app.use('/api', (_req, res) => res.status(404).json({ ok: false, error: 'Not found.' }));
 

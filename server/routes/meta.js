@@ -99,7 +99,7 @@ function metaRouter(engine) {
     componentOptions: buildComponentOptions(data),
     // Whether the Gemini fallback is available, and whether the consent dialog must mention free-tier data use.
     gemini: {
-      enabled: Boolean(process.env.GEMINI_API_KEY),
+      enabled: Boolean(process.env.GEMINI_API_KEY && process.env.GEMINI_MODEL),
       freeTier: process.env.GEMINI_TIER !== 'paid',
     },
   };
