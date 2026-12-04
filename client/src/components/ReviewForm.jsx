@@ -16,14 +16,18 @@ const BASIS = [
   ['unknown', 'not sure'],
 ]
 
-function sourceTag(card) {
+function SourceTag({ card }) {
   if (!card.source) return null
-  return (
-    <span className={`source-tag source-${card.source}`}>
-      {SOURCE_LABEL[card.source]}
-      {card.edited && card.source !== 'typed' ? ', edited' : ''}
-    </span>
-  )
+  const text = `${SOURCE_LABEL[card.source]}${card.edited && card.source !== 'typed' ? ', edited' : ''}`
+  if (card.source === 'gemini') {
+    return (
+      <span className="status xsmall c-yellow">
+        <span className="dot sm" aria-hidden="true" />
+        {text}
+      </span>
+    )
+  }
+  return <span className="xsmall faint">{text}</span>
 }
 
 // Step 2: nothing is analysed until the user has seen and, if needed, corrected these values.
@@ -37,22 +41,23 @@ export default function ReviewForm({ meta, review, cards, busy, onChange, onBack
     const has = review.componentCategories.includes(code)
     set({ componentCategories: has ? review.componentCategories.filter((c) => c !== code) : [...review.componentCategories, code] })
   }
-  const unitBasis = review.basis === 'per_100ml' ? '100 ml' : '100 g'
+  const canAnalyze = review.ingredientsText.trim() || Object.values(review.values).some((v) => v !== null)
 
   return (
     <form
-      className="card review"
+      className="review"
       onSubmit={(e) => {
         e.preventDefault()
         onAnalyze()
       }}
     >
-      <h2>Check before analysing</h2>
-      <p className="muted small">Compare these with your pack and fix anything that was misread. Empty boxes mean &quot;not declared&quot;.</p>
+      <h1 className="h-display">
+        Check before analysing. <span className="sub">Fix anything misread. Empty boxes mean not declared.</span>
+      </h1>
 
       <label className="field">
-        <span>Product type</span>
-        <select value={review.category} onChange={(e) => set({ category: e.target.value })}>
+        <span className="field-label quiet">Product type</span>
+        <select className="fld t" value={review.category} onChange={(e) => set({ category: e.target.value })}>
           {meta.categories.map((c) => (
             <option key={c} value={c}>
               {categoryLabel(c)}
@@ -61,26 +66,30 @@ export default function ReviewForm({ meta, review, cards, busy, onChange, onBack
         </select>
       </label>
 
-      <fieldset className="group">
-        <legend>
-          Ingredients {sourceTag(cards.ingredients)}
-        </legend>
+      <section className="review-sec">
+        <div className="sec-head">
+          <h2 className="h-section">Ingredients</h2>
+          <SourceTag card={cards.ingredients} />
+        </div>
         <textarea
+          className="fld t"
           aria-label="Ingredient list"
           rows={6}
           value={review.ingredientsText}
           onChange={(e) => set({ ingredientsText: e.target.value })}
-          placeholder="Refined Wheat Flour (Maida), Palm Oil, Salt, …"
+          placeholder="Refined Wheat Flour (Maida), Palm Oil, Salt"
         />
-      </fieldset>
+      </section>
 
-      <fieldset className="group">
-        <legend>
-          Nutrition {sourceTag(cards.nutrition)}
-        </legend>
-        <label className="field inline">
-          <span>Values are</span>
-          <select value={review.basis} onChange={(e) => set({ basis: e.target.value })}>
+      <section className="review-sec">
+        <div className="sec-head">
+          <h2 className="h-section">Nutrition</h2>
+          <SourceTag card={cards.nutrition} />
+        </div>
+        {cards.nutrition.source === 'gemini' && <p className="small muted">AI read text can contain mistakes. Please check it against your pack.</p>}
+        <label className="inline-field small muted">
+          Values are
+          <select className="fld t fld-sm" value={review.basis} onChange={(e) => set({ basis: e.target.value })}>
             {BASIS.map(([v, l]) => (
               <option key={v} value={v}>
                 {l}
@@ -89,65 +98,67 @@ export default function ReviewForm({ meta, review, cards, busy, onChange, onBack
           </select>
         </label>
         {review.basis === 'per_serving' && (
-          <p className="warn small">The cut-offs are per 100 g / 100 ml. If your pack prints a per 100 g column, use that instead.</p>
+          <p className="alert alert-warn">The cut-offs are per 100 g / 100 ml. If your pack prints a per 100 g column, use that instead.</p>
         )}
-        <div className="nutrient-grid">
+        <div className="num-rows">
           {FIELDS.map((f) => (
-            <label key={f.key} className="field">
-              <span>
-                {f.label} <small className="muted">({f.unit} per {unitBasis})</small>
+            <label key={f.key} className="num-row">
+              <span className="num-label">
+                {f.label} <span className="faint">({f.unit})</span>
               </span>
               <input
+                className="fld t num-input mono"
                 type="number"
                 inputMode="decimal"
                 min="0"
                 step="any"
                 value={review.values[f.key] ?? ''}
-                placeholder="not declared"
+                placeholder="—"
                 onChange={(e) => setValue(f.key, e.target.value)}
               />
             </label>
           ))}
-          <label className="field">
-            <span>
-              Serving size <small className="muted">(g or ml, optional)</small>
+          <label className="num-row">
+            <span className="num-label">
+              Serving size <span className="faint">(g)</span>
             </span>
             <input
+              className="fld t num-input mono"
               type="number"
               inputMode="decimal"
               min="0"
               step="any"
               value={review.servingSize ?? ''}
-              placeholder="e.g. 70"
+              placeholder="optional"
               onChange={(e) => set({ servingSize: e.target.value === '' ? null : Number(e.target.value) })}
             />
           </label>
         </div>
-        {review.salt_g !== null && review.salt_g !== undefined && (
-          <p className="small muted">The label printed salt ({review.salt_g} g); sodium above was worked out from it.</p>
-        )}
+        {review.salt_g !== null && review.salt_g !== undefined && <p className="xsmall faint">The label printed salt ({review.salt_g} g); sodium above was worked out from it.</p>}
         {review.warnings.length > 0 && (
-          <ul className="warn small">
+          <ul className="alert alert-warn warn-list">
             {review.warnings.map((w) => (
               <li key={w}>{w}</li>
             ))}
           </ul>
         )}
-      </fieldset>
+      </section>
 
       {meta.componentOptions && meta.componentOptions.length > 0 && (
-        <details className="group">
-          <summary>Made of other foods? (optional, for composite products such as pizza)</summary>
-          <p className="small muted">Tick the FSSAI categories of the components, so additives carried in by them are checked against the right rows.</p>
+        <details className="more">
+          <summary>
+            Made of other foods? <span className="faint">Optional</span>
+          </summary>
+          <p className="small muted">For composite products such as pizza: tick the FSSAI categories of the components, so additives carried in by them are checked against the right rows.</p>
           {meta.componentOptions.map((g) => (
             <div key={g.group} className="component-group">
-              <strong className="small">{g.group}</strong>
+              <span className="xsmall faint">{g.group}</span>
               <div className="chips">
                 {g.codes.map(({ code, name }) => (
-                  <label key={code} className="chip">
+                  <label key={code} className="chip t">
                     <input type="checkbox" checked={review.componentCategories.includes(code)} onChange={() => toggleComponent(code)} />
                     <span>
-                      {code}
+                      <span className="mono">{code}</span>
                       {name ? ` ${name}` : ''}
                     </span>
                   </label>
@@ -158,11 +169,11 @@ export default function ReviewForm({ meta, review, cards, busy, onChange, onBack
         </details>
       )}
 
-      <div className="actions">
-        <button type="button" className="btn ghost" onClick={onBack}>
-          Back to photos
+      <div className="btn-row">
+        <button type="button" className="bs t" onClick={onBack}>
+          Back
         </button>
-        <button type="submit" className="btn primary" disabled={busy || (!review.ingredientsText.trim() && !Object.values(review.values).some((v) => v !== null))}>
+        <button type="submit" className="bp t grow" disabled={busy || !canAnalyze}>
           {busy ? 'Analysing…' : 'Analyze'}
         </button>
       </div>

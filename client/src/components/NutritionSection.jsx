@@ -1,5 +1,5 @@
 import { buildNutritionRows } from '../lib/nutritionRows.js'
-import { COLOR_ICON, COLOR_WORD } from '../lib/labels.js'
+import { COLOR_WORD } from '../lib/labels.js'
 
 // Plain-language notes shown when a row is opened. Words only: every number is read from the data.
 const ABOUT = {
@@ -11,55 +11,59 @@ const ABOUT = {
   sodium_mg: 'Sodium mostly comes from salt. A label may print salt instead of sodium; the app converts it and says so.',
 }
 
-const VERDICT_CLASS = { High: 'red', Moderate: 'yellow', Low: 'green' }
+const VERDICT_CLASS = { High: 'c-red', Moderate: 'c-yellow', Low: 'c-green' }
+const BAR_CLASS = { High: 'bar-red', Moderate: 'bar-yellow', Low: 'bar-green' }
 
 export default function NutritionSection({ meta, category, values, servingSize, salt_g, result }) {
   const rows = buildNutritionRows({ meta, category, values, servingSize, result })
   const ref = meta.nutritionReference
   const nut = result.nutrition
   return (
-    <section className="card section" aria-labelledby="nutrition-title">
-      <h2 id="nutrition-title">
-        <span className={`dot dot-${nut.color}`} aria-hidden="true">
-          {COLOR_ICON[nut.color]}
-        </span>{' '}
-        Nutrition: {COLOR_WORD[nut.color]}
-      </h2>
-      <p className="small">
-        Two or more &quot;High&quot; results among added sugar, saturated fat and sodium make this section red; one makes it yellow. Trans fat
-        above its limit is red on its own. Energy never changes the colour.
+    <section className="res-sec" aria-labelledby="nutrition-title">
+      <div className="sec-head">
+        <h2 id="nutrition-title" className="h-section">
+          Nutrition
+        </h2>
+        <span className={`status c-${nut.color}`}>
+          <span className="dot sm" aria-hidden="true" />
+          {COLOR_WORD[nut.color]}
+        </span>
+      </div>
+      <p className="small muted">
+        Two or more &quot;High&quot; results among added sugar, saturated fat and sodium make this section red; one makes it yellow. Trans fat above its
+        limit is red on its own. Energy never changes the colour.
       </p>
-      <p className="small muted legend-line">
-        Limits are regulator reference values for an average adult, not personal medical advice. &quot;High&quot; cut-offs are provisional until
-        FSSAI finalises its rule.
+      <p className="xsmall faint">
+        Limits are regulator reference values for an average adult, not personal medical advice. &quot;High&quot; cut-offs are provisional until FSSAI
+        finalises its rule.
       </p>
 
-      <ul className="nutrient-rows">
+      <ul className="line-list">
         {rows.map((r) => (
-          <li key={r.key} className="nutrient-row">
+          <li key={r.key} className="nrow">
             <details>
               <summary>
-                <div className="nr-top">
-                  <span className="nr-name">{r.label}</span>
-                  <span className="nr-value">{r.valueText}</span>
-                  {r.verdict ? (
-                    <span className={`verdict-chip chip-${VERDICT_CLASS[r.verdict] || 'grey'}`}>{r.verdict}</span>
-                  ) : r.informationOnly ? (
-                    <span className="verdict-chip chip-grey">Information only</span>
-                  ) : null}
-                </div>
-                <div className={`nr-bar ${r.value === null ? 'greyed' : ''}`} aria-hidden="true">
-                  <div className="nr-fill" style={{ width: `${Math.min(100, r.share || 0)}%` }} />
-                </div>
-                <div className="nr-meta small">
+                <span className="nrow-top">
+                  <span className="nrow-name">{r.label}</span>
+                  <span className="mono">{r.valueText}</span>
+                  <span className={`nrow-verdict small ${r.verdict ? VERDICT_CLASS[r.verdict] || 'c-muted' : 'c-muted'}`}>
+                    {r.verdict || (r.informationOnly ? 'Info' : '')}
+                  </span>
+                </span>
+                {r.dailyRefText && (
+                  <span className={`bar ${r.value === null ? 'greyed' : ''}`} aria-hidden="true">
+                    <span className={`bar-fill ${r.verdict ? BAR_CLASS[r.verdict] || '' : 'bar-muted'}`} style={{ width: `${Math.min(100, r.share || 0)}%` }} />
+                  </span>
+                )}
+                <span className="nrow-meta xsmall faint">
                   {r.high && (
                     <span>
                       {r.high.text}
-                      {r.high.provisional && <em className="provisional"> (provisional)</em>}
+                      {r.high.provisional && <span className="c-yellow"> (provisional)</span>}
                     </span>
                   )}
                   {r.dailyRefText && (
-                    <span className={r.value === null ? 'muted' : ''}>
+                    <span>
                       {r.share !== null ? `${r.share}% of ` : ''}
                       {r.dailyRefText} {r.informationOnly ? 'daily reference' : 'daily limit (FSSAI reference)'}
                     </span>
@@ -75,19 +79,19 @@ export default function NutritionSection({ meta, category, values, servingSize, 
                       Salt on label: {salt_g} g (daily reference {ref.dailyReference.values.salt_g} g salt)
                     </span>
                   )}
-                </div>
-                {r.key === 'added_sugar_g' && r.guideline && (
-                  <div className="nr-meta small">
-                    <span>FSSAI daily reference: {r.dailyRefText}</span>
-                    <span>ICMR-NIN 2024 guidance: {r.guideline.value}</span>
-                  </div>
-                )}
+                  {r.key === 'added_sugar_g' && r.guideline && (
+                    <>
+                      <span>FSSAI daily reference: {r.dailyRefText}</span>
+                      <span>ICMR-NIN 2024 guidance: {r.guideline.value}</span>
+                    </>
+                  )}
+                </span>
               </summary>
-              <div className="nr-about small">
+              <div className="nrow-about small muted">
                 <p>{ABOUT[r.key]}</p>
                 {r.engineValueText && <p>Engine reading: {r.engineValueText}.</p>}
                 {r.guideline && r.key !== 'added_sugar_g' && <p>ICMR-NIN 2024: {r.guideline.value}</p>}
-                <p className="muted">
+                <p className="faint">
                   Daily reference source: {ref.dailyReference.source || 'FSSAI labelling regulation'}.
                   {r.high ? ` "High" cut-off: ${r.high.provisional ? 'provisional, reconstructed from the draft FSSAI HFSS proposal' : 'verified'}.` : ''}
                 </p>
@@ -98,7 +102,7 @@ export default function NutritionSection({ meta, category, values, servingSize, 
       </ul>
 
       {nut.notes && nut.notes.length > 0 && (
-        <ul className="small muted">
+        <ul className="notes xsmall faint">
           {nut.notes.map((n) => (
             <li key={n}>{n}</li>
           ))}

@@ -1,7 +1,8 @@
 // Low-confidence read -> consent prompt -> Gemini read only after "Send" -> text labelled "Read by Gemini".
 import { describe, it, expect, vi, beforeEach } from 'vitest'
-import { render, screen, waitFor } from '@testing-library/react'
+import { screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
+import { renderApp } from '../../test/renderApp.jsx'
 
 const readPhoto = vi.fn()
 vi.mock('../../lib/ocr.js', () => ({ readPhoto: (...a) => readPhoto(...a) }))
@@ -38,8 +39,7 @@ beforeEach(() => {
 })
 
 async function takeIngredientPhoto(user) {
-  const { default: App } = await import('../../App.jsx')
-  render(<App />)
+  renderApp('/scan')
   await waitFor(() => expect(globalThis.fetch).toHaveBeenCalled())
   const inputs = document.querySelectorAll('input[type="file"]')
   await user.upload(inputs[1], new File(['img'], 'label.jpg', { type: 'image/jpeg' }))

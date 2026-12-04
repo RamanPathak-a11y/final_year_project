@@ -1,8 +1,9 @@
 // End-to-end walkthrough of test A through the UI, with the real Express app behind fetch.
 import { describe, it, expect, vi, beforeAll, afterAll } from 'vitest'
-import { render, screen, within } from '@testing-library/react'
+import { screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { createRequire } from 'node:module'
+import { renderApp, fetchViaApp } from '../../test/renderApp.jsx'
 
 vi.mock('../../lib/ocr.js', () => ({ readPhoto: vi.fn() })) // no photos in this walkthrough
 
@@ -26,11 +27,7 @@ const realFetch = globalThis.fetch
 
 beforeAll(() => {
   app = createApp()
-  globalThis.fetch = async (url, opts = {}) => {
-    const path = String(url)
-    const res = opts.method === 'POST' ? await request(app).post(path).set('Content-Type', 'application/json').send(opts.body) : await request(app).get(path)
-    return { ok: res.status < 400, status: res.status, json: async () => res.body }
-  }
+  globalThis.fetch = fetchViaApp(request.agent(app))
   window.scrollTo = () => {}
 })
 afterAll(() => {
@@ -39,11 +36,10 @@ afterAll(() => {
 
 describe('UI walkthrough: test A', () => {
   it('reproduces the CLI verdict and reasons', async () => {
-    const { default: App } = await import('../../App.jsx')
     const user = userEvent.setup()
-    render(<App />)
+    renderApp('/scan')
 
-    const [nutritionBox, ingredientsBox] = await screen.findAllByLabelText(/Or type \/ paste the text/)
+    const [nutritionBox, ingredientsBox] = await screen.findAllByLabelText(/Or type the text/)
     await user.click(nutritionBox)
     await user.paste(NUTRITION_TEXT)
     await user.click(ingredientsBox)
@@ -74,7 +70,7 @@ describe('UI walkthrough: test A', () => {
 
     // Honest UI: confidence + provisional + footer + attribution
     expect(screen.getByText(/The "High" cut-offs are provisional/)).toBeInTheDocument()
-    expect(screen.getByText(/Informational only\. Based on FSSAI regulations as captured in dataset version/)).toBeInTheDocument()
+    expect(screen.getByText(/Informational only\. Based on FSSAI regulations as captured in the dataset \(version/)).toBeInTheDocument()
     expect(screen.getByText(/Contains information from Open Food Facts/)).toBeInTheDocument()
   })
 })

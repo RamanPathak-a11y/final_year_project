@@ -14,55 +14,59 @@ export default function AdditivesSection({ result }) {
     if (!groups.has(g)) groups.set(g, [])
     groups.get(g).push(item)
   }
+  const color = result.layers.additives
 
   return (
-    <section className="card section" aria-labelledby="additives-title">
-      <h2 id="additives-title">
-        <span className={`dot dot-${result.layers.additives}`} aria-hidden="true">
-          {COLOR_ICON[result.layers.additives]}
-        </span>{' '}
-        Additives: {COLOR_WORD[result.layers.additives]}
-      </h2>
-      {additives.items.length === 0 && <p className="muted">No additives were found in the ingredient list.</p>}
+    <section className="res-sec" aria-labelledby="additives-title">
+      <div className="sec-head">
+        <h2 id="additives-title" className="h-section">
+          Additives
+        </h2>
+        <span className={`status c-${color}`}>
+          <span className="dot sm" aria-hidden="true" />
+          {COLOR_WORD[color]}
+        </span>
+      </div>
+      {additives.items.length === 0 && <p className="small muted">No additives were found in the ingredient list.</p>}
 
       {[...groups.entries()].map(([group, items]) => (
-        <div key={group} className="additive-group">
-          <h3>{group}</h3>
-          <ul className="additive-list">
+        <div key={group} className="add-group">
+          <h3 className="add-group-name small muted">{group}</h3>
+          <ul className="line-list">
             {items.map((e, i) => (
-              <li key={`${e.code || e.label}-${i}`} className="additive">
-                <div className="add-top">
-                  <span className="ins">{e.code ? `INS ${e.code}` : 'No INS'}</span>
-                  <span className="add-name">{e.name || e.label}</span>
-                  <span className={`status-badge status-${e.layerColor}`}>
+              <li key={`${e.code || e.label}-${i}`} className="add-row">
+                <span className="add-top">
+                  <span className="add-ins mono xsmall faint">{e.code ? `INS ${e.code}` : 'No INS'}</span>
+                  <span className="add-name small">{e.name || e.label}</span>
+                  <span className={`add-status xsmall c-${e.layerColor}`}>
                     <span aria-hidden="true">{COLOR_ICON[e.layerColor]}</span> {ADDITIVE_STATUS[e.status] || pretty(e.status)}
                   </span>
-                </div>
-                <div className="small muted">
+                </span>
+                <span className="xsmall faint">
                   <code>{e.status}</code>
                   {e.limits && e.limits.length > 0 && <span> · Limit: {e.limits.join('; ')}</span>}
-                </div>
-                {e.detail && <p className="small">{e.detail}</p>}
-                {e.condition && <p className="small">Condition: {e.condition}</p>}
+                </span>
+                {e.detail && <span className="xsmall faint">{e.detail}</span>}
+                {e.condition && <span className="xsmall faint">Condition: {e.condition}</span>}
               </li>
             ))}
           </ul>
         </div>
       ))}
 
-      <details className="legend">
+      <details className="more">
         <summary>What do the yellow statuses mean?</summary>
-        <dl className="small">
+        <dl className="legend small">
           {STATUS_LEGEND.map(([code, text]) => (
             <div key={code}>
               <dt>
                 <code>{code}</code> ({ADDITIVE_STATUS[code]})
               </dt>
-              <dd>{text}</dd>
+              <dd className="muted">{text}</dd>
             </div>
           ))}
         </dl>
-        <p className="small muted">Labels don&apos;t print additive quantities, so limits are shown for information but not compared.</p>
+        <p className="xsmall faint">Labels don&apos;t print additive quantities, so limits are shown for information but not compared.</p>
       </details>
     </section>
   )

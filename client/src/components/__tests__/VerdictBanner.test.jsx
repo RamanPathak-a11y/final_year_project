@@ -16,9 +16,10 @@ describe('VerdictBanner', () => {
     const { container } = render(<VerdictBanner result={base} />)
     expect(screen.getByRole('heading', { name: /Overall verdict:\s*Red/ })).toBeInTheDocument()
     expect(container.querySelector('.verdict-red')).not.toBeNull()
-    expect(screen.getByText('Nutrition: Red', { exact: false })).toBeInTheDocument()
-    expect(screen.getByText('Additives: Yellow', { exact: false })).toBeInTheDocument()
-    expect(screen.getByText('Ingredients: Green', { exact: false })).toBeInTheDocument()
+    const layers = within(screen.getByRole('list', { name: 'Verdict per section' })).getAllByRole('listitem')
+    expect(layers[0]).toHaveTextContent('Nutrition✕ Red')
+    expect(layers[1]).toHaveTextContent('Additives! Yellow')
+    expect(layers[2]).toHaveTextContent('Ingredients✓ Green')
   })
 
   it('lists the engine reasons worst first, with their own text', () => {
