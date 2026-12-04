@@ -13,5 +13,7 @@ export default defineConfig({
     environment: 'jsdom',
     setupFiles: ['./src/test/setup.js'],
     include: ['src/**/*.test.{js,jsx}'],
+    // Auth tests hash real passwords (scrypt) and drive whole pages; give slow CI machines room.
+    testTimeout: 15000,
   },
 })
