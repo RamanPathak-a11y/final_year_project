@@ -76,7 +76,7 @@ function buildComponentOptions(data) {
     }));
 }
 
-function metaRouter(engine) {
+function metaRouter(engine, { accounts = false } = {}) {
   const router = express.Router();
   const { data } = engine;
   const categories = Object.keys(data.thresholds.categories);
@@ -97,6 +97,7 @@ function metaRouter(engine) {
     },
     nutritionReference: buildNutritionReference(data.thresholds),
     componentOptions: buildComponentOptions(data),
+    accounts: { enabled: accounts },
     // Whether the Gemini fallback is available, and whether the consent dialog must mention free-tier data use.
     gemini: {
       enabled: Boolean(process.env.GEMINI_API_KEY && process.env.GEMINI_MODEL),
