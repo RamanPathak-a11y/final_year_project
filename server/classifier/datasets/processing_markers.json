@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "version": "0.3-scaffold",
+    "basis": "NOVA classification concept (Monteiro et al.) adapted as a simple marker-count proxy - NOT an official Indian regulatory framework, cite as an academic/informational overlay in the report.",
+    "scoring_rule": "count distinct marker_categories present (via additive matches + ingredient category matches) -> 0-1 = minimally_processed, 2-4 = processed, 5+ = ultra_processed",
+    "last_updated": "2026-09-24"
+  },
+  "marker_categories": [
+    {"marker_category": "emulsifier_stabilizer", "linked_functional_classes": ["emulsifier", "thickener/stabilizer"], "example_items": ["lecithin", "guar gum", "CMC", "mono- and diglycerides"]},
+    {"marker_category": "acidity_regulator", "linked_functional_classes": ["acidity_regulator"], "example_items": ["citric acid", "sodium bicarbonate", "potassium carbonate"]},
+    {"marker_category": "preservative", "linked_functional_classes": ["preservative"], "example_items": ["sodium benzoate", "potassium sorbate", "sulphur dioxide"]},
+    {"marker_category": "artificial_colour", "linked_functional_classes": ["artificial_colour", "colour"], "example_items": ["tartrazine", "allura red", "sulphite ammonia caramel"]},
+    {"marker_category": "flavour_enhancer", "linked_functional_classes": ["flavour_enhancer"], "example_items": ["MSG", "disodium guanylate", "disodium inosinate"]},
+    {"marker_category": "artificial_sweetener", "linked_functional_classes": ["artificial_sweetener"], "example_items": ["aspartame", "sucralose", "acesulfame K"]},
+    {"marker_category": "protein_isolate", "linked_ingredient_categories": ["protein_isolate", "protein_additive"], "example_items": ["hydrolyzed protein", "soy protein isolate", "wheat gluten", "textured vegetable protein"]},
+    {"marker_category": "refined_carbohydrate_filler", "linked_ingredient_categories": ["refined_carbohydrate", "refined_carbohydrate/processing_aid"], "example_items": ["maida", "maltodextrin", "corn syrup"]},
+    {"marker_category": "modified_starch_processing_aid", "linked_ingredient_categories": ["processing_aid"], "example_items": ["modified starch", "hydroxypropyl distarch phosphate"]},
+    {"marker_category": "sequestrant_humectant", "linked_functional_classes": ["sequestrant/humectant"], "example_items": ["pentasodium triphosphate"]},
+    {"marker_category": "flour_treatment_agent", "linked_functional_classes": ["flour_treatment_agent"], "example_items": ["potassium bromate (also hard-flagged separately as prohibited)"]},
+    {"marker_category": "non_dairy_industrial_fat", "linked_ingredient_categories": ["refined_industrial_fat"], "example_items": ["palm oil", "hydrogenated vegetable oil", "non-dairy creamer", "cocoa butter substitute"]}
+  ],
+  "thresholds": {
+    "minimally_processed_max_markers": 1,
+    "processed_max_markers": 4,
+    "ultra_processed_min_markers": 5
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "_meta": {
+    "version": "0.3-confirmed",
+    "source": "FSSAI Appendix A (user-uploaded), Annexure-1, pages 323-338",
+    "purpose": "Tables 1-15 in Appendix A often list a GROUP NAME in capitals (e.g. 'SULFITES', 'PHOSPHATES') with a single combined limit instead of listing each INS code separately. This file resolves each group to its member INS codes, and gives the full text of referenced footnote 'Notes' (1-295) so a limit like '2,500 mg/kg (Note 211)' can be interpreted correctly.",
+    "status": "confirmed - directly transcribed from the uploaded PDF, not reconstructed",
+    "correction_log": [
+      "Notes 183, 157, 141 and 207 were corrected on this pass: earlier wording was not from the PDF. Rows that cite them in additives.json now carry the correct meaning."
+    ]
+  },
+  "additive_groups": {
+    "SULFITES": [
+      "220",
+      "221",
+      "222",
+      "223",
+      "224",
+      "225",
+      "227",
+      "228",
+      "539"
+    ],
+    "PHOSPHATES": [
+      "338",
+      "339(i)",
+      "339(ii)",
+      "339(iii)",
+      "340(i)",
+      "340(ii)",
+      "340(iii)",
+      "341(i)",
+      "341(ii)",
+      "341(iii)",
+      "342(i)",
+      "342(ii)",
+      "343(i)",
+      "343(ii)",
+      "343(iii)",
+      "450(i)",
+      "450(ii)",
+      "450(iii)",
+      "450(v)",
+      "450(vi)",
+      "450(vii)",
+      "450(ix)",
+      "451(i)",
+      "451(ii)",
+      "452(i)",
+      "452(ii)",
+      "452(iii)",
+      "452(iv)",
+      "452(v)"
+    ],
+    "RIBOFLAVINS": [
+      "101(i)",
+      "101(ii)",
+      "101(iii)"
+    ],
+    "ASCORBYL_ESTERS": [
+      "304",
+      "305"
+    ],
+    "BENZOATES": [
+      "210",
+      "211",
+      "212",
+      "213"
+    ],
+    "CAROTENOIDS": [
+      "160a(i)",
+      "160a(iii)",
+      "160e",
+      "160f"
+    ],
+    "CHLOROPHYLLS_AND_CHLOROPHYLLINS_COPPER_COMPLEXES": [
+      "141(i)",
+      "141(ii)"
+    ],
+    "HYDROXYBENZOATES_PARA": [
+      "214",
+      "218"
+    ],
+    "NITRITES": [
+      "249",
+      "250"
+    ],
+    "QUILLAIA_EXTRACTS": [
+      "999(i)",
+      "999(ii)"
+    ],
+    "SODIUM_ALUMINIUM_PHOSPHATES": [
+      "541(i)",
+      "541(ii)"
+    ],
+    "STEAROYL_LACTYLATES": [
+      "481(i)",
+      "482(i)"
+    ],
+    "THIODIPROPIONATES": [
+      "388",
+      "389"
+    ],
+    "TOCOPHEROLS": [
+      "307a",
+      "307b",
+      "307c"
+    ],
+    "SACCHARINS": [
+      "954(i)",
+      "954(ii)",
+      "954(iii)",
+      "954(iv)"
+    ],
+    "SORBATES": [
+      "200",
+      "201",
+      "202",
+      "203"
+    ],
+    "POLYSORBATES": [
+      "432",
+      "433",
+      "434",
+      "435",
+      "436"
+    ],
+    "POLYOXYETHYLENE_STEARATES": [
+      "430",
+      "431"
+    ],
+    "IRON_OXIDES": [
+      "172(i)",
+      "172(ii)",
+      "172(iii)"
+    ],
+    "FERROCYANIDES": [
+      "535",
+      "536",
+      "538"
+    ],
+    "TARTRATES": [
+      "334",
+      "335(ii)",
+      "337"
+    ],
+    "ETHYLENE_DIAMINE_TETRA_ACETATES": [
+      "385",
+      "386"
+    ],
+    "SORBITAN_ESTERS_OF_FATTY_ACIDS": [
+      "491",
+      "492",
+      "493",
+      "494",
+      "495"
+    ]
+  },
+  "notes_relevant_to_project": {
+    "note_10": "As ascorbyl stearate.",
+    "note_11": "On the flour basis.",
+    "note_13": "As benzoic acid.",
+    "note_15": "On the fat or oil basis.",
+    "note_33": "As phosphorus.",
+    "note_40": "Pentasodium triphosphate (INS 451(i)) only, to enhance the effectiveness of benzoates and sorbates.",
+    "note_42": "As sorbic acid.",
+    "note_44": "As residual SO2.",
+    "note_130": "Singly or in combination: BHA (320), BHT (321), TBHQ (319), and propyl gallate (310).",
+    "note_153": "For use in instant noodles only.",
+    "note_173": "Excluding instant noodles containing vegetables and eggs.",
+    "note_188": "If used in combination with aspartame-acesulfame salt (962), combined max use level (as acesulfame potassium) should not exceed this level.",
+    "note_191": "If used in combination with aspartame-acesulfame salt (962), combined max use level (as aspartame) should not exceed this level.",
+    "note_194": "For use in instant noodles conforming to the standard for instant noodles only.",
+    "note_195": "Singly or in combination: BHA (320), BHT (321) and TBHQ (319).",
+    "note_211": "For use in noodles only.",
+    "note_229": "For use as a flour treatment agent, raising agent or leavening agent only.",
+    "note_255": "Except for use in seasonings applied to foods in food category 15.1 (savory snacks) at 1,700 mg/kg - directly relevant to masala/tastemaker sachets.",
+    "note_256": "For use in noodles, gluten-free pasta and pasta intended for hypoproteic diets only.",
+    "note_91": "Singly or in combination: benzoates and sorbates.",
+    "note_123": "Except for use in beverages with pH greater than 3.5 at 1,000 mg/kg.",
+    "note_127": "On the served to the consumer basis.",
+    "note_207": "Except for use in soybean sauce intended for further processing at 50,000 mg/kg.",
+    "note_183": "Products conforming to the standard for chocolate and chocolate products may only use colours for surface decoration.",
+    "note_157": "Except for use in microsweets and breath freshening mints at 2,000 mg/kg.",
+    "note_141": "For use in white chocolate only.",
+    "note_3": "For use in surface treatment only.",
+    "note_12": "As a result of carryover from flavouring substances.",
+    "note_27": "As para-hydroxybenzoic acid.",
+    "note_38": "On the creaming mixture basis.",
+    "note_52": "Excluding chocolate milk.",
+    "note_70": "As the acid.",
+    "note_80": "Equivalent to 2 mg/dm2 surface application to a maximum depth of 5 mm.",
+    "note_181": "As anthocyanin.",
+    "note_196": "Singly or in combination: BHA (INS 320), BHT (INS 321) and propyl gallate (INS 310).",
+    "note_201": "For use in flavoured products only.",
+    "note_220": "For use in flavoured products heat treated after fermentation only.",
+    "note_223": "Except for use in products containing added fruits, vegetables, or meats at 3,000 mg/kg.",
+    "note_227": "For use in sterilized and UHT treated milks only.",
+    "note_234": "For use as a stabilizer or thickener only.",
+    "note_21": "As anhydrous calcium disodium ethylenediaminetetraacetate.",
+    "note_26": "As steviol equivalents.",
+    "note_56": "Excluding products where starch is present.",
+    "note_62": "As copper.",
+    "note_96": "On the dried weight basis of the high intensity sweetener.",
+    "note_100": "For use in crystalline products and sugar toppings only.",
+    "note_111": "Except for use in dried glucose syrup used in the manufacture of sugar confectionery at 150 mg/kg and glucose syrup used in the manufacture of sugar confectionery at 400 mg/kg.",
+    "note_159": "For use in pancake syrup and maple syrup only.",
+    "note_192": "For use in liquid products only.",
+    "note_213": "For use in liquid products containing high intensity sweeteners only.",
+    "note_217": "Except for use in toppings at 300 mg/kg.",
+    "note_258": "Excluding maple syrup.",
+    "note_71": "Calcium, potassium and sodium salts only.",
+    "note_75": "For use in milk powder for vending machines only.",
+    "note_7": "For use in coffee substitutes only.",
+    "note_18": "As added level; residue not detected in ready-to-eat food.",
+    "note_59": "For use as a packaging gas only.",
+    "note_90": "For use in milk-sucrose mixtures used in the finished product only.",
+    "note_108": "For use on coffee beans only.",
+    "note_142": "Excluding coffee and tea.",
+    "note_160": "For use in ready-to-drink products and pre-mixes for ready-to-drink products only.",
+    "note_176": "For use in canned liquid coffee only.",
+    "note_296": "Except for use in perilla in brine at 780 mg/kg.",
+    "note_300": "For use in salted squid only.",
+    "note_321": "For use in powdered mixes only.",
+    "note_6": "As aluminium.",
+    "note_340": "Except for products not conforming to the Codex standard for bouillons and consommes (CODEX STAN 117-1981) at 100 mg/kg.",
+    "note_2": "On the dry ingredient, dry weight, dry mix or concentrate basis.",
+    "note_4": "For use in decoration, stamping, marking or branding the product only.",
+    "note_16": "For use in glaze, coatings or decorations for fruit, vegetables, meat or fish only.",
+    "note_22": "For use in smoked fish products only.",
+    "note_32": "As residual NO2 ion.",
+    "note_37": "For non-standardized food and food conforming to the standard for quick frozen blocks of fish fillets, minced fish flesh and mixtures of fillets and minced fish flesh.",
+    "note_50": "For use in fish roe only.",
+    "note_61": "For use in minced fish only.",
+    "note_63": "For non-standardized food and breaded or batter coatings in food conforming to the standard for quick frozen fish sticks, fish portions and fish fillets (text truncated in extraction).",
+    "note_67": "Except for use in liquid egg whites at 8,800 mg/kg as phosphorus, and in liquid whole eggs at 14,700 mg/kg as phosphorus.",
+    "note_73": "Excluding whole fish.",
+    "note_81": "Equivalent to 1 mg/dm2 surface application to a maximum depth of 5 mm.",
+    "note_82": "Except for use in shrimp (Crangon crangon and Crangon vulgaris) at 6,000 mg/kg.",
+    "note_95": "For use in surimi and fish roe products only.",
+    "note_118": "Except for use in fresh, cured sausage at 1,000 mg/kg.",
+    "note_139": "For use in mollusks, crustaceans, and echinoderms only.",
+    "note_140": "Except for use in canned abalone (univalve hydrolyse) at 1,000 mg/kg.",
+    "note_144": "For use in sweet and sour products only.",
+    "note_162": "For use in dehydrated products and salami-type products only.",
+    "note_167": "For use in dehydrated products only.",
+    "note_177": "For non-standardized food and minced fish flesh and breaded or batter coatings conforming to the standard for quick frozen fish sticks, fish portions and fish fillets (text truncated in extraction).",
+    "note_180": "Singly or in combination: butylated hydroxyanisole (BHA, INS 320) and butylated hydroxytoluene (BHT, INS 321).",
+    "note_233": "As nisin.",
+    "note_241": "For use in surimi products only.",
+    "note_257": "For use in shrimps and prawns only.",
+    "note_266": "Excluding salted atlantic herring and sprat.",
+    "note_267": "Excluding products conforming to the standards for salted fish and dried salted fish of the gadidae family and others (text truncated in extraction).",
+    "note_286": "For use in products conforming to the standard for luncheon meat and the standard for cooked cured chopped meat.",
+    "note_288": "For use in products conforming to the standard for cooked cured ham and cooked cured pork shoulder.",
+    "note_290": "For use in products conforming to the standard for luncheon meat and cooked cured chopped meat at 15 mg/kg to replace loss of colour in product with binders only.",
+    "note_330": "Except for use in canned products.",
+    "note_302": "For use of specified sodium, potassium phosphates only (text truncated in extraction; read the PDF before quoting)."
+  },
+  "project_relevant_finding": {
+    "masala_tastemaker_sachets": "FSSAI category 12.2.2 'Seasonings' is the correct regulatory bucket for masala/tastemaker sachets bundled inside snack/noodle packs (e.g. the 'unnamed flavour enhancers' item that stayed correctly flagged 'unrecognized' in the project's original instant-noodles test). BENZOATES are capped at 1,000 mg/kg there; MSG/flavour-enhancer-specific seasoning limits were separately found at 1,700 mg/kg under note_255 applied to category 15.1 snacks (see additives.json entry for INS 621)."
+  },
+  "note_full_list_status": "Annexure-1 notes run to at least note 321 (pages 327-338 and the tail pages). Only the notes cited by rows in additives.json are copied here. If you add a row that cites another note, look it up in the PDF.",
+  "xs_notes": {
+    "XS89": "Excluding products conforming to the standard for luncheon meat.",
+    "XS96": "Excluding products conforming to the standard for cooked cured ham.",
+    "XS97": "Excluding products conforming to the standard for cooked cured pork shoulder.",
+    "XS98": "Excluding products conforming to the standard for cooked cured chopped meat.",
+    "source": "Appendix A tail pages (after the numbered notes)"
+  }
+}

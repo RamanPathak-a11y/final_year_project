@@ -1,0 +1,1294 @@
+{
+ "_meta": {
+  "source": "FSSAI Appendix A footnotes (your Appendix_A.pdf, pages 326-354), parsed with a script",
+  "numbered_notes": 303,
+  "coded_notes": 16,
+  "numbers_absent_from_pdf": [
+   17,
+   122,
+   161,
+   287
+  ],
+  "caution": "Text is machine-extracted and whitespace-normalised. A few notes may include trailing text from the next block; read the PDF before quoting. A note marked restrictive contains the word 'only', meaning the limit applies only in the stated case."
+ },
+ "notes": {
+  "note_1": {
+   "text": "As adipic acid.",
+   "restrictive": false
+  },
+  "note_2": {
+   "text": "On the dry ingredient, dry weight, dry mix or concentrate basis.",
+   "restrictive": false
+  },
+  "note_3": {
+   "text": "For use in surface treatment only.",
+   "restrictive": true
+  },
+  "note_4": {
+   "text": "For use in decoration, stamping, marking or branding the product only.",
+   "restrictive": true
+  },
+  "note_5": {
+   "text": "Excluding products conforming to the standard for jams, jellies and marmalades",
+   "restrictive": false
+  },
+  "note_6": {
+   "text": "As aluminium.",
+   "restrictive": false
+  },
+  "note_7": {
+   "text": "For use in coffee substitutes only.",
+   "restrictive": true
+  },
+  "note_8": {
+   "text": "As bixin.",
+   "restrictive": false
+  },
+  "note_9": {
+   "text": "Except for use in ready-to-drink coffee products at 10,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_10": {
+   "text": "As ascorbyl stearate.",
+   "restrictive": false
+  },
+  "note_11": {
+   "text": "On the flour basis.",
+   "restrictive": false
+  },
+  "note_12": {
+   "text": "As a result of carryover from flavouring substances.",
+   "restrictive": false
+  },
+  "note_13": {
+   "text": "As benzoic acid.",
+   "restrictive": false
+  },
+  "note_14": {
+   "text": "For use in hydrolysed protein liquid formula only.",
+   "restrictive": true
+  },
+  "note_15": {
+   "text": "On the fat or oil basis.",
+   "restrictive": false
+  },
+  "note_16": {
+   "text": "For use in glaze, coatings or decorations for fruit, vegetables, meat or fish only.",
+   "restrictive": true
+  },
+  "note_18": {
+   "text": "As added level; residue not detected in ready-to-eat food.",
+   "restrictive": false
+  },
+  "note_19": {
+   "text": "For use in cocoa fat only.",
+   "restrictive": true
+  },
+  "note_20": {
+   "text": "Singly or in combination with other stabilizers, thickeners and/or gums.",
+   "restrictive": false
+  },
+  "note_21": {
+   "text": "As anhydrous calcium disodium ethylenediaminetetraacetate.",
+   "restrictive": false
+  },
+  "note_22": {
+   "text": "For use in smoked fish products only.",
+   "restrictive": true
+  },
+  "note_23": {
+   "text": "As iron.",
+   "restrictive": false
+  },
+  "note_24": {
+   "text": "As anhydrous sodium ferrocyanide.",
+   "restrictive": false
+  },
+  "note_25": {
+   "text": "For use at GMP in full fat soy flour only.",
+   "restrictive": true
+  },
+  "note_26": {
+   "text": "As steviol equivalents.",
+   "restrictive": false
+  },
+  "note_27": {
+   "text": "As para-hydroxybenzoic acid.",
+   "restrictive": false
+  },
+  "note_28": {
+   "text": "Except for use in wheat flour conforming to the standard for wheat flour at 2,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_29": {
+   "text": "For non-standardized food only.",
+   "restrictive": true
+  },
+  "note_30": {
+   "text": "As residual NO ion. 3",
+   "restrictive": false
+  },
+  "note_31": {
+   "text": "On the mash used basis.",
+   "restrictive": false
+  },
+  "note_32": {
+   "text": "As residual NO ion. 2",
+   "restrictive": false
+  },
+  "note_33": {
+   "text": "As phosphorus.",
+   "restrictive": false
+  },
+  "note_34": {
+   "text": "On the anhydrous basis.",
+   "restrictive": false
+  },
+  "note_35": {
+   "text": "For use in cloudy juices only.",
+   "restrictive": true
+  },
+  "note_36": {
+   "text": "On the residual level basis.",
+   "restrictive": false
+  },
+  "note_37": {
+   "text": "For non-standardized food and food conforming to the standard for quick frozen blocks of fish fillets, minced fish flesh and mixtures of fillets and minced fish flesh.",
+   "restrictive": false
+  },
+  "note_38": {
+   "text": "On the creaming mixture basis.",
+   "restrictive": false
+  },
+  "note_39": {
+   "text": "For use in products containing butter or other fats and oils only.",
+   "restrictive": true
+  },
+  "note_40": {
+   "text": "Pentasodium triphosphate (INS 451(i)) only, to enhance the effectiveness of benzoates and sorbates.",
+   "restrictive": true
+  },
+  "note_41": {
+   "text": "For use in breading or batter coatings only.",
+   "restrictive": true
+  },
+  "note_42": {
+   "text": "As sorbic acid.",
+   "restrictive": false
+  },
+  "note_43": {
+   "text": "As tin.",
+   "restrictive": false
+  },
+  "note_44": {
+   "text": "As residual SO . 2",
+   "restrictive": false
+  },
+  "note_45": {
+   "text": "As tartaric acid.",
+   "restrictive": false
+  },
+  "note_46": {
+   "text": "As thiodipropionic acid.",
+   "restrictive": false
+  },
+  "note_47": {
+   "text": "On the dry egg yolk weight basis.",
+   "restrictive": false
+  },
+  "note_48": {
+   "text": "For use in olives only.",
+   "restrictive": true
+  },
+  "note_49": {
+   "text": "For use on citrus fruits only.",
+   "restrictive": true
+  },
+  "note_50": {
+   "text": "For use in fish roe only.",
+   "restrictive": true
+  },
+  "note_51": {
+   "text": "For use in herbs only.",
+   "restrictive": true
+  },
+  "note_52": {
+   "text": "Excluding chocolate milk.",
+   "restrictive": false
+  },
+  "note_53": {
+   "text": "For use in coatings only.",
+   "restrictive": true
+  },
+  "note_54": {
+   "text": "For use in cocktail cherries and candied cherries only.",
+   "restrictive": true
+  },
+  "note_55": {
+   "text": "Within the limits for sodium, calcium, and potassium specified in the standard for infant formulaand formula for special dietary purposes intended for infants: singly or in combination with other sodium, calcium, and/or potassium salts.",
+   "restrictive": false
+  },
+  "note_56": {
+   "text": "Excluding products where starch is present.",
+   "restrictive": false
+  },
+  "note_57": {
+   "text": "GMP is 1 part benzoyl peroxide and not more than 6 parts of the subject additive by weight.",
+   "restrictive": false
+  },
+  "note_58": {
+   "text": "As calcium.",
+   "restrictive": false
+  },
+  "note_59": {
+   "text": "For use as a packaging gas only.",
+   "restrictive": true
+  },
+  "note_60": {
+   "text": "Except for use as a carbonating agent: the CO in the finished wine 2 shall not exceed 39.2 mg/kg.",
+   "restrictive": false
+  },
+  "note_61": {
+   "text": "For use in minced fish only.",
+   "restrictive": true
+  },
+  "note_62": {
+   "text": "As copper.",
+   "restrictive": false
+  },
+  "note_63": {
+   "text": "For non-standardized food and breaded or batter coatings in food conforming to the standard for quick frozen fish sticks (fish fingers), fish portions and fish fillets – breaded or in batter",
+   "restrictive": false
+  },
+  "note_64": {
+   "text": "For use in dry beans only.",
+   "restrictive": true
+  },
+  "note_65": {
+   "text": "As a result of carryover from nutrient preparations.",
+   "restrictive": false
+  },
+  "note_66": {
+   "text": "As formaldehyde.",
+   "restrictive": false
+  },
+  "note_67": {
+   "text": "Except for use in liquid egg whites at 8,800 mg/kg as phosphorus, and in liquid whole eggs at 14,700 mg/kg as phosphorus.",
+   "restrictive": false
+  },
+  "note_68": {
+   "text": "For use in products with no added sugar only.",
+   "restrictive": true
+  },
+  "note_69": {
+   "text": "For use as a carbonating agent only.",
+   "restrictive": true
+  },
+  "note_70": {
+   "text": "As the acid.",
+   "restrictive": false
+  },
+  "note_71": {
+   "text": "Calcium, potassium and sodium salts only.",
+   "restrictive": true
+  },
+  "note_72": {
+   "text": "On the ready-to-eat basis.",
+   "restrictive": false
+  },
+  "note_73": {
+   "text": "Excluding whole fish.",
+   "restrictive": false
+  },
+  "note_74": {
+   "text": "Excluding liquid whey and whey products used as ingredients in infant formula.",
+   "restrictive": false
+  },
+  "note_75": {
+   "text": "For use in milk powder for vending machines only.",
+   "restrictive": true
+  },
+  "note_76": {
+   "text": "For use in potatoes only.",
+   "restrictive": true
+  },
+  "note_77": {
+   "text": "For special nutritional uses only.",
+   "restrictive": true
+  },
+  "note_78": {
+   "text": "Except for use in pickling and balsamic vinegars at 50,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_79": {
+   "text": "For use on nuts only.",
+   "restrictive": true
+  },
+  "note_80": {
+   "text": "Equivalent to 2 mg/dm2 surface application to a maximum depth of 5 mm.",
+   "restrictive": false
+  },
+  "note_81": {
+   "text": "Equivalent to 1 mg/dm2 surface application to a maximum depth of 5 mm.",
+   "restrictive": false
+  },
+  "note_82": {
+   "text": "Except for use in shrimp (Crangon crangon and Crangon vulgaris) at 6,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_83": {
+   "text": "L(+)-form only.",
+   "restrictive": true
+  },
+  "note_84": {
+   "text": "For use in products for infants over 1 year of age only.",
+   "restrictive": true
+  },
+  "note_85": {
+   "text": "Use level in sausage casings; residue in sausage prepared with such casings should not exceed 100 mg/kg.",
+   "restrictive": false
+  },
+  "note_86": {
+   "text": "For use in whipped dessert toppings other than cream only.",
+   "restrictive": true
+  },
+  "note_87": {
+   "text": "On the treatment level basis.",
+   "restrictive": false
+  },
+  "note_88": {
+   "text": "As a result of carryover from the ingredient.",
+   "restrictive": false
+  },
+  "note_89": {
+   "text": "For use in sandwich spreads only.",
+   "restrictive": true
+  },
+  "note_90": {
+   "text": "For use in milk-sucrose mixtures used in the finished product only.",
+   "restrictive": true
+  },
+  "note_91": {
+   "text": "Singly or in combination: benzoates and sorbates.",
+   "restrictive": false
+  },
+  "note_92": {
+   "text": "Excluding tomato-based sauces.",
+   "restrictive": false
+  },
+  "note_93": {
+   "text": "Excluding natural wine produced from Vitis vinifera grapes.",
+   "restrictive": false
+  },
+  "note_94": {
+   "text": "For use in loganiza (fresh, uncured sausage) only.",
+   "restrictive": true
+  },
+  "note_95": {
+   "text": "For use in surimi and fish roe products only.",
+   "restrictive": true
+  },
+  "note_96": {
+   "text": "On the dried weight basis of the high intensity sweetener.",
+   "restrictive": false
+  },
+  "note_97": {
+   "text": "On the final cocoa and chocolate product basis.",
+   "restrictive": false
+  },
+  "note_98": {
+   "text": "For use in dust control only.",
+   "restrictive": true
+  },
+  "note_99": {
+   "text": "For use in fish fillets and minced fish only.",
+   "restrictive": true
+  },
+  "note_100": {
+   "text": "For use in crystalline products and sugar toppings only.",
+   "restrictive": true
+  },
+  "note_101": {
+   "text": "When used in combination with other emulsifiers, total combined use level not to exceed 15,000 mg/kg as specified in the standard for chocolate and chocolate products.",
+   "restrictive": false
+  },
+  "note_102": {
+   "text": "For use in fat emulsions for baking purposes only.",
+   "restrictive": true
+  },
+  "note_103": {
+   "text": "Except for use in special white wines at 400 mg/kg.",
+   "restrictive": false
+  },
+  "note_104": {
+   "text": "Except for use in bread and yeast-leavened bakery products: maximum 5,000 mg/kg residue.",
+   "restrictive": false
+  },
+  "note_105": {
+   "text": "Except for use in dried gourd strips at 5,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_106": {
+   "text": "Except for use in Dijon mustard at 500 mg/kg.",
+   "restrictive": false
+  },
+  "note_107": {
+   "text": "Except for use of sodium ferrocyanide (INS 535) and potassium ferrocyanide (INS 536) in foodgrade dendridic salt at 29 mg/kg as anhydrous sodium ferrocyanide.",
+   "restrictive": false
+  },
+  "note_108": {
+   "text": "For use on coffee beans only.",
+   "restrictive": true
+  },
+  "note_109": {
+   "text": "Use level reported as 25 lbs/1,000 gal x (0.45 kg/lb) x (1 gal/3.75 L) x (1 L/kg) x (10E6 mg/kg) = 3,000 mg/kg",
+   "restrictive": false
+  },
+  "note_110": {
+   "text": "For use in frozen French fried potatoes only.",
+   "restrictive": true
+  },
+  "note_111": {
+   "text": "Except for use in dried glucose syrup used in the manufacture of sugar confectionery at 150 mg/kg and glucose syrup used in the manufacture of sugar confectionery at 400 mg/kg.",
+   "restrictive": false
+  },
+  "note_112": {
+   "text": "For use in grated cheese only.",
+   "restrictive": true
+  },
+  "note_113": {
+   "text": "As acesulfame potassium equivalents (the reported maximum level can be converted to an aspartame-acesulfame salt basis by dividing by 0.44). Combined use of aspartame-acesulfame salt with individual acesulfame potassium or aspartame should not exceed the individual maximum levels for acesulfame potassium or aspartame (the reported maximum level can be converted to aspartame equivalents by dividing by 0.68).",
+   "restrictive": false
+  },
+  "note_114": {
+   "text": "Excluding cocoa powder.",
+   "restrictive": false
+  },
+  "note_115": {
+   "text": "For use in pineapple juice only.",
+   "restrictive": true
+  },
+  "note_116": {
+   "text": "For use in doughs only.",
+   "restrictive": true
+  },
+  "note_117": {
+   "text": "Except for use in fresh, uncured sausage at 1,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_118": {
+   "text": "Except for use in fresh, cured sausage at 1,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_119": {
+   "text": "As aspartame equivalents (the reported maximum level can be converted to an aspartame acesulfame salt basis by dividing by 0.64). Combined use of aspartame-acesulfame salt with individual aspartame or acesulfame potassium should not exceed the individual maximum levels for aspartame or acesulfame potassium (the reported maximum level can be converted to acesulfame potassium equivalents by multiplying by 0.68).",
+   "restrictive": false
+  },
+  "note_120": {
+   "text": "Except for use in caviar at 2,500 mg/kg.",
+   "restrictive": false
+  },
+  "note_121": {
+   "text": "Except for use in fermented fish products at 1,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_123": {
+   "text": "Except for use in beverages with pH greater than 3.5 at 1,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_124": {
+   "text": "For use in products containing less than 7% ethanol only.",
+   "restrictive": true
+  },
+  "note_125": {
+   "text": "For use in a mixture with vegetable oil only, as a release agent for baking pans.",
+   "restrictive": true
+  },
+  "note_126": {
+   "text": "For use in releasing dough in dividing or baking only.",
+   "restrictive": true
+  },
+  "note_127": {
+   "text": "On the served to the consumer basis.",
+   "restrictive": false
+  },
+  "note_128": {
+   "text": "Tartaric acid (INS 334) only.",
+   "restrictive": true
+  },
+  "note_129": {
+   "text": "For use as an acidity regulator in grape juice only.",
+   "restrictive": true
+  },
+  "note_130": {
+   "text": "Singly or in combination: butylated hydroxyanisole (INS 320), butylated hydroxytoluene (INS 321), tertiary butylated hydroquinone (INS 319), and propyl gallate (INS 310).",
+   "restrictive": false
+  },
+  "note_131": {
+   "text": "For use as a flavour carrier only.",
+   "restrictive": true
+  },
+  "note_132": {
+   "text": "Except for use in semi-frozen beverages at 130 mg/kg on a dried basis.",
+   "restrictive": false
+  },
+  "note_133": {
+   "text": "Any combination of butylated hydroxyanisole (INS 320), butylated hydroxytoluene (INS 321), and propyl gallate (INS 310) at 200 mg/kg, provided that single use limits are not exceeded.",
+   "restrictive": false
+  },
+  "note_134": {
+   "text": "Except for use in cereal-based puddings at 500 mg/kg.",
+   "restrictive": false
+  },
+  "note_135": {
+   "text": "Except for use in dried apricots at 2,000 mg/kg, bleached raisins at 1,500 mg/kg, desiccated coconut at 200 mg/kg and coconut from which oil has been partially extracted at 50 mg/kg.",
+   "restrictive": false
+  },
+  "note_136": {
+   "text": "For use to prevent browning of certain light coloured vegetables only.",
+   "restrictive": true
+  },
+  "note_137": {
+   "text": "Except for use in frozen avocado at 300 mg/kg.",
+   "restrictive": false
+  },
+  "note_138": {
+   "text": "For use in energy-reduced products only.",
+   "restrictive": true
+  },
+  "note_139": {
+   "text": "For use in mollusks, crustaceans, and echinoderms only.",
+   "restrictive": true
+  },
+  "note_140": {
+   "text": "Except for use in canned abalone (univalve hydrolyse) at 1,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_141": {
+   "text": "For use in white chocolate only.",
+   "restrictive": true
+  },
+  "note_142": {
+   "text": "Excluding coffee and tea.",
+   "restrictive": false
+  },
+  "note_143": {
+   "text": "For use in fruit juice-based drinks and dry ginger ale only.",
+   "restrictive": true
+  },
+  "note_144": {
+   "text": "For use in sweet and sour products only.",
+   "restrictive": true
+  },
+  "note_145": {
+   "text": "For use in energy reduced or no added sugar products only.",
+   "restrictive": true
+  },
+  "note_146": {
+   "text": "Beta-carotene (synthetic) (INS 160a(i)) only.",
+   "restrictive": true
+  },
+  "note_147": {
+   "text": "Excluding whey powders for infant food.",
+   "restrictive": false
+  },
+  "note_148": {
+   "text": "Except for use in microsweets and breath freshening mints at 10,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_149": {
+   "text": "Except for use in fish roe at 100 mg/kg.",
+   "restrictive": false
+  },
+  "note_150": {
+   "text": "For use in soy-based formula only.",
+   "restrictive": true
+  },
+  "note_151": {
+   "text": "Except for use in hydrolysed protein and/or amino acid-based formula at 1,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_152": {
+   "text": "For use in frying only.",
+   "restrictive": true
+  },
+  "note_153": {
+   "text": "For use in instant noodles only.",
+   "restrictive": true
+  },
+  "note_154": {
+   "text": "For use in coconut milk only.",
+   "restrictive": true
+  },
+  "note_155": {
+   "text": "For use in frozen, sliced apples only.",
+   "restrictive": true
+  },
+  "note_156": {
+   "text": "Except for use in microsweets and breath freshening mints at 2,500 mg/kg.",
+   "restrictive": false
+  },
+  "note_157": {
+   "text": "Except for use in microsweets and breath freshening mints at 2,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_158": {
+   "text": "Except for use in microsweets and breath freshening mints at 1,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_159": {
+   "text": "For use in pancake syrup and maple syrup only.",
+   "restrictive": true
+  },
+  "note_160": {
+   "text": "For use in ready-to-drink products and pre-mixes for ready-to-drink products only.",
+   "restrictive": true
+  },
+  "note_162": {
+   "text": "For use in dehydrated products and salami-type products only.",
+   "restrictive": true
+  },
+  "note_163": {
+   "text": "Except for use in microsweets and breath freshening mints at 3,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_164": {
+   "text": "Except for use in microsweets and breath freshening mints at 30,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_165": {
+   "text": "For use in products for special nutritional use only.",
+   "restrictive": true
+  },
+  "note_166": {
+   "text": "For use in milk-based sandwich spreads only.",
+   "restrictive": true
+  },
+  "note_167": {
+   "text": "For use in dehydrated products only.",
+   "restrictive": true
+  },
+  "note_168": {
+   "text": "Quillaia extract type 1 (INS 999(i)) only.",
+   "restrictive": true
+  },
+  "note_169": {
+   "text": "For use in fat-based sandwich spreads only.",
+   "restrictive": true
+  },
+  "note_170": {
+   "text": "Excluding products conforming to the standard for fermented milks.",
+   "restrictive": false
+  },
+  "note_171": {
+   "text": "Excluding anhydrous milkfat.",
+   "restrictive": false
+  },
+  "note_172": {
+   "text": "Except for use in fruit sauces, fruit toppings, coconut cream, coconut milk and “fruit bars” at 50 mg/kg.",
+   "restrictive": false
+  },
+  "note_173": {
+   "text": "Excluding instant noodles containing vegetables and eggs.",
+   "restrictive": false
+  },
+  "note_174": {
+   "text": "Singly or in combination: sodium aluminosilicate (INS 554), calcium aluminium silicate (INS 556),and aluminium silicate (INS 559).",
+   "restrictive": false
+  },
+  "note_175": {
+   "text": "Except for use in jelly-type fruit-based desserts at 200 mg/kg.",
+   "restrictive": false
+  },
+  "note_176": {
+   "text": "For use in canned liquid coffee only.",
+   "restrictive": true
+  },
+  "note_177": {
+   "text": "For non-standardized food and minced fish flesh and breaded or batter coatings conforming to the standard for quick frozen fish sticks (fish fingers), fish portions and fish fillets –breaded or in batter .",
+   "restrictive": false
+  },
+  "note_178": {
+   "text": "As carminic acid.",
+   "restrictive": false
+  },
+  "note_179": {
+   "text": "For use in restoring the natural colour lost in processing only.",
+   "restrictive": true
+  },
+  "note_180": {
+   "text": "Singly or in combination: butylated hydroxyanisole (BHA, INS 320) and butylated hydroxytoluene (BHT, INS 321).",
+   "restrictive": false
+  },
+  "note_181": {
+   "text": "As anthocyanin.",
+   "restrictive": false
+  },
+  "note_182": {
+   "text": "Excluding coconut milk.",
+   "restrictive": false
+  },
+  "note_183": {
+   "text": "Products conforming to the standard for chocolate and chocolate products may only use colours for surface decoration.",
+   "restrictive": true
+  },
+  "note_184": {
+   "text": "For use in nutrient coated rice grain premixes only.",
+   "restrictive": true
+  },
+  "note_185": {
+   "text": "As norbixin.",
+   "restrictive": false
+  },
+  "note_186": {
+   "text": "For use in flours with additives only.",
+   "restrictive": true
+  },
+  "note_187": {
+   "text": "Ascorbyl palmitate (INS 304) only.",
+   "restrictive": true
+  },
+  "note_188": {
+   "text": "If used in combination with aspartame-acesulfame salt (INS 962), the combined maximum use level, expressed as acesulfame potassium, should not exceed this level.",
+   "restrictive": false
+  },
+  "note_189": {
+   "text": "Excluding rolled oats.",
+   "restrictive": false
+  },
+  "note_190": {
+   "text": "Except for use in fermented milk drinks at 500 mg/kg.",
+   "restrictive": false
+  },
+  "note_191": {
+   "text": "If used in combination with aspartame-acesulfame salt (INS 962), the combined maximum use level, expressed as aspartame, should not exceed this level.",
+   "restrictive": false
+  },
+  "note_192": {
+   "text": "For use in liquid products only.",
+   "restrictive": true
+  },
+  "note_193": {
+   "text": "For use in crustacean and fish pastes only.",
+   "restrictive": true
+  },
+  "note_194": {
+   "text": "For use in instant noodles conforming to the standard for instant noodles only.",
+   "restrictive": true
+  },
+  "note_195": {
+   "text": "Singly or in combination: butylated hydroxyanisole (BHA, INS 320), butylated hydroxytoluene (BHT, INS 321) and tertiary butylhydroquinone (TBHQ, INS 319).",
+   "restrictive": false
+  },
+  "note_196": {
+   "text": "Singly or in combination: butylated hydroxyanisole (BHA, INS 320), butylated hydroxytoluene (BHT, INS 321) and ropyl gallate (INS 310).",
+   "restrictive": false
+  },
+  "note_197": {
+   "text": "Singly or in combination: butylated hydroxytoluene (BHT, INS 321) and propyl gallate (INS 310).",
+   "restrictive": false
+  },
+  "note_198": {
+   "text": "For use in solid products (e.g., energy, meal replacement or fortified bars) only.",
+   "restrictive": true
+  },
+  "note_199": {
+   "text": "Except for use in microsweets and breath freshening mints at 6,000 mg/kg as steviol equivalents.",
+   "restrictive": false
+  },
+  "note_200": {
+   "text": "Except for use in ham of pork loin (cured and non-heat-treated) at 120 mg/kg as steviol equivalents",
+   "restrictive": false
+  },
+  "note_201": {
+   "text": "For use in flavoured products only.",
+   "restrictive": true
+  },
+  "note_202": {
+   "text": "For use in brine used in the production of sausage only.",
+   "restrictive": true
+  },
+  "note_203": {
+   "text": "For use in chewable supplements only.",
+   "restrictive": true
+  },
+  "note_204": {
+   "text": "Except for use in longan and lichee at 50 mg/kg.",
+   "restrictive": false
+  },
+  "note_205": {
+   "text": "Except for use to prevent browning of certain light colored vegetables at 50 mg/kg.",
+   "restrictive": false
+  },
+  "note_206": {
+   "text": "Except for use as a bleaching agent in products conforming to the standard for aqueous coconut products at 30 mg/kg.",
+   "restrictive": false
+  },
+  "note_207": {
+   "text": "Except for use in soybean sauce intended for further processing at 50,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_208": {
+   "text": "For use in dried and dehydrated products only.",
+   "restrictive": true
+  },
+  "note_209": {
+   "text": "Excluding products conforming to the standard for blend of skimmed milk and vegetable fat in powdered form.",
+   "restrictive": false
+  },
+  "note_210": {
+   "text": "For non-standardized food and fish filets and minced fish flesh conforming to the standard for quick frozen fish sticks (fish fingers), fish portions and fish fillets – breaded or in batter.",
+   "restrictive": false
+  },
+  "note_211": {
+   "text": "For use in noodles only.",
+   "restrictive": true
+  },
+  "note_212": {
+   "text": "Except for use in products conforming to the standard for bouillon and consommés at 3,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_213": {
+   "text": "For use in liquid products containing high intensity sweeteners only.",
+   "restrictive": true
+  },
+  "note_214": {
+   "text": "Excluding products conforming to the standard for dairy fat spreads.",
+   "restrictive": false
+  },
+  "note_215": {
+   "text": "Excluding products conforming to the standard for fat spreads and blended spreads.",
+   "restrictive": false
+  },
+  "note_216": {
+   "text": "For use in maize-based products only.",
+   "restrictive": true
+  },
+  "note_217": {
+   "text": "Except for use in toppings at 300 mg/kg.",
+   "restrictive": false
+  },
+  "note_218": {
+   "text": "Only hydrolyse can be used as preservatives and antioxidants in the products covered by the standard for desiccated coconut.",
+   "restrictive": true
+  },
+  "note_219": {
+   "text": "Except for use in non-alcoholic aniseed-based, coconut-based, and almond-based drinks at 5,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_220": {
+   "text": "For use in flavoured products heat treated after fermentation only.",
+   "restrictive": true
+  },
+  "note_221": {
+   "text": "For use in potato dough and pre-fried potato slices only.",
+   "restrictive": true
+  },
+  "note_222": {
+   "text": "For use in collagen-based casings with a water activity greater than 0.6 only.",
+   "restrictive": true
+  },
+  "note_223": {
+   "text": "Except for use in products containing added fruits, vegetables, or meats at 3,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_224": {
+   "text": "Excluding aromatized beer.",
+   "restrictive": false
+  },
+  "note_225": {
+   "text": "Except for use in self-raising flour at 12,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_226": {
+   "text": "Except for use as a meat tenderizer at 35,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_227": {
+   "text": "For use in sterilized and UHT treated milks only.",
+   "restrictive": true
+  },
+  "note_228": {
+   "text": "Except for use to stabilize higher protein liquid whey used for further processing into whey protein concentrates at 1,320 mg/kg.",
+   "restrictive": false
+  },
+  "note_229": {
+   "text": "For use as a flour treatment agent, raising agent or leavening agent only.",
+   "restrictive": true
+  },
+  "note_230": {
+   "text": "For use as an acidity regulator only.",
+   "restrictive": true
+  },
+  "note_231": {
+   "text": "For use in flavoured fermented milks and flavoured fermented milks heat treated after fermentation only.",
+   "restrictive": true
+  },
+  "note_232": {
+   "text": "For use in vegetable fats conforming to the standard for edible fats and oils not covered by individual standards only.",
+   "restrictive": true
+  },
+  "note_233": {
+   "text": "As nisin.",
+   "restrictive": false
+  },
+  "note_234": {
+   "text": "For use as a stabilizer or thickener only.",
+   "restrictive": true
+  },
+  "note_235": {
+   "text": "For use in reconstituted and recombined products only.",
+   "restrictive": true
+  },
+  "note_236": {
+   "text": "Excluding products conforming to the standard for cream and prepared creams (reconstituted cream, recombined cream, prepackaged liquid cream).",
+   "restrictive": false
+  },
+  "note_237": {
+   "text": "Excluding products conforming to the standard for processed cereal- based foods for infants and young children",
+   "restrictive": false
+  },
+  "note_238": {
+   "text": "Except for use in products corresponding to the standard for processed cereal-based foods for infants and young children) at GMP.",
+   "restrictive": false
+  },
+  "note_239": {
+   "text": "Excluding products conforming to the standard for canned baby foods.",
+   "restrictive": false
+  },
+  "note_240": {
+   "text": "The use level is within the limit for sodium listed in the standard for canned baby foods",
+   "restrictive": false
+  },
+  "note_241": {
+   "text": "For use in surimi products only.",
+   "restrictive": true
+  },
+  "note_242": {
+   "text": "For use as an antioxidant only.",
+   "restrictive": true
+  },
+  "note_243": {
+   "text": "For use in products conforming to the standard for processed cereal- based foods for infants and young children only, as a raising agent.",
+   "restrictive": true
+  },
+  "note_244": {
+   "text": "For use in biscuit dough only.",
+   "restrictive": true
+  },
+  "note_245": {
+   "text": "For use in pickled vegetables only.",
+   "restrictive": true
+  },
+  "note_246": {
+   "text": "Singly or in combination: aluminium ammonium hydrolys (INS 523) and sodium aluminium phosphates (acidic and basic; (INS 541(i),(ii)).",
+   "restrictive": false
+  },
+  "note_247": {
+   "text": "For use in kuzukiri and harusame (starch based products) only.",
+   "restrictive": true
+  },
+  "note_248": {
+   "text": "For use as a raising agent only.",
+   "restrictive": true
+  },
+  "note_249": {
+   "text": "For use as a raising agent in mixes for steamed breads and buns only.",
+   "restrictive": true
+  },
+  "note_250": {
+   "text": "For use in boiled mollusks and tsukudani only.",
+   "restrictive": true
+  },
+  "note_251": {
+   "text": "For use in processed hydrolys cheese only.",
+   "restrictive": true
+  },
+  "note_252": {
+   "text": "For use in self-rising flour and self-rising corn meal only.",
+   "restrictive": true
+  },
+  "note_253": {
+   "text": "For use in dry mix hot chocolate only.",
+   "restrictive": true
+  },
+  "note_254": {
+   "text": "For use in salt applied to dry salted cheeses during manufacturing only.",
+   "restrictive": true
+  },
+  "note_255": {
+   "text": "Except for use in seasonings applied to foods in food category 15.1 at 1,700 mg/kg.",
+   "restrictive": false
+  },
+  "note_256": {
+   "text": "For use in noodles, gluten-free pasta and pasta intended for hypoproteic diets only.",
+   "restrictive": true
+  },
+  "note_257": {
+   "text": "For use in shrimps and prawns only.",
+   "restrictive": true
+  },
+  "note_258": {
+   "text": "Excluding maple syrup.",
+   "restrictive": false
+  },
+  "note_259": {
+   "text": "Singly or in combination: sodium aluminosilicate (INS 554) and calcium aluminium silicate (INS 556).",
+   "restrictive": false
+  },
+  "note_260": {
+   "text": "For use in powdered beverage whiteners only.",
+   "restrictive": true
+  },
+  "note_261": {
+   "text": "For use in heat-treated buttermilk only.",
+   "restrictive": true
+  },
+  "note_262": {
+   "text": "For use in edible fungi and fungus products only.",
+   "restrictive": true
+  },
+  "note_263": {
+   "text": "Except for use in pickled fungi at 20,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_264": {
+   "text": "Except for use in sterilized fungi at 5,000 mg/kg: citric acid (INS 330) and lactic acid (INS 270),singly or in combination.",
+   "restrictive": false
+  },
+  "note_265": {
+   "text": "For use in quick frozen French fried potatoes only, as a sequestrant.",
+   "restrictive": true
+  },
+  "note_266": {
+   "text": "Excluding salted atlantic herring and sprat.",
+   "restrictive": false
+  },
+  "note_267": {
+   "text": "Excluding products conforming to the standard for salted fish and dried salted fish of the gadidae family of fishes , the standard for dried shark fins, the standard for crackers from marine and freshwater fish, crustaceans and molluscan shellfish , and the standard for boiled dried salted anchovies.",
+   "restrictive": false
+  },
+  "note_268": {
+   "text": "Singly or in combination: ins 471, 472a, 472b and 472c in products conforming to the standard forprocessed cereal-based foods for infants and young children.",
+   "restrictive": false
+  },
+  "note_269": {
+   "text": "Singly or in combination with other modified starches used as thickeners in products conforming to the standard for processed cereal-based foods for infants and young children.",
+   "restrictive": false
+  },
+  "note_270": {
+   "text": "For use at 60,000 mg/kg, singly or in combination with other starch thickeners in products conforming to the standard for canned baby foods.",
+   "restrictive": false
+  },
+  "note_271": {
+   "text": "For use in products conforming to the standard for canned baby foods.",
+   "restrictive": false
+  },
+  "note_272": {
+   "text": "Singly or in combination: ins 410, 412, 414, 415 and 440 at 20,000 mg/kg in gluten-free cereal based foods, and 10,000 mg/kg in other products conforming to the standard for processed cereal- based foods for infants and young children .",
+   "restrictive": false
+  },
+  "note_273": {
+   "text": "Singly or in combination: ins 410, 412, 414, 415 and 440 except for use at 20,000 mg/kg in glutenfree cereal based foods in products conforming to the standard for processed cereal-based foods for infants and young children .",
+   "restrictive": false
+  },
+  "note_274": {
+   "text": "For use at 15,000 mg/kg in products conforming to the standard for processed cereal-based foods for infants and young children.",
+   "restrictive": false
+  },
+  "note_275": {
+   "text": "For use at 1,500 mg/kg in products conforming to the standard for canned baby foods.",
+   "restrictive": false
+  },
+  "note_276": {
+   "text": "Singly or in combination with other modified starches used as thickeners in products conforming to the standard for canned baby foods.",
+   "restrictive": false
+  },
+  "note_277": {
+   "text": "Excluding virgin and cold pressed oils and products conforming to the standard for olive oils and olive pomace oils.",
+   "restrictive": false
+  },
+  "note_278": {
+   "text": "For use in whipped cream and cream packed under pressure only.",
+   "restrictive": true
+  },
+  "note_279": {
+   "text": "Except for products conforming to the standard for edible fungi and fungus products.",
+   "restrictive": false
+  },
+  "note_280": {
+   "text": "For use in pickled radish only.",
+   "restrictive": true
+  },
+  "note_281": {
+   "text": "For use in fresh minced meat which contains other ingredients apart from comminuted meat only.",
+   "restrictive": true
+  },
+  "note_282": {
+   "text": "Only non-amidated pectins may be used in the standard for canned baby foods",
+   "restrictive": true
+  },
+  "note_283": {
+   "text": "For use in canned fruit-based baby foods conforming to the standard for canned baby foods only.",
+   "restrictive": true
+  },
+  "note_284": {
+   "text": "Singly or in combination: INS 1412, 1413, 1414 and 1440 in products conforming to the standard for infant formula and formulas for special medical purposes intended for infants.",
+   "restrictive": false
+  },
+  "note_285": {
+   "text": "Singly or in combination: INS 1412, 1413, 1414 and 1422 in products conforming to the standardfor follow-up formula.",
+   "restrictive": false
+  },
+  "note_286": {
+   "text": "For use in products conforming to the standard for luncheon meat andthe standard for cooked cured chopped meat.",
+   "restrictive": false
+  },
+  "note_288": {
+   "text": "For use in products conforming to the standard for cooked cured ham and cooked cured pork shoulder.",
+   "restrictive": false
+  },
+  "note_289": {
+   "text": "For use of sodium dihydrogen phosphate (INS 339(i)), disodium hydrogen phosphate (INS 339(ii)),trisodium phosphate (INS 339(iii)), potassium dihydrogen phosphate (INS 340(i)), dipotassium hydrogen phosphate (INS 340(ii)), tripotassium phosphate (INS 340(iii)), calcium dihydrogen phosphate (INS 341(i)), calcium hydrogen phosphate (INS 341(ii)), tricalcium phosphate (INS 341(iii), disodium diphosphate (INS 450(i)), trisodium diphosphate (INS 450(ii)), tetrasodium diphosphate (INS 450(iii)), tetrapotassium diphosphate (INS 450(v)), calcium dihydrogen diphosphate (INS 450(vii)), pentasodium triphosphate (INS 451(i)), pentapotassium triphosphate (INS 451(ii)), sodium polyphosphate (INS 452(i)), potassium polyphosphate (INS 452(ii)), sodium calcium polyphosphate (INS 452(iii)), calcium polyphosphate (INS 452(iv)), ammonium polyphosphate (INS 452(v)), and bone phosphate (INS 542) as humectants in products conforming to the standard for cooked cured ham and cooked cured pork shoulder . The total amount of phosphates (naturally present and added) shall not exceed 3,520 mg/kg as phosphorus.",
+   "restrictive": false
+  },
+  "note_290": {
+   "text": "For use in products conforming to the standard for luncheon meat and cooked cured chopped meat at 15 mg/kg to replace loss of colour in product with binders only.",
+   "restrictive": true
+  },
+  "note_291": {
+   "text": "Except for use of beta-apo-8’-carotenal (INS 160e) and beta-apo-8’- carotenoic acid, methyl or ethyl ester (INS 160f) at 35 mg/kg.",
+   "restrictive": false
+  },
+  "note_292": {
+   "text": "Except for use in hydrolysed protein and/or amino acid-based formula at 25,000 mg/kg.",
+   "restrictive": false
+  },
+  "note_293": {
+   "text": "On the saponin basis.",
+   "restrictive": false
+  },
+  "note_294": {
+   "text": "Except for use in liquid products at 600 mg/kg as steviol equivalents.",
+   "restrictive": false
+  },
+  "note_295": {
+   "text": "For use in products conforming to the standard for canned baby foods only, as an acidity regulator.",
+   "restrictive": true
+  },
+  "note_296": {
+   "text": "Except for use in perilla in brine at 780 mg/kg.",
+   "restrictive": false
+  },
+  "note_297": {
+   "text": "The level in the ready-to-eat food shall not exceed 200 mg/kg on the anhydrous basis.",
+   "restrictive": false
+  },
+  "note_298": {
+   "text": "For use in provolone cheese only.",
+   "restrictive": true
+  },
+  "note_299": {
+   "text": "For use at 400 mg/kg as phosphorous singly or in combination in breaded or batter coating inaccordance with standard for quick frozen fish sticks (fish fingers), fish portions and fish fillets– breaded or in batter.",
+   "restrictive": false
+  },
+  "note_300": {
+   "text": "For use in salted squid only.",
+   "restrictive": true
+  },
+  "note_301": {
+   "text": "Interim maximum level.",
+   "restrictive": false
+  },
+  "note_302": {
+   "text": "For use of sodium dihydrogen phosphate (INS 339(i)), disodium hydrogen phosphate (INS 339(ii),trisodium phosphate (INS 339(iii)), potassium dihydrogen phosphate (INS 340(i)), dipotassium hydrogen phosphate (INS 340(ii)), tripotassium phosphate (INS 340(iii)), calcium dihydrogen phosphate (341(i)), calcium hydrogen phosphate (INS 341(ii)), tricalcium phosphate (INS 341(iii)), disodium diphosphate (INS 450(i)), trisodium diphosphate (INS 450(ii)), tetrasodium diphosphate(INS 450(iii)), tetrapotassium diphosphate (INS 450(v)), calcium dihydrogen diphosphate (INS 450(vii)), pentasodium triphosphate (INS 451(i)), pentapotassium triphosphate (INS 451(ii)), sodium polyphosphate (INS 452(i)), potassium polyphosphate (INS 452(ii)), sodium calcium polyphosphate (INS 452(iii)), calcium polyphosphate (INS 452(iv)), ammonium polyphosphate (INS 452(v)), and bone phosphate (INS 542) as humectants in products conforming to the standard for luncheon meat and cooked cured chopped meat at 1320 mg/kg as phosphorous. The total amount of phosphates (naturally present and added) shall not exceed 3,520 mg/kg as phosphorous.",
+   "restrictive": false
+  },
+  "note_303": {
+   "text": "For use as a pH stabilizer in soured cream butter only.",
+   "restrictive": true
+  },
+  "note_321": {
+   "text": "For use in powdered mixes only.",
+   "restrictive": true
+  },
+  "note_327": {
+   "text": "For use in fish products cooked in soy sauce.",
+   "restrictive": false
+  },
+  "note_330": {
+   "text": "Except for use in canned products.",
+   "restrictive": false
+  },
+  "note_340": {
+   "text": "Except for products not conforming to the Codex standard for bouillons and consommés (CODEX STAN 117-1981) at 100 mg/kg.",
+   "restrictive": false
+  }
+ },
+ "coded_notes": {
+  "FS01": {
+   "text": "Glucose oxidase from Aspergillus niger, A. oryzae, Penicillium chrysogenum",
+   "restrictive": false
+  },
+  "FS02": {
+   "text": "Lipase from Aspergillus niger, A. oryzae, A. flavus, Rhizopus arrhizus, R. delemar, R. nigricans, R. niveus, Mucor javanicus, M. miehei, M. pusillus, Brevibacterium lineus, Candida lipolytica",
+   "restrictive": false
+  },
+  "FS03": {
+   "text": "Xylanase from Aspergillus niger, Sporotrichum dimorphosporum, Streptomyces sp., Trichoderma reesei, Humicola insolens, Bacillus licheniformis",
+   "restrictive": false
+  },
+  "FS04a": {
+   "text": "Lactic acids, L(-) or DL malic acid and L(+) tartaric and citric acids can be only be added to musts under condition that the initial acidity content is not raised by more than 54 meq/l (i.e. 4 gm/l expressed in tartaric acid)].",
+   "restrictive": false
+  },
+  "FS04b": {
+   "text": "For use in pre-packed coconut water only.",
+   "restrictive": false
+  },
+  "XS89": {
+   "text": "Excluding products conforming to standard for luncheon meat.",
+   "restrictive": false
+  },
+  "XS96": {
+   "text": "Excluding products conforming to the standard for cooked cured ham.",
+   "restrictive": false
+  },
+  "XS97": {
+   "text": "Excluding products conforming to the standard for cooked cured pork shoulder.",
+   "restrictive": false
+  },
+  "XS98": {
+   "text": "Excluding products conforming to the standard for cooked cured chopped meat.",
+   "restrictive": false
+  },
+  "XS243": {
+   "text": "Excluding products conforming to the standard for fermented milks",
+   "restrictive": false
+  },
+  "XT99": {
+   "text": "In case of thermally processed fruit beverages/ fruit drinks/ready-to- serve fruit beverages, half of the recommended maxiumum level is permitted",
+   "restrictive": false
+  },
+  "XT100": {
+   "text": "70 mg/kg for thermally processed fruit beverages/ fruit drinks/ready- to- serve fruit beverages",
+   "restrictive": false
+  },
+  "XT101": {
+   "text": "300 mg/kg for thermally processed fruit beverages/ fruit drinks/ready-to- serve fruit beverages",
+   "restrictive": false
+  },
+  "XT102": {
+   "text": "On dilution except in cordial and barley water 52[323 For use as firming agent 348 Singly or in combination: Sucrose esters of fatty acids (INS 473), sucrose oligoesters, type and type II (INS 473a) and sucroglycerides (INS 474) Insertion of the provision Note no. Notes to the Food Additives mentioned in the Table 1 to 15 81[358 Except for use in fish oils at 6,000 mg/kg, singly or in combination] [This amendment shall come into force on 1st August, 2023] 359 Excluding dairy fat spreads with ≥ 70% milk fat content 360 In dairy fat spreads limited to products with < 70% fat content or baking purposes only. 363 For use at 50,000 mg/kg for emulsified oils used in the production of noodles or bakery products. 366 10,000 mg/kg in imitation chocolate with >5% water content. 367 For use at 10,000 mg/kg in candy containing not less than 10% oil 368 For use at 10,000 mg/kg in whipped decorations 389 Except for use at 500 mg/kg in products containing nut paste XS 86 Excluding products conforming to the Standard for Cocoa Butter XS 87 Excluding products conforming to the Standard for Chocolate and Chocolate Products XS 105 Excluding products conforming to the Standard for Cocoa Powders (Cocoas) and Dry Mixtures of Cocoa and Sugars",
+   "restrictive": false
+  },
+  "XS141": {
+   "text": "Excluding products conforming to the Standard for Cocoa (Cacao) Mass (Cocoa/chocolate liquor) and Cocoa Cake",
+   "restrictive": false
+  },
+  "XS240": {
+   "text": "Excluding products conforming to the Standard for Aqueous Coconut Products",
+   "restrictive": false
+  }
+ }
+}

@@ -1,0 +1,192 @@
+{
+  "_meta": {
+    "version": "0.1",
+    "purpose": "Hard-red-flag list for the scoring engine: substances that are prohibited or non-permitted in food in India. Each entry states the legal basis and how strong the evidence is.",
+    "how_to_use": "If any item here is detected, the overall colour is RED and the reason names the substance and its basis. Most of these are adulterants that will rarely be printed on a label, so detection is mostly relevant when a user types or scans an ingredient list that names them.",
+    "evidence_levels": {
+      "primary": "text of FSSAI regulation in your uploaded PDFs",
+      "fssai_hosted": "document hosted on fssai.gov.in",
+      "secondary": "press, research or third-party site; do not cite as the legal basis"
+    },
+    "last_updated": "2026-09-24"
+  },
+  "colour_rules": {
+    "general_prohibition": "Regulation 3.1.2(1): the addition of colouring matter to any article of food except as specifically permitted by the regulations is prohibited.",
+    "permitted_synthetic_colours_in_regulation_3_1_2_4": [
+      "Ponceau 4R",
+      "Carmoisine",
+      "Erythrosine",
+      "Tartrazine",
+      "Sunset Yellow FCF",
+      "Indigo Carmine",
+      "Brilliant Blue FCF",
+      "Fast Green FCF"
+    ],
+    "natural_colours_listed_3_1_2_2": [
+      "Carotene and carotenoids",
+      "Chlorophyll",
+      "Riboflavin",
+      "Caramel",
+      "Annatto",
+      "Saffron",
+      "Curcumin or turmeric"
+    ],
+    "inorganic_pigments": "Regulation 3.1.2(3): inorganic colouring matters and pigments shall not be added unless the regulations provide otherwise.",
+    "synthetic_colours_only_in_listed_foods": "Regulation 3.1.2(6) allows permitted synthetic colours only in listed food groups (ice cream and frozen desserts, flavoured milk, yoghurt, biscuits, cakes, confectionery, some savouries, canned fruit and tomato juice, fruit beverages and syrups, custard powder, jelly crystals and ice candy, flavour emulsions). Regulation 3.1.2(7) caps total synthetic colour at 100 ppm in the final food (200 ppm for some beverages). Appendix A tables are later and more specific; use them first.",
+    "discrepancy_to_confirm": "Allura Red AC (INS 129) is permitted in many Appendix A rows but is not in the 3.1.2(4) list. Appendix A is treated as governing.",
+    "source": "Food-product-standards-and-Food-Additives-regulation2011.pdf, regulation 3.1.2 (your upload)"
+  },
+  "items": [
+    {
+      "name": "Potassium bromate",
+      "ins": "924a",
+      "type": "additive_explicitly_prohibited",
+      "status": "prohibited",
+      "legal_basis": "FSSAI direction under Section 16(5), dated 12 February 2018 (title from FSSAI web listing; order text not opened).",
+      "evidence": [
+        {
+          "level": "fssai_hosted",
+          "detail": "FSSAI news clipping archived on fssai.gov.in (21 Feb 2018) records that use of potassium bromate as an additive in any food is not allowed under any circumstances."
+        },
+        {
+          "level": "primary",
+          "detail": "Absent from the current Appendix A permitted tables. It was listed as a bread improver at 50 ppm in the 2011 Appendix B."
+        }
+      ],
+      "see": "additives.json entry 924a"
+    },
+    {
+      "name": "Metanil yellow",
+      "aliases": [
+        "acid yellow 36"
+      ],
+      "type": "non_permitted_colour",
+      "status": "not_an_approved_additive",
+      "legal_basis": "Regulation 3.1.2(1) and 3.1.2(4): not one of the eight permitted synthetic colours.",
+      "evidence": [
+        {
+          "level": "primary",
+          "detail": "Zero mentions in Appendix A; not in the 3.1.2(4) list."
+        },
+        {
+          "level": "fssai_hosted",
+          "detail": "FSSAI advisory clipping (25 Oct 2018, mail.fssai.gov.in) says merchants use metanil yellow, malachite green, quinoline yellow and auramine as cheaper alternatives to permitted colours in milk products such as paneer."
+        },
+        {
+          "level": "secondary",
+          "detail": "Chemistry World report on a study of Indian sweets: FSSAI allows only eight colours and others are non-permitted; metanil yellow found in tested sweets."
+        }
+      ],
+      "where_found": "sweets such as laddu, turmeric, besan, dals (adulterant, not a label ingredient)",
+      "note": "No standalone FSSAI order naming metanil yellow was found. None is needed legally because anything outside the permitted list is prohibited."
+    },
+    {
+      "name": "Rhodamine B",
+      "type": "non_permitted_colour",
+      "status": "not_an_approved_additive",
+      "legal_basis": "Regulation 3.1.2(1) and 3.1.2(4).",
+      "evidence": [
+        {
+          "level": "primary",
+          "detail": "Zero mentions in Appendix A; not in the 3.1.2(4) list."
+        },
+        {
+          "level": "secondary",
+          "detail": "Reported as the most common illegal colour in a study of Indian sweets (Chemistry World)."
+        }
+      ]
+    },
+    {
+      "name": "Auramine O",
+      "type": "non_permitted_colour",
+      "status": "not_an_approved_additive",
+      "legal_basis": "Regulation 3.1.2(1) and 3.1.2(4).",
+      "evidence": [
+        {
+          "level": "primary",
+          "detail": "Zero mentions in Appendix A; not in the 3.1.2(4) list."
+        },
+        {
+          "level": "secondary",
+          "detail": "A 2025-26 blog summary says FSSAI clarified that auramine is not a permitted additive and told officers to sample for non-permitted dyes. Read FSSAI's own notice before citing."
+        }
+      ]
+    },
+    {
+      "name": "Malachite green",
+      "type": "non_permitted_colour",
+      "status": "not_an_approved_additive",
+      "legal_basis": "Regulation 3.1.2(1) and 3.1.2(4).",
+      "evidence": [
+        {
+          "level": "primary",
+          "detail": "Zero mentions in Appendix A; not in the 3.1.2(4) list."
+        },
+        {
+          "level": "fssai_hosted",
+          "detail": "Named with metanil yellow in the 2018 FSSAI advisory clipping."
+        }
+      ]
+    },
+    {
+      "name": "Quinoline yellow",
+      "ins": "104",
+      "type": "non_permitted_colour",
+      "status": "not_an_approved_additive",
+      "legal_basis": "Regulation 3.1.2(1) and 3.1.2(4).",
+      "evidence": [
+        {
+          "level": "primary",
+          "detail": "Zero mentions in Appendix A; not in the 3.1.2(4) list."
+        },
+        {
+          "level": "fssai_hosted",
+          "detail": "Named in the 2018 FSSAI advisory clipping."
+        }
+      ],
+      "note": "Permitted in some other jurisdictions, but not under FSSAI's colour rules. This is a regulatory difference, treated here only because FSSAI itself does not list it."
+    },
+    {
+      "name": "Orange II",
+      "type": "non_permitted_colour",
+      "status": "not_an_approved_additive",
+      "legal_basis": "Regulation 3.1.2(1) and 3.1.2(4).",
+      "evidence": [
+        {
+          "level": "primary",
+          "detail": "Not in the 3.1.2(4) list or Appendix A."
+        },
+        {
+          "level": "secondary",
+          "detail": "Found in tested sweets (Chemistry World)."
+        }
+      ],
+      "caution": "The Compendium's Sunset Yellow FCF standard allows traces of Orange II inside a 'subsidiary dyes' impurity limit of 3.0 percent. That is a purity specification, not permission to add it. Do not match 'orange II' when it appears in a colour's specification text."
+    },
+    {
+      "name": "Sudan dyes (Sudan I-IV, Sudan red)",
+      "type": "non_permitted_colour",
+      "status": "not_an_approved_additive",
+      "legal_basis": "Regulation 3.1.2(1) and 3.1.2(4).",
+      "evidence": [
+        {
+          "level": "secondary",
+          "detail": "Reported adulterant in chilli powder (educational and news sources). Not named in your uploaded regulations; the basis is the general colour rule."
+        }
+      ],
+      "confidence": "general rule only"
+    },
+    {
+      "name": "Lead chromate",
+      "type": "adulterant_not_additive",
+      "status": "prohibited_contaminant",
+      "legal_basis": "Product standards for turmeric: whole and powder 'shall be free from' lead chromate and added colouring matter, with the lead chromate test required to be negative (Food Products Standards regulation, turmeric standard).",
+      "evidence": [
+        {
+          "level": "primary",
+          "detail": "Turmeric whole and powder standards in your uploaded regulation text."
+        }
+      ]
+    }
+  ]
+}

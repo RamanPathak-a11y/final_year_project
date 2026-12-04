@@ -1,0 +1,317 @@
+{
+  "_meta": {
+    "version": "0.1-confirmed",
+    "source": "FSSAI Appendix A (user-uploaded), introductory principles (p.1), category 16.0 definition, Section III functional classes, and the explanatory notes after Table 15 (pp.321-323)",
+    "purpose": "Rules the matching engine must follow when resolving an additive against a food category. These are regulatory logic, not data rows, so they live in their own file.",
+    "status": "confirmed - transcribed from the uploaded PDF",
+    "last_updated": "2026-09-24"
+  },
+  "lookup_rules": {
+    "rule_1_hierarchy_inheritance": {
+      "text": "The food category system is hierarchical. An additive recognised for a general category is recognised for all its sub-categories unless otherwise stated. An additive recognised for a sub-category is recognised for any further sub-categories or individual foodstuffs under it.",
+      "engine_implication": "Look up an additive at the most specific category first (e.g. 6.4.3), then walk UP to the parent (6.4, then 6.0). A limit found on a parent applies to the child unless the child lists its own limit. A child-specific limit overrides the parent."
+    },
+    "rule_2_carry_over_principle": {
+      "text": "Compound foodstuffs such as prepared meals (e.g. pizza) are not listed separately because they may contain, pro rata, all the additives endorsed for use in their components, unless the compound food needs an additive not endorsed for any of its components.",
+      "engine_implication": "For category 16.0 (prepared foods) there is NO additive table. An additive that is not found for 16.0 must NOT be reported as 'not found in FSSAI data'. Instead, check it against the component categories (e.g. bread 7.1, cheese 1.6, sauce 12.6, meat 8.x) and report 'permitted via carry-over from component' when one matches. Only flag it when no component category permits it."
+    },
+    "rule_3_category_16_scope": {
+      "text": "16.0 Prepared foods are mixtures of multiple components that need minimal preparation by the consumer (heating, thawing, rehydrating). FSSAI's own examples: pav-bhaji, ready-to-eat dishes, biryani, curried rice, sandwiches (egg/chicken/vegetarian filling), burgers, fish burgers, pizza. Provisions are listed for 16.0 only if the additive is needed solely for a technological function in the finished prepared food, or at a level above what carry-over from components can explain.",
+      "engine_implication": "Appendix A in the uploaded version has Tables 1 to 15 only. No Table 16 exists in it."
+    },
+    "rule_4_multiple_preservatives": {
+      "text": "Explanation II after Table 15: more than one preservative may be used in the alternative, provided the quantity of each does not exceed the number of parts of its own specified limit, worked out from the proportion in which they are combined.",
+      "engine_implication": "If a product lists several preservatives, the compliance check is a sum of fractions: sum(actual_i / limit_i) <= 1. Without quantities on the label this cannot be computed, so only report which preservatives are present and that combined-use limits apply."
+    },
+    "rule_5_table_top_sweeteners": {
+      "text": "Explanation I (11.6 Table top sweeteners): the maximum limit of artificial sweetener is as in the reconstituted or final food or beverage for consumption. Permitted carriers and fillers for table top sweeteners: dextrose, lactose, maltodextrin, mannitol, sucrose, isomalt, citric acid, calcium silicate, carboxy methyl cellulose, cream of tartar, cross carmellose sodium, colloidal silicon dioxide, glycine, L-leucine, magnesium stearate, purified talc, polyvinyl pyrrolidone, providone, sodium hydrogen carbonate, starch, tartaric acid, erythritol.",
+      "engine_implication": "A tabletop-sweetener sachet legitimately lists these fillers. Do not treat maltodextrin or dextrose in a sweetener product as a red-flag ingredient on its own."
+    },
+    "rule_6_group_names": {
+      "text": "Capitalised bold names in Tables 1 to 15 (SULFITES, PHOSPHATES, BENZOATES, SORBATES, etc.) refer to groups of additives defined in Annexure-1.",
+      "engine_implication": "Resolve an INS code to its group using fssai_annexure1_reference.json before looking up a limit."
+    },
+    "rule_7_no_additive_categories": {
+      "text": "Appendix A marks some categories 'No additives permitted'. Using it as a hard flag is only safe when no sub-category and no general regulation re-permits additives.",
+      "engine_implication": "For hard_flag_safe=true rows, any additive found is a finding. For hard_flag_safe=false rows the parent says none but a child row or general regulation permits specific additives - look those up instead of flagging.",
+      "categories": [
+        {
+          "category": "1.2.1.1 fermented_milk_plain_not_heat_treated_after_fermentation (dahi)",
+          "hard_flag_safe": "dahi_only",
+          "source": "Appendix A Table 1, p.71-72",
+          "note": "Appendix A footnote reads 'No additives permitted in Dahi or Curd', with an amendment to omit the words 'or Curd' in force from 1 August 2023. Hard-flag products sold as dahi. For products sold only as 'curd', read the amended Compendium before flagging."
+        },
+        {
+          "category": "1.4.1 pasteurized_cream_plain / malai",
+          "hard_flag_safe": true,
+          "source": "Appendix A Table 1, p.82"
+        },
+        {
+          "category": "4.1.1 / 4.1.1.1 fresh_and_untreated_fruits",
+          "hard_flag_safe": true,
+          "source": "Appendix A Table 4, p.126"
+        },
+        {
+          "category": "4.2.1 fresh_vegetables_seaweeds_nuts_roots_tubers_pulses",
+          "hard_flag_safe": true,
+          "source": "Appendix A Table 4, p.147-148"
+        },
+        {
+          "category": "6.1 whole_broken_flaked_grain; atta",
+          "hard_flag_safe": true,
+          "source": "Appendix A Table 6, p.183, 185"
+        },
+        {
+          "category": "8.1 / 8.1.1 / 8.1.2 fresh_frozen_chilled_meat_poultry",
+          "hard_flag_safe": true,
+          "source": "Appendix A Table 8, p.217"
+        },
+        {
+          "category": "8.2.2 heat_treated_processed_meat_poultry",
+          "hard_flag_safe": false,
+          "note": "Only added colour, flavour and meat tenderizer are stated as not permitted; other additives are listed.",
+          "source": "Appendix A Table 8, p.220"
+        },
+        {
+          "category": "9.1.1 fresh_fish",
+          "hard_flag_safe": true,
+          "source": "Appendix A Table 9, p.226"
+        },
+        {
+          "category": "10.1 fresh_eggs",
+          "hard_flag_safe": true,
+          "source": "Appendix A Table 10, p.251"
+        },
+        {
+          "category": "11.1.4 lactose; khandsari_sugar_desi; 11.5 honey",
+          "hard_flag_safe": true,
+          "source": "Appendix A Table 11, p.258, 264"
+        },
+        {
+          "category": "11.1 refined_and_raw_sugars",
+          "hard_flag_safe": false,
+          "note": "Parent says none, but 11.1.1 to 11.1.6 list SULFITES limits and 11.1.2 powdered sugar lists anticaking agents.",
+          "source": "Appendix A Table 11, p.257-259"
+        },
+        {
+          "category": "12.1 salt_and_salt_substitutes",
+          "hard_flag_safe": false,
+          "note": "Child row 12.1.1 Salt lists permitted additives (e.g. calcium carbonate 170(i) at 20 g/kg), the salt standard allows anticaking agents, and regulation 3.1.7 allows ferrocyanide as a crystal modifier at up to 10 mg/kg. Do not flag anticaking agents in salt.",
+          "source": "Appendix A Table 12, p.266; Food Products Standards regulation 3.1.7 and salt standard"
+        },
+        {
+          "category": "14.1.1 natural_mineral_waters; table_waters",
+          "hard_flag_safe": true,
+          "note": "Check against the packaged-water standards before using as a hard flag.",
+          "source": "Appendix A Table 14, p.283-284"
+        },
+        {
+          "category": "14.1.4.2 / 14.1.4.3 iced_tea_and_iced_tea_mixes",
+          "hard_flag_safe": "colours_only",
+          "note": "Colours not permitted; other additives are listed.",
+          "source": "Appendix A Table 14, p.295-297"
+        }
+      ]
+    },
+    "rule_8_general_regulation_overrides": {
+      "text": "Regulation 3.1.7 (Food Products Standards): anticaking agents may be used only where specifically permitted, except that table salt, onion powder, garlic powder, fruit powder and soup powder may contain anticaking agents up to 2.0 per cent singly or combined (carbonates of calcium/magnesium; phosphates of calcium/magnesium; silicates of calcium, magnesium, aluminium or sodium, or silicon dioxide; myristates, palmitates or stearates of aluminium, ammonium, calcium, potassium or sodium). Ferrocyanides may be used as crystal modifiers and anticaking agents in common, iodised and iron-fortified salt up to 10 mg/kg as ferrocyanide.",
+      "engine_implication": "Check these general regulations before reporting an anticaking agent as 'not permitted' in salt, onion/garlic powder, fruit powder or soup powder.",
+      "source": "Food-product-standards-and-Food-Additives-regulation2011.pdf (your upload), regulation 3.1.7"
+    },
+    "rule_9_non_listed_colours_are_prohibited": {
+      "text": "Regulation 3.1.2(1) and (4): no colouring matter may be added unless specifically permitted, and no synthetic colour outside the listed eight may be used. Appendix A adds per-category rows for permitted colours.",
+      "engine_implication": "Any synthetic colour name or INS number that is not found in Appendix A or the eight-colour list is NOT a 'data gap'. Report it as not permitted and treat as red. This is the one case where 'not found' means prohibited, because colours are closed-list. Do not apply this to other additive classes, where a missing row may be a gap in your dataset. Scope: this applies to the colour's identity only. A permitted colour (for example tartrazine) that has no transcribed row for the product's category is a category-level question and stays in the 'unverified' bucket, because your dataset does not yet cover every Appendix A row.",
+      "see": "prohibited_substances.json"
+    }
+  },
+  "project_category_to_fssai_category": {
+    "snacks_savory": [
+      "15.1",
+      "15.2",
+      "15.3"
+    ],
+    "instant_noodles_pasta": [
+      "6.4.3"
+    ],
+    "bakery_biscuits": [
+      "7.1",
+      "7.1.1",
+      "7.1.2",
+      "7.2.1"
+    ],
+    "beverages": [
+      "14.1.4",
+      "14.1.4.1",
+      "14.1.4.2",
+      "14.1.4.3",
+      "14.1.2",
+      "14.1.3"
+    ],
+    "confectionery": [
+      "5.1.1",
+      "5.1.3",
+      "5.1.4",
+      "5.2",
+      "5.2.1",
+      "5.2.2"
+    ],
+    "sauces_gravies_seasonings": [
+      "12.2.2",
+      "12.3",
+      "12.6.1",
+      "12.6.2",
+      "12.6.3",
+      "12.6.4",
+      "12.7",
+      "12.9.2"
+    ],
+    "dairy": [
+      "1.1.2",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "1.6.1",
+      "1.6.2",
+      "1.6.4",
+      "1.6.5",
+      "1.7"
+    ],
+    "ready_to_eat_meals": [
+      "16.0"
+    ],
+    "note": "ready_to_eat_meals has no direct additive table; resolve through carry-over (rule_2). dairy is only partly structured so far."
+  },
+  "functional_classes_official": {
+    "source_note": "FSSAI Appendix A Section III lists these 27 functional classes with definitions. Names below are the official class names; use them as the allowed values for functional_class so the UI shows FSSAI's own wording. Compound values already used in additives.json (e.g. 'thickener/stabilizer') should be split into these base classes when loaded into MongoDB.",
+    "classes": [
+      {
+        "no": 1,
+        "name": "Acidity regulator"
+      },
+      {
+        "no": 2,
+        "name": "Anticaking agent"
+      },
+      {
+        "no": 3,
+        "name": "Antifoaming agent"
+      },
+      {
+        "no": 4,
+        "name": "Antioxidant"
+      },
+      {
+        "no": 5,
+        "name": "Bleaching agent"
+      },
+      {
+        "no": 6,
+        "name": "Bulking agent"
+      },
+      {
+        "no": 7,
+        "name": "Carbonating agent"
+      },
+      {
+        "no": 8,
+        "name": "Carrier"
+      },
+      {
+        "no": 9,
+        "name": "Colour"
+      },
+      {
+        "no": 10,
+        "name": "Colour retention agent"
+      },
+      {
+        "no": 11,
+        "name": "Emulsifier"
+      },
+      {
+        "no": 12,
+        "name": "Emulsifying salt"
+      },
+      {
+        "no": 13,
+        "name": "Firming agent"
+      },
+      {
+        "no": 14,
+        "name": "Flavour enhancer"
+      },
+      {
+        "no": 15,
+        "name": "Flour treatment agent"
+      },
+      {
+        "no": 16,
+        "name": "Foaming agent"
+      },
+      {
+        "no": 17,
+        "name": "Gelling agent"
+      },
+      {
+        "no": 18,
+        "name": "Glazing agent"
+      },
+      {
+        "no": 19,
+        "name": "Humectant"
+      },
+      {
+        "no": 20,
+        "name": "Packaging gas"
+      },
+      {
+        "no": 21,
+        "name": "Preservative"
+      },
+      {
+        "no": 22,
+        "name": "Propellant"
+      },
+      {
+        "no": 23,
+        "name": "Raising agent"
+      },
+      {
+        "no": 24,
+        "name": "Sequestrant"
+      },
+      {
+        "no": 25,
+        "name": "Stabilizer"
+      },
+      {
+        "no": 26,
+        "name": "Sweetener"
+      },
+      {
+        "no": 27,
+        "name": "Thickener"
+      }
+    ]
+  },
+  "related_categories": {
+    "_note": "Used only to explain a missing row. A row in a related category is never treated as permission.",
+    "instant_noodles_pasta": {
+      "codes": [
+        "6.4.2",
+        "6.4.1"
+      ],
+      "why": "Appendix A defines 6.4.3 to include instant noodles, but many noodle additives are listed only under 6.4.2 (dried pasta and noodles) or 6.4.1 (fresh)."
+    }
+  },
+  "conditions_satisfied_by_product_type": {
+    "_note": "Footnotes containing 'only' restrict a limit to one use. If the product type itself meets the condition, list the note here so it does not downgrade the result.",
+    "instant_noodles_pasta": [
+      "note_153",
+      "note_194",
+      "note_211",
+      "note_256"
+    ]
+  }
+}

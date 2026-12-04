@@ -1,0 +1,163 @@
+==============================================================================
+A. Instant noodles - YOUR SCREENSHOTS (ingredients + nutrition per 100 g)  [real label text, transcribed from two screenshots; the ingredient screenshot is cropped after "Permitted Colour (150d)"]
+OVERALL: RED   nutrition=red additives=yellow ingredients=red   processing=Ultra-processed (9 markers)
+  - [nutrition/red] High in saturated fat and sodium (2+ nutrients of concern)
+  - [ingredients/red] Palm Oil is among the top 3 ingredients
+  - [additives/yellow] 6 additive(s) could not be fully verified (Potassium Chloride; Guar Gum; Potassium Carbonate; Sodium Carbonate; Flavour Enhancers; Acidity Regulators)
+  - [ingredients/yellow] Refined Wheat Flour (Maida) (moderate-risk ingredient); Refined Sugar (moderate-risk ingredient)
+  Nutrition: Added sugar 1.1 g Low | Saturated fat 8.2 g High | Sodium 1000 mg High | Trans fat 0.1 g (0.8% of fat) Low
+  Additives:
+    508      Potassium Chloride                 listed_in_related_category  GMP - 6.4.2
+    412      Guar Gum                           listed_in_related_category  GMP - 6.4.1
+    501(i)   Potassium Carbonate                listed_in_related_category  11,000 mg/kg - 6.4.1
+    500(i)   Sodium Carbonate                   listed_in_related_category  10,000 mg/kg - 6.4.1
+    451(i)   Pentasodium Triphosphate           permitted  2,500 mg/kg (as phosphorus, via PHOSPHATES group) [note_33,note_211] - 6.4.3
+    -        Flavour Enhancers                  unrecognized
+    -        Acidity Regulators                 unrecognized
+    150d     Sulphite Ammonia Caramel           permitted  50,000 mg/kg [note_153] - 6.4.3
+  Ingredients: Refined Wheat Flour (Maida)=moderate, Palm Oil=high, Iodized Salt=low, Wheat Gluten=low, Mixed Spices=low, Hydrolysed Groundnut Protein=low, Refined Wheat Flour (Maida)=moderate, Sugar=moderate, Starch=low, Iodized Salt=low
+  Confidence: partial (thresholds verified: false, unverified additives: 6, unclassified ingredients: 0/10)
+  PASS  overall is red
+  PASS  nutrition red (sodium + saturated fat)
+  PASS  palm oil flagged as top-3 high-risk
+  PASS  451(i) permitted for 6.4.3
+  PASS  guar gum listed only in a related category, not treated as permitted
+  PASS  both unnamed classes stay unrecognized
+  PASS  spice sub-items are not counted as unclassified
+==============================================================================
+A2. Same label, masala sachet also checked as a seasoning (12.2.2)  [real label text; component list is my modelling choice]
+OVERALL: RED   nutrition=red additives=yellow ingredients=red   processing=Ultra-processed (9 markers)
+  - [nutrition/red] High in saturated fat and sodium (2+ nutrients of concern)
+  - [ingredients/red] Palm Oil is among the top 3 ingredients
+  - [additives/yellow] 6 additive(s) could not be fully verified (Potassium Chloride; Guar Gum; Potassium Carbonate; Sodium Carbonate; Flavour Enhancers; Acidity Regulators)
+  - [ingredients/yellow] Refined Wheat Flour (Maida) (moderate-risk ingredient); Refined Sugar (moderate-risk ingredient)
+  Nutrition: Added sugar 1.1 g Low | Saturated fat 8.2 g High | Sodium 1000 mg High | Trans fat 0.1 g (0.8% of fat) Low
+  Additives:
+    508      Potassium Chloride                 listed_in_related_category  GMP - 6.4.2
+    412      Guar Gum                           listed_in_related_category  GMP - 6.4.1
+    501(i)   Potassium Carbonate                listed_in_related_category  11,000 mg/kg - 6.4.1
+    500(i)   Sodium Carbonate                   listed_in_related_category  10,000 mg/kg - 6.4.1
+    451(i)   Pentasodium Triphosphate           permitted_via_carry_over  2,500 mg/kg (as phosphorus, via PHOSPHATES group) [note_33,note_211] - 6.4.3
+    -        Flavour Enhancers                  unrecognized
+    -        Acidity Regulators                 unrecognized
+    150d     Sulphite Ammonia Caramel           permitted_via_carry_over  50,000 mg/kg [note_153] - 6.4.3
+  Ingredients: Refined Wheat Flour (Maida)=moderate, Palm Oil=high, Iodized Salt=low, Wheat Gluten=low, Mixed Spices=low, Hydrolysed Groundnut Protein=low, Refined Wheat Flour (Maida)=moderate, Sugar=moderate, Starch=low, Iodized Salt=low
+  Confidence: partial (thresholds verified: false, unverified additives: 6, unclassified ingredients: 0/10)
+  PASS  overall still red (nutrition and palm oil do not depend on the additive path)
+==============================================================================
+B. Cola-style soft drink (constructed)  [constructed]
+OVERALL: YELLOW   nutrition=green additives=green ingredients=yellow   processing=Ultra-processed (6 markers)
+  - [ingredients/yellow] Refined Sugar (moderate-risk ingredient)
+  Nutrition: Added sugar 10.6 g Moderate | Saturated fat 0 g Low | Sodium 8 mg Low
+  Additives:
+    338      Orthophosphoric acid (member of PH permitted  1,000 mg/kg (via PHOSPHATES group) [note_33,note_127] - 14.1.4
+    150d     Sulphite Ammonia Caramel           permitted  50,000 mg/kg [note_127] - 14.1.4
+    211      Sodium Benzoate (via BENZOATES gro permitted  600 mg/kg (as benzoic acid, via BENZOATES group) [note_13,note_123] - 14.1.4
+  Ingredients: Carbonated Water=?, Sugar=moderate, Caffeine=?, Added Flavours=uncertain_opaque
+  Confidence: partial (thresholds verified: false, unverified additives: 0, unclassified ingredients: 2/4)
+  PASS  150d permitted with a limit
+  PASS  211 permitted with a limit
+  PASS  338 resolved through the PHOSPHATES group, with a limit or an honest no-row result
+  PASS  overall yellow
+==============================================================================
+C. Namkeen / bhujia (constructed)  [constructed]
+OVERALL: RED   nutrition=yellow additives=yellow ingredients=red   processing=Processed (3 markers)
+  - [ingredients/red] Palm Oil is among the top 3 ingredients
+  - [nutrition/yellow] High in saturated fat
+  - [additives/yellow] 2 additive(s) could not be fully verified (Citric Acid; Tartrazine)
+  Nutrition: Added sugar 1 g Low | Saturated fat 9.5 g High | Sodium 780 mg Moderate
+  Additives:
+    330      Citric Acid                        no_row_for_category
+    319      TBHQ (Tertiary Butylhydroquinone)  permitted  200 mg/kg (on fat/oil basis, singly or combined with BHA/BHT/propyl gallate) [note_15,note_130] - 15.1
+    102      Tartrazine                         no_row_for_category
+  Ingredients: Gram Flour (Besan)=?, Palm Oil=high, Moth Bean Flour=?, Salt=low, Spices=low
+  Confidence: partial (thresholds verified: false, unverified additives: 2, unclassified ingredients: 2/5)
+  PASS  TBHQ has a 15.1 limit
+  PASS  tartrazine has no 15.1 row, so it stays unverified rather than banned
+  PASS  overall red because palm oil is in the top 3
+==============================================================================
+D. Bread with potassium bromate (constructed)  [constructed]
+OVERALL: RED   nutrition=green additives=red ingredients=yellow   processing=Processed (3 markers)
+  - [additives/red] Potassium Bromate: Explicitly prohibited by FSSAI (see prohibited_substances.json).
+  - [additives/yellow] 1 additive(s) could not be fully verified (Mono- and Diglycerides of Fatty Acids)
+  - [ingredients/yellow] Refined Wheat Flour (Maida) (moderate-risk ingredient); Refined Sugar (moderate-risk ingredient)
+  Nutrition: Added sugar 4 g Low | Saturated fat 1 g Low | Sodium 450 mg Low
+  Additives:
+    924a     Potassium Bromate                  prohibited
+    471      Mono- and Diglycerides of Fatty Ac no_row_for_category
+  Ingredients: Refined Wheat Flour (Maida)=moderate, Water=?, Yeast=?, Sugar=moderate, Iodised Salt=low, Edible Vegetable Oil=uncertain_opaque
+  Confidence: partial (thresholds verified: false, unverified additives: 1, unclassified ingredients: 2/6)
+  PASS  overall red from the additive layer
+  PASS  potassium bromate prohibited
+  PASS  nutrition layer alone is green
+==============================================================================
+E. Iodised salt with anticaking agent (constructed)  [constructed]
+OVERALL: GREEN   nutrition=green additives=green ingredients=green   processing=Minimally processed (0 markers)
+  Nutrition: Added sugar ? not declared | Saturated fat ? not declared | Sodium ? not declared
+  Additives:
+    535      Sodium ferrocyanide                permitted_general_regulation
+  Ingredients: Iodised Salt=low
+  Confidence: partial (thresholds verified: false, unverified additives: 0, unclassified ingredients: 0/1)
+  PASS  anticaking agent in salt is NOT flagged
+  PASS  overall green
+==============================================================================
+F. Dahi with a preservative (constructed)  [constructed]
+OVERALL: RED   nutrition=green additives=red ingredients=green   processing=Minimally processed (1 markers)
+  - [additives/red] Potassium Sorbate (via SORBATES group): Appendix A permits no additives in 1.2.1.1 fermented_milk_plain_not_heat_treated_after_fermentation (dahi).
+  Nutrition: Added sugar 0 g Low | Saturated fat 2.1 g Low | Sodium 50 mg Low
+  Additives:
+    202      Potassium Sorbate (via SORBATES gr not_permitted_in_category
+  Ingredients: Pasteurised Milk=?, Live Culture=?
+  Confidence: partial (thresholds verified: false, unverified additives: 0, unclassified ingredients: 2/2)
+  PASS  preservative in dahi is red
+==============================================================================
+G. Plain almonds (constructed)  [constructed]
+OVERALL: GREEN   nutrition=green additives=green ingredients=green   processing=Minimally processed (0 markers)
+  Nutrition: Added sugar 0 g Low | Saturated fat 3.8 g Moderate | Sodium 1 mg Low
+  Additives:
+  Ingredients: Almonds=?
+  Confidence: partial (thresholds verified: false, unverified additives: 0, unclassified ingredients: 1/1)
+  PASS  579 kcal does not trigger red
+==============================================================================
+H. Frozen pizza, carry-over (constructed)  [constructed]
+OVERALL: YELLOW   nutrition=green additives=yellow ingredients=yellow   processing=Ultra-processed (6 markers)
+  - [additives/yellow] 1 additive(s) could not be fully verified (Citric Acid)
+  - [ingredients/yellow] Pizza/Flatbread Base (as component) (moderate-risk ingredient); Refined Wheat Flour (Maida) (moderate-risk ingredient); Palm Oil is present inside a compound ingredient; Processed Cheese / Cheese Analogue (moderate-risk ingredient); Refined Sugar (moderate-risk ingredient)
+  Nutrition: Added sugar 2.8 g Low | Saturated fat 4.9 g Moderate | Sodium 620 mg Moderate
+  Additives:
+    451(i)   Pentasodium Triphosphate           permitted_via_carry_over  9,000 mg/kg (via PHOSPHATES group) [note_33] - 1.6.4
+    202      Potassium Sorbate (via SORBATES gr permitted_via_carry_over  1,000 mg/kg [note_42,note_127] - 12.6.2
+    330      Citric Acid                        no_row_for_category
+    110      Sunset Yellow FCF                  permitted_via_carry_over  100 mg/kg - 12.6
+  Ingredients: Pizza Base=moderate, Refined Wheat Flour (Maida)=moderate, Yeast=?, Palm Oil=high, Salt=low, Processed Cheese=moderate, Milk Solids=low, Vegetable Fat=?, Tomato Sauce=?, Tomato Puree=low, Sugar=moderate
+  Confidence: partial (thresholds verified: false, unverified additives: 1, unclassified ingredients: 3/11)
+  PASS  451(i) permitted via the cheese component
+  PASS  202 permitted via the cheese component
+  PASS  no false "banned" outcome
+  PASS  sunset yellow is covered through the sauce component (plain 12.6 row)
+==============================================================================
+J. Laddu with metanil yellow (constructed)  [constructed]
+OVERALL: RED   nutrition=green additives=red ingredients=yellow   processing=Processed (2 markers)
+  - [additives/red] Metanil Yellow: Not an approved additive (closed colour list, regulation 3.1.2).
+  - [ingredients/yellow] Refined Sugar (moderate-risk ingredient)
+  Nutrition: Added sugar ? not declared | Saturated fat ? not declared | Sodium ? not declared
+  Additives:
+    -        Metanil Yellow                     prohibited
+  Ingredients: Sugar=moderate, Gram Flour=?, Vegetable Oil=uncertain_opaque
+  Confidence: partial (thresholds verified: false, unverified additives: 0, unclassified ingredients: 1/3)
+  PASS  metanil yellow is red
+==============================================================================
+K. Processed cheese with sunset yellow only (constructed)  [constructed]
+OVERALL: YELLOW   nutrition=yellow additives=yellow ingredients=green   processing=Processed (2 markers)
+  - [nutrition/yellow] High in saturated fat
+  - [additives/yellow] 1 additive(s) could not be fully verified (Sunset Yellow FCF)
+  Nutrition: Added sugar 0 g Low | Saturated fat 15 g High | Sodium 800 mg Moderate
+  Additives:
+    451(i)   Pentasodium Triphosphate           permitted  9,000 mg/kg (via PHOSPHATES group) [note_33] - 1.6.4
+    110      Sunset Yellow FCF                  permitted_with_conditions  100 mg/kg [note_3] - 1.6
+  Ingredients: Cheese=?, Milk Solids=low
+  Confidence: partial (thresholds verified: false, unverified additives: 1, unclassified ingredients: 1/2)
+  PASS  colour row for cheese is surface-treatment only, so it is a condition, not plain permission
+  PASS  condition text is shown
+==============================================================================
+Checks passed: 29   failed: 0

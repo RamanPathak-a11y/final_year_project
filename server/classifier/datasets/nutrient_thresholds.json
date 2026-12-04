@@ -1,0 +1,115 @@
+{
+  "_meta": {
+    "version": "0.3-scaffold",
+    "basis": "ICMR-NIN 2024 Dietary Guidelines for Indians (user-uploaded DGI_2024.pdf); FSSAI's HFSS (High Fat/Sugar/Salt) front-of-pack proposal; FSSAI's official RDA reference values for %RDA labelling confirmed in Comp_Labelling.pdf Regulation 5(3)(b)",
+    "scoring_rule": "A product is flagged RED at the nutrient layer if 2 or more of {added_sugar, saturated_fat, sodium} are HIGH for its category. trans_fat is tracked as a separate hard-flag (not counted in the '2 of 3' rule) because of its outsized risk profile. energy_kcal is informational ONLY and never drives a color.",
+    "fssai_rda_reference_confirmed": {
+      "energy_kcal": 2000,
+      "total_fat_g": 67,
+      "saturated_fat_g": 22,
+      "trans_fat_g": 2,
+      "added_sugar_g": 50,
+      "sodium_mg": 2000,
+      "salt_g": 5,
+      "source": "Comp_Labelling.pdf, Regulation 5(3)(b) - 'per average adult per day' - this is a directly confirmed, cited FSSAI value, not reconstructed"
+    },
+    "status": "PARTIAL - the RDA reference above is confirmed/cited. The per-category HIGH thresholds below are still reconstructed from public reporting on FSSAI's draft HFSS proposal (still under Supreme Court review as of Sept 2026), not copied from a finalized official Schedule. Category-specific rows remain verify_needed until cross-checked against a finalized Schedule.",
+    "last_updated": "2026-09-24",
+    "icmr_nin_2024_anchors": {
+      "source": "ICMR-NIN Dietary Guidelines for Indians 2024 (your DGI_2024.pdf), read directly",
+      "statements": [
+        {
+          "topic": "added sugar",
+          "value": "Under 5 percent of total daily energy (stated repeatedly, including for children and in the closing summary). At 2,000 kcal this is about 25 g.",
+          "use": "Supports an added-sugar flag. It is a daily-intake limit, not a per-100g cut-off."
+        },
+        {
+          "topic": "salt and sodium",
+          "value": "No more than 5 g of salt a day, described as about 2 g of sodium in one passage; another passage gives 2,300 mg sodium, about 5 g salt. The document is not fully consistent with itself here.",
+          "use": "Guideline 11 (Restrict salt intake, p.73). FSSAI's labelling reference uses 2,000 mg sodium = 5 g salt."
+        },
+        {
+          "topic": "fat",
+          "value": "Total fat about 30 percent of energy in the suggested diets. Visible fat (cooking oil, butter, ghee) to be limited to roughly 20-50 g a day depending on activity. High saturated fat intake raises heart-disease risk; trans fats are described as harmful and to be avoided. No numeric saturated-fat or trans-fat limit was found in the text.",
+          "use": "Supports flagging saturated and trans fat, but the numeric cut-offs cannot be derived from this document."
+        },
+        {
+          "topic": "HFSS and ultra-processed foods",
+          "value": "A dedicated guideline (p.93) says to minimise high-fat, high-sugar, high-salt foods and ultra-processed foods.",
+          "use": "Supports the project's HFSS flag and ultra-processed badge as ICMR-NIN-aligned."
+        }
+      ],
+      "discrepancy_to_report": "FSSAI's labelling regulation uses 50 g added sugar a day (about 10 percent of 2,000 kcal) as its %RDA reference, while ICMR-NIN 2024 says under 5 percent of energy (about 25 g). The project's 22.5 g per 100 g 'high sugar' figure is neither of these and remains a reconstructed placeholder.",
+      "what_this_does_not_give": "Per-100g or per-100ml HFSS cut-offs. Those must come from FSSAI's final front-of-pack regulation, which was still before the Supreme Court. The thresholds in this file stay unverified until it is published."
+    },
+    "correction_log": [
+      "instant_noodles_pasta was marked verify_needed=false because one label gave the expected result. That is not verification of the cut-off source, so it is now true."
+    ]
+  },
+  "categories": {
+    "default": {
+      "description": "Fallback thresholds used when a product's category has no specific row below",
+      "added_sugar_high_g_per_100g": 22.5,
+      "saturated_fat_high_g_per_100g": 6.0,
+      "sodium_high_mg_per_100g": 900,
+      "trans_fat_hard_flag_percent_of_total_fat": 2.0,
+      "source": "Public reporting on FSSAI HFSS draft / commonly cited traffic-light style cutoffs",
+      "verify_needed": true
+    },
+    "beverages": {
+      "added_sugar_high_g_per_100ml": 11.25,
+      "saturated_fat_high_g_per_100ml": 3.0,
+      "sodium_high_mg_per_100ml": 450,
+      "trans_fat_hard_flag_percent_of_total_fat": 2.0,
+      "fssai_category_match": "Appendix A category 14.1.4 (water-based flavoured drinks incl. sports/energy/carbonated) - CONFIRMED this is the right FSSAI additive-regulation category bucket for 'beverages'. The numeric HFSS thresholds below are still the reconstructed draft figures, not yet cross-checked against a finalized labelling Schedule.",
+      "exemption": "Beverages providing under 80 kcal per serving are exempted from color-coding altogether under the draft rule",
+      "source": "Reconstructed from public reporting on FSSAI draft; NOT the verified Schedule text",
+      "verify_needed": true
+    },
+    "snacks_savory": {
+      "added_sugar_high_g_per_100g": 22.5,
+      "saturated_fat_high_g_per_100g": 6.0,
+      "sodium_high_mg_per_100g": 900,
+      "trans_fat_hard_flag_percent_of_total_fat": 2.0,
+      "fssai_category_match": "Appendix A category 15.1 (CONFIRMED - covers bhujia, papad, khari, chiwda, sev, chakli, namkeen explicitly by name)",
+      "source": "Same as default pending category-specific HFSS confirmation",
+      "verify_needed": true
+    },
+    "bakery_biscuits": {
+      "added_sugar_high_g_per_100g": 22.5,
+      "saturated_fat_high_g_per_100g": 6.0,
+      "sodium_high_mg_per_100g": 900,
+      "trans_fat_hard_flag_percent_of_total_fat": 2.0,
+      "fssai_category_match": "Appendix A category 7.2.1 (CONFIRMED - cakes, cookies, biscuit, cracker and pies)",
+      "source": "Same as default pending category-specific HFSS confirmation",
+      "verify_needed": true
+    },
+    "dairy": {
+      "added_sugar_high_g_per_100g": 22.5,
+      "saturated_fat_high_g_per_100g": 6.0,
+      "sodium_high_mg_per_100g": 900,
+      "note": "Full-fat dairy is expected to trip saturated_fat under a naive threshold; per project design, this is display-only unless combined with 1+ other high nutrient - do not treat plain full-fat dairy status as a bug",
+      "source": "Same as default pending category-specific confirmation",
+      "verify_needed": true
+    },
+    "confectionery": {
+      "added_sugar_high_g_per_100g": 22.5,
+      "saturated_fat_high_g_per_100g": 6.0,
+      "sodium_high_mg_per_100g": 900,
+      "fssai_category_match": "Appendix A category 5.0 (confectionery incl. 5.1 cocoa/chocolate, 5.2 hard/soft candy) - category confirmed, additive table not yet structured",
+      "source": "Same as default pending category-specific confirmation",
+      "verify_needed": true
+    },
+    "instant_noodles_pasta": {
+      "added_sugar_high_g_per_100g": 22.5,
+      "saturated_fat_high_g_per_100g": 6.0,
+      "sodium_high_mg_per_100g": 900,
+      "fssai_category_match": "Appendix A category 6.4.3 (CONFIRMED - 'Pre-cooked pastas and noodles and like products', the exact regulatory bucket for instant/Maggi-style noodles, distinct from 6.4.1 fresh and 6.4.2 dried)",
+      "source": "Same reconstructed draft figures as the default row. The expected High/High outcome on one noodles label was a consistency check only; it does not verify the cut-offs against a final FSSAI schedule.",
+      "verify_needed": true
+    }
+  },
+  "energy_display_only": {
+    "note": "energy_kcal is shown to the user (kcal per serving, %RDA where derivable using the confirmed FSSAI RDA reference above) but MUST NOT be used as an independent scoring trigger, per project design decision (nutrient-density fix for foods like nuts, oils, dairy)."
+  }
+}

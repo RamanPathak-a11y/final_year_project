@@ -1,0 +1,3164 @@
+{
+  "_meta": {
+    "version": "0.1",
+    "source": "FSSAI Compendium of Food Additives Regulations (20.12.2022, your upload), list 'A. List sorted by INS number'. The Compendium states this list is only for identifying additives and their synonyms and is the Codex list of 23.11.2005.",
+    "purpose": "Identification layer anchored to FSSAI's own document. Use it to turn an INS number printed on a label into a canonical name and technical function. It says NOTHING about whether an additive is permitted - status comes from additives.json and Appendix A.",
+    "rows": 521,
+    "known_limits": [
+      "Codex 2005 snapshot: newer INS numbers (for example 961 Neotame) and the 1400-series modified starches are absent.",
+      "Rows flagged needs_review had names that wrap across lines in the PDF; the name field may be a fragment. Check against the PDF before showing it to users.",
+      "technical_function is FSSAI's wording and can list several functions; map to the 27 official functional classes in fssai_category_rules.json when loading to MongoDB."
+    ],
+    "last_updated": "2026-09-24"
+  },
+  "ins_list": [
+    {
+      "sl": 1,
+      "ins": "100",
+      "name": "Curcumins",
+      "function": "Colour"
+    },
+    {
+      "sl": 2,
+      "ins": "100(i)",
+      "name": "Curcumin",
+      "function": "Colour"
+    },
+    {
+      "sl": 3,
+      "ins": "100(ii)",
+      "name": "Turmeric",
+      "function": "Colour"
+    },
+    {
+      "sl": 4,
+      "ins": "101",
+      "name": "Riboflavins",
+      "function": "Colour"
+    },
+    {
+      "sl": 5,
+      "ins": "101(i)",
+      "name": "Riboflavin",
+      "function": "Colour"
+    },
+    {
+      "sl": 6,
+      "ins": "101(ii)",
+      "name": "Riboflavin 5’-phosphate, sodium",
+      "function": "Colour"
+    },
+    {
+      "sl": 7,
+      "ins": "102",
+      "name": "Tartrazine",
+      "function": "Colour"
+    },
+    {
+      "sl": 8,
+      "ins": "103",
+      "name": "Alkanet",
+      "function": "Colour"
+    },
+    {
+      "sl": 9,
+      "ins": "104",
+      "name": "Quinoline yellow",
+      "function": "Colour"
+    },
+    {
+      "sl": 10,
+      "ins": "107",
+      "name": "Yellow 2G",
+      "function": "Colour"
+    },
+    {
+      "sl": 11,
+      "ins": "110",
+      "name": "Sunset yellow FCF",
+      "function": "Colour"
+    },
+    {
+      "sl": 12,
+      "ins": "120",
+      "name": "Carmines",
+      "function": "Colour"
+    },
+    {
+      "sl": 13,
+      "ins": "121",
+      "name": "Citrus red 2",
+      "function": "Colour"
+    },
+    {
+      "sl": 14,
+      "ins": "122",
+      "name": "Azorubine / Carmoisine",
+      "function": "Colour"
+    },
+    {
+      "sl": 15,
+      "ins": "123",
+      "name": "Amaranth",
+      "function": "Colour"
+    },
+    {
+      "sl": 16,
+      "ins": "124",
+      "name": "Ponceau 4R",
+      "function": "Colour"
+    },
+    {
+      "sl": 17,
+      "ins": "125",
+      "name": "Ponceau SX",
+      "function": "Colour"
+    },
+    {
+      "sl": 18,
+      "ins": "127",
+      "name": "Erythrosine",
+      "function": "Colour"
+    },
+    {
+      "sl": 19,
+      "ins": "128",
+      "name": "Red 2G",
+      "function": "Colour"
+    },
+    {
+      "sl": 20,
+      "ins": "129",
+      "name": "Allurared AC/Fast Red E",
+      "function": "Colour"
+    },
+    {
+      "sl": 21,
+      "ins": "130",
+      "name": "Manascorubin",
+      "function": "Colour"
+    },
+    {
+      "sl": 22,
+      "ins": "131",
+      "name": "Patent blue V",
+      "function": "Colour"
+    },
+    {
+      "sl": 23,
+      "ins": "132",
+      "name": "Indigotine",
+      "function": "Colour"
+    },
+    {
+      "sl": 24,
+      "ins": "133",
+      "name": "Brilliant blue FCF",
+      "function": "Colour"
+    },
+    {
+      "sl": 25,
+      "ins": "140",
+      "name": "Chlorophyll",
+      "function": "Colour"
+    },
+    {
+      "sl": 26,
+      "ins": "141",
+      "name": "Copper chlorophylls",
+      "function": "Colour"
+    },
+    {
+      "sl": 27,
+      "ins": "141(i)",
+      "name": "Chlorophyll copper complex,",
+      "function": "Colour Chlorophyll copper complex, sodium"
+    },
+    {
+      "sl": 28,
+      "ins": "141(ii)",
+      "name": "and potassium Salts",
+      "function": "Colour",
+      "needs_review": true
+    },
+    {
+      "sl": 29,
+      "ins": "142",
+      "name": "Green S",
+      "function": "Colour"
+    },
+    {
+      "sl": 30,
+      "ins": "143",
+      "name": "Fast green FCF",
+      "function": "Colour"
+    },
+    {
+      "sl": 31,
+      "ins": "150a",
+      "name": "Caramel I-plain",
+      "function": "Colour"
+    },
+    {
+      "sl": 32,
+      "ins": "150b",
+      "name": "Caramel II – caustic sulphite process",
+      "function": "Colour"
+    },
+    {
+      "sl": 33,
+      "ins": "150c",
+      "name": "Caramel III – ammonia process",
+      "function": "Colour Caramel IV-ammonia sulphite"
+    },
+    {
+      "sl": 34,
+      "ins": "150d",
+      "name": "Process",
+      "function": "Colour"
+    },
+    {
+      "sl": 35,
+      "ins": "151",
+      "name": "Brilliant black PN",
+      "function": "Colour"
+    },
+    {
+      "sl": 36,
+      "ins": "152",
+      "name": "Carbon black (hydrocarbon)",
+      "function": "Colour"
+    },
+    {
+      "sl": 37,
+      "ins": "153",
+      "name": "Vegetable carbon",
+      "function": "Colour"
+    },
+    {
+      "sl": 38,
+      "ins": "154",
+      "name": "Brown FK",
+      "function": "Colour"
+    },
+    {
+      "sl": 39,
+      "ins": "155",
+      "name": "Brown HT",
+      "function": "Colour"
+    },
+    {
+      "sl": 40,
+      "ins": "160a",
+      "name": "Carotenes",
+      "function": "Colour"
+    },
+    {
+      "sl": 41,
+      "ins": "160a(i)",
+      "name": "Beta-carotene (synthetic)",
+      "function": "Colour"
+    },
+    {
+      "sl": 42,
+      "ins": "160a(ii)",
+      "name": "Natural extracts",
+      "function": "Colour"
+    },
+    {
+      "sl": 43,
+      "ins": "160b",
+      "name": "Annatto extracts",
+      "function": "Colour"
+    },
+    {
+      "sl": 44,
+      "ins": "160c",
+      "name": "Paprika Oleoresins",
+      "function": "Colour"
+    },
+    {
+      "sl": 45,
+      "ins": "160d",
+      "name": "Lycopene",
+      "function": "Colour"
+    },
+    {
+      "sl": 46,
+      "ins": "160e",
+      "name": "Beta-apo-carotental",
+      "function": "Colour Beta-apo-8’-carotenic acid, methyl or"
+    },
+    {
+      "sl": 47,
+      "ins": "160f",
+      "name": "ethyl ester",
+      "function": "Colour",
+      "needs_review": true
+    },
+    {
+      "sl": 48,
+      "ins": "161a",
+      "name": "Flavoxanthin",
+      "function": "Colour"
+    },
+    {
+      "sl": 49,
+      "ins": "161b",
+      "name": "Lutein",
+      "function": "Colour"
+    },
+    {
+      "sl": 50,
+      "ins": "161c",
+      "name": "Krytoxanthin",
+      "function": "Colour"
+    },
+    {
+      "sl": 51,
+      "ins": "161d",
+      "name": "Rubixanthin",
+      "function": "Colour"
+    },
+    {
+      "sl": 52,
+      "ins": "161e",
+      "name": "Violoxanthin",
+      "function": "Colour"
+    },
+    {
+      "sl": 53,
+      "ins": "161f",
+      "name": "Rhodoxanthin",
+      "function": "Colour"
+    },
+    {
+      "sl": 54,
+      "ins": "161g",
+      "name": "Canthaxanthin",
+      "function": "Colour"
+    },
+    {
+      "sl": 55,
+      "ins": "162",
+      "name": "Beet red",
+      "function": "Colour"
+    },
+    {
+      "sl": 56,
+      "ins": "163",
+      "name": "Anthocyanins",
+      "function": "Colour"
+    },
+    {
+      "sl": 57,
+      "ins": "163(i)",
+      "name": "Anthocyanins",
+      "function": "Colour"
+    },
+    {
+      "sl": 58,
+      "ins": "163(ii)",
+      "name": "Grape skin extract",
+      "function": "Colour"
+    },
+    {
+      "sl": 59,
+      "ins": "163(iii)",
+      "name": "Blackcurrant extract",
+      "function": "Colour"
+    },
+    {
+      "sl": 60,
+      "ins": "164",
+      "name": "Gardenia yellow",
+      "function": "Colour"
+    },
+    {
+      "sl": 61,
+      "ins": "166",
+      "name": "Sandalwood",
+      "function": "Colour Surface colourant, anticaking agent"
+    },
+    {
+      "sl": 62,
+      "ins": "170",
+      "name": "Calcium carbonates",
+      "function": "stabilizer"
+    },
+    {
+      "sl": 63,
+      "ins": "170(i)",
+      "name": "Calcium carbonate",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 64,
+      "ins": "170(ii)",
+      "name": "Calcium hydrogen carbonate",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 65,
+      "ins": "171",
+      "name": "Titanium dioxide",
+      "function": "Colour"
+    },
+    {
+      "sl": 66,
+      "ins": "172",
+      "name": "Iron oxides",
+      "function": "Colour"
+    },
+    {
+      "sl": 67,
+      "ins": "172(i)",
+      "name": "Iron oxide, black",
+      "function": "Colour"
+    },
+    {
+      "sl": 68,
+      "ins": "172(ii)",
+      "name": "Iron oxide, red",
+      "function": "Colour"
+    },
+    {
+      "sl": 69,
+      "ins": "172(iii)",
+      "name": "Iron oxide, yellow",
+      "function": "Colour"
+    },
+    {
+      "sl": 70,
+      "ins": "173",
+      "name": "Aluminium",
+      "function": "Colour"
+    },
+    {
+      "sl": 71,
+      "ins": "174",
+      "name": "Silver",
+      "function": "Colour"
+    },
+    {
+      "sl": 72,
+      "ins": "175",
+      "name": "Gold",
+      "function": "Colour"
+    },
+    {
+      "sl": 73,
+      "ins": "180",
+      "name": "Lithol rubine BK",
+      "function": "Colour"
+    },
+    {
+      "sl": 74,
+      "ins": "181",
+      "name": "Tannins, food grade",
+      "function": "Colour, emulsifier, stabilizer, thickener"
+    },
+    {
+      "sl": 75,
+      "ins": "182",
+      "name": "Orchil",
+      "function": "Colour"
+    },
+    {
+      "sl": 76,
+      "ins": "200",
+      "name": "Sorbic acid",
+      "function": "Preservative"
+    },
+    {
+      "sl": 77,
+      "ins": "201",
+      "name": "Sodium sorbate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 78,
+      "ins": "202",
+      "name": "Potassium sorbate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 79,
+      "ins": "203",
+      "name": "Calcium sorbate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 80,
+      "ins": "209",
+      "name": "Heptyl p-hydroxybenzoate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 81,
+      "ins": "210",
+      "name": "Benzoic acid",
+      "function": "Preservative"
+    },
+    {
+      "sl": 82,
+      "ins": "211",
+      "name": "Sodium benzoate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 83,
+      "ins": "212",
+      "name": "Potassium benzoate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 84,
+      "ins": "213",
+      "name": "Calcium benzoate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 85,
+      "ins": "214",
+      "name": "Ethyl p-hydroxybenzoate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 86,
+      "ins": "215",
+      "name": "Sodium ethyl p-hydroxybenzoate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 87,
+      "ins": "216",
+      "name": "Propyl p-hydroxybenzoate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 88,
+      "ins": "217",
+      "name": "Sodium propyl p-hydroxybenzoate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 89,
+      "ins": "218",
+      "name": "Methyl p-hydroxybenzoate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 90,
+      "ins": "219",
+      "name": "Sodium methyl p-hydroxybenzoate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 91,
+      "ins": "220",
+      "name": "Sulphur dioxide",
+      "function": "Preservative, antioxidant"
+    },
+    {
+      "sl": 92,
+      "ins": "221",
+      "name": "Sodium sulphite",
+      "function": "Preservative, antioxidant"
+    },
+    {
+      "sl": 93,
+      "ins": "222",
+      "name": "Sodium hydrogen sulphite",
+      "function": "Preservative, antioxidant"
+    },
+    {
+      "sl": 94,
+      "ins": "223",
+      "name": "Sodium metabisulphite",
+      "function": "Preservative, bleaching agent, antioxidant"
+    },
+    {
+      "sl": 95,
+      "ins": "224",
+      "name": "Potassium metabisulphite",
+      "function": "Preservative, antioxidant"
+    },
+    {
+      "sl": 96,
+      "ins": "225",
+      "name": "Potassium sulphite",
+      "function": "Preservative, antioxidant"
+    },
+    {
+      "sl": 97,
+      "ins": "226",
+      "name": "Calcium sulphite",
+      "function": "Preservative, antioxidant"
+    },
+    {
+      "sl": 98,
+      "ins": "227",
+      "name": "Calcium hydrogen sulphite",
+      "function": "Preservative, antioxidant"
+    },
+    {
+      "sl": 99,
+      "ins": "228",
+      "name": "Potassium bisulphate",
+      "function": "Preservative, antioxidant"
+    },
+    {
+      "sl": 100,
+      "ins": "230",
+      "name": "Diphenyl",
+      "function": "Preservative"
+    },
+    {
+      "sl": 101,
+      "ins": "231",
+      "name": "Ortho-phenylphenol",
+      "function": "Preservative"
+    },
+    {
+      "sl": 102,
+      "ins": "232",
+      "name": "Sodium o-phenylphenol",
+      "function": "Preservative"
+    },
+    {
+      "sl": 103,
+      "ins": "233",
+      "name": "Thiabendazole",
+      "function": "Preservative"
+    },
+    {
+      "sl": 104,
+      "ins": "234",
+      "name": "Nisin",
+      "function": "Preservative"
+    },
+    {
+      "sl": 105,
+      "ins": "235",
+      "name": "Pimaricin (natamycin)",
+      "function": "Preservative"
+    },
+    {
+      "sl": 106,
+      "ins": "236",
+      "name": "Formic acid",
+      "function": "Preservative"
+    },
+    {
+      "sl": 107,
+      "ins": "237",
+      "name": "Sodium formate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 108,
+      "ins": "238",
+      "name": "Calcium formate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 109,
+      "ins": "239",
+      "name": "Hexamethylene tetramine",
+      "function": "Preservative"
+    },
+    {
+      "sl": 110,
+      "ins": "240",
+      "name": "Formaldehyde",
+      "function": "Preservative"
+    },
+    {
+      "sl": 111,
+      "ins": "241",
+      "name": "Gum guaicum",
+      "function": "Preservative"
+    },
+    {
+      "sl": 112,
+      "ins": "242",
+      "name": "Dimethyl dicarbonate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 113,
+      "ins": "249",
+      "name": "Potassium nitrite",
+      "function": "Preservative, colour fixative"
+    },
+    {
+      "sl": 114,
+      "ins": "250",
+      "name": "Sodium nitrite",
+      "function": "Preservative, colour fixative"
+    },
+    {
+      "sl": 115,
+      "ins": "251",
+      "name": "Sodium nitrate",
+      "function": "Preservative, colour fixative"
+    },
+    {
+      "sl": 116,
+      "ins": "252",
+      "name": "Potassium nitrate",
+      "function": "Preservative, colour fixative"
+    },
+    {
+      "sl": 117,
+      "ins": "260",
+      "name": "Acetic acid, glacial",
+      "function": "Preservative, acidity regulator"
+    },
+    {
+      "sl": 118,
+      "ins": "261",
+      "name": "Potassium acetates",
+      "function": "Preservative, acidity regulator"
+    },
+    {
+      "sl": 119,
+      "ins": "261(i)",
+      "name": "Potassium acetate",
+      "function": "Preservative, acidity regulator"
+    },
+    {
+      "sl": 120,
+      "ins": "261(ii)",
+      "name": "Potassium diacetate",
+      "function": "Preservative, acidity regulator Preservative, acidity regulator"
+    },
+    {
+      "sl": 121,
+      "ins": "262",
+      "name": "Sodium acetates",
+      "function": "Sequestrant Preservative, acidity regulator"
+    },
+    {
+      "sl": 122,
+      "ins": "262(i)",
+      "name": "Sodium acetate",
+      "function": "Sequestrant Preservative, acidity regulator"
+    },
+    {
+      "sl": 123,
+      "ins": "262(ii)",
+      "name": "Sodium diacetate",
+      "function": "Sequestrant"
+    },
+    {
+      "sl": 124,
+      "ins": "263",
+      "name": "Calcium acetate",
+      "function": "Preservative, stabilizer, acidity Regulator"
+    },
+    {
+      "sl": 125,
+      "ins": "264",
+      "name": "Ammonium acetate",
+      "function": "Acidity regulator"
+    },
+    {
+      "sl": 126,
+      "ins": "265",
+      "name": "Dehydroacetic acid",
+      "function": "Preservative"
+    },
+    {
+      "sl": 127,
+      "ins": "266",
+      "name": "Sodium dehydroacetate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 128,
+      "ins": "270",
+      "name": "Lactic acid (L-, D—and Dl-)",
+      "function": "Acidity regulator"
+    },
+    {
+      "sl": 129,
+      "ins": "280",
+      "name": "Propionic acid",
+      "function": "Preservative"
+    },
+    {
+      "sl": 130,
+      "ins": "281",
+      "name": "Sodium propionate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 131,
+      "ins": "282",
+      "name": "Calcium propionate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 132,
+      "ins": "283",
+      "name": "Potassium propionate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 133,
+      "ins": "290",
+      "name": "Carbon dioxide",
+      "function": "Carbonating agent, Packing agent"
+    },
+    {
+      "sl": 134,
+      "ins": "296",
+      "name": "Malic acid (DL-L-)",
+      "function": "Acidity regulator, flavouring agent."
+    },
+    {
+      "sl": 135,
+      "ins": "297",
+      "name": "Fumaric acid",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 136,
+      "ins": "300",
+      "name": "Ascorbic acid (L)",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 137,
+      "ins": "301",
+      "name": "Sodium ascorbate",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 138,
+      "ins": "302",
+      "name": "Calcium ascorbate",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 139,
+      "ins": "303",
+      "name": "Potassium ascorbate",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 140,
+      "ins": "304",
+      "name": "Ascorbyl palmitate",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 141,
+      "ins": "305",
+      "name": "Ascorbyl stearate",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 142,
+      "ins": "306",
+      "name": "Mixed tocopherols",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 143,
+      "ins": "307",
+      "name": "Alpha-tocopherol",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 144,
+      "ins": "308",
+      "name": "Synthetic gamma-tocopherol",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 145,
+      "ins": "309",
+      "name": "Synthetic delta-tocopherol",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 146,
+      "ins": "310",
+      "name": "Propyl gallate",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 147,
+      "ins": "311",
+      "name": "Octyl gallate",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 148,
+      "ins": "312",
+      "name": "Dodecyl gallate",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 149,
+      "ins": "313",
+      "name": "Ethyl gallate",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 150,
+      "ins": "314",
+      "name": "Guaiac resin",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 151,
+      "ins": "315",
+      "name": "Isoascorbic acid",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 152,
+      "ins": "316",
+      "name": "Sodium isoascorbate",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 153,
+      "ins": "317",
+      "name": "Potassium isoascorbate",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 154,
+      "ins": "318",
+      "name": "Calcium isoascrobate",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 155,
+      "ins": "319",
+      "name": "Tertiary butylhydroquinone",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 156,
+      "ins": "320",
+      "name": "Butylated hydroxyanisole",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 157,
+      "ins": "321",
+      "name": "Butylated hydroxytoluene",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 158,
+      "ins": "322",
+      "name": "Lecithins",
+      "function": "Antioxidant, emulsifier"
+    },
+    {
+      "sl": 159,
+      "ins": "323",
+      "name": "Anoxomer",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 160,
+      "ins": "324",
+      "name": "Ethoxyquin",
+      "function": "Antioxidant antioxidant, synergist, humectant, bulking"
+    },
+    {
+      "sl": 161,
+      "ins": "325",
+      "name": "Sodium lactate",
+      "function": "agent"
+    },
+    {
+      "sl": 162,
+      "ins": "326",
+      "name": "Potassium lactate",
+      "function": "antioxidant, synergist, acidity Regulator"
+    },
+    {
+      "sl": 163,
+      "ins": "327",
+      "name": "Calcium lactate",
+      "function": "acidity regulator, flour treatment agent"
+    },
+    {
+      "sl": 164,
+      "ins": "328",
+      "name": "Ammonium lactate",
+      "function": "acidity regulator, flour treatment agent"
+    },
+    {
+      "sl": 165,
+      "ins": "329",
+      "name": "Magnesium lactate (D-,L-)",
+      "function": "acidity regulator, flour treatment agent"
+    },
+    {
+      "sl": 166,
+      "ins": "330",
+      "name": "Citric acid",
+      "function": "acidity regulator, synergist for Sequestrant acidity regulator, sequestrant emulsifier"
+    },
+    {
+      "sl": 167,
+      "ins": "331",
+      "name": "Sodium citrates",
+      "function": "stabilizer acidity regulator, sequestrant emulsifer"
+    },
+    {
+      "sl": 168,
+      "ins": "331(i)",
+      "name": "Sodium dihydrogen citrate",
+      "function": "stabilizer acidity regulator, stabilizer, sequestrant"
+    },
+    {
+      "sl": 169,
+      "ins": "331(ii)",
+      "name": "Disodium monohydrogen citrate",
+      "function": "emulsifier acidity regulator, sequestrant, emulsifier"
+    },
+    {
+      "sl": 170,
+      "ins": "331(iii)",
+      "name": "Trisodium citrate",
+      "function": "Stabilizer"
+    },
+    {
+      "sl": 171,
+      "ins": "332",
+      "name": "Potassium citrates",
+      "function": "acidity regulator, sequestrant, Stabilizer"
+    },
+    {
+      "sl": 172,
+      "ins": "332(i)",
+      "name": "Potassium dihydrogen citrate",
+      "function": "acidity regulator, sequestrant, Stabilizer"
+    },
+    {
+      "sl": 173,
+      "ins": "332(ii)",
+      "name": "Tripotassium citrate",
+      "function": "acidity regulator, sequestrant, Stabilizer acidity regulator, firming agent"
+    },
+    {
+      "sl": 174,
+      "ins": "333",
+      "name": "calcium citrates",
+      "function": "Sequestrant acidity regulator, sequestrant, antioxidant",
+      "needs_review": true
+    },
+    {
+      "sl": 175,
+      "ins": "334",
+      "name": "Tartaric acid [L(+)-]",
+      "function": "synergist"
+    },
+    {
+      "sl": 176,
+      "ins": "335",
+      "name": "Sodium tartrates",
+      "function": "Stabilizer, sequestrant"
+    },
+    {
+      "sl": 177,
+      "ins": "335(i)",
+      "name": "Monosodium tartrate",
+      "function": "Stabilizer, sequestrant"
+    },
+    {
+      "sl": 178,
+      "ins": "335(ii)",
+      "name": "Disodium tartrate",
+      "function": "Stabilizer, sequestrant"
+    },
+    {
+      "sl": 179,
+      "ins": "336",
+      "name": "Potassium tartrate",
+      "function": "Stabilizer, sequestrant"
+    },
+    {
+      "sl": 180,
+      "ins": "336(i)",
+      "name": "Monopotassium tartrate",
+      "function": "Stabilizer, sequestrant"
+    },
+    {
+      "sl": 181,
+      "ins": "336(ii)",
+      "name": "Dipotassium tartrate",
+      "function": "Stabilizer, sequestrant"
+    },
+    {
+      "sl": 182,
+      "ins": "337",
+      "name": "Potassium sodium tartrate",
+      "function": "Stabilizer, sequestrant"
+    },
+    {
+      "sl": 183,
+      "ins": "338",
+      "name": "Orthophosphoric acid",
+      "function": "acidity regulator, antioxidant Synergist acidity regulator, texturizer, sequestrant, stabilizer Emulsifier, water retention"
+    },
+    {
+      "sl": 184,
+      "ins": "339",
+      "name": "Sodium phosphates",
+      "function": "agent Acidity regulator, texturizer, Sequestrant, stabilizer, Emulsifier, water retention"
+    },
+    {
+      "sl": 185,
+      "ins": "339(i)",
+      "name": "Monosodium orthophosphate",
+      "function": "agent acidity regulator, texturizer, sequestrant, stabilizer Emulsifier, water retention"
+    },
+    {
+      "sl": 186,
+      "ins": "339(ii)",
+      "name": "Disodium orthophosphate",
+      "function": "agent sequestrant, stabilizer, Emulsifier, water retention agent, acidity regulator"
+    },
+    {
+      "sl": 187,
+      "ins": "339(iii)",
+      "name": "Trisodium orthophosphate",
+      "function": "Texturizer acidity regulator, texturizer, sequestrant, stabilizer, Emulsifier, water retention"
+    },
+    {
+      "sl": 188,
+      "ins": "340",
+      "name": "Potassium Phosphates",
+      "function": "Agent acidity regulator, texturizer, sequestrant, stabilizer Emulsifier, water"
+    },
+    {
+      "sl": 189,
+      "ins": "340(i)",
+      "name": "Monopotassium orthophosphate",
+      "function": "retention Agent acidity regulator, texturizer, sequestrant, stabilizer, Emulsifier, water retention"
+    },
+    {
+      "sl": 190,
+      "ins": "340(ii)",
+      "name": "Dipotassium orthophosphate",
+      "function": "Agent acidity regulator, texturizer, sequestrant, stabilizer, Emulsifier, water retention"
+    },
+    {
+      "sl": 191,
+      "ins": "340(iii)",
+      "name": "Tripotassium orthophosphate",
+      "function": "Agent acidity regulator, texturizer, water retention agent, flour treatment agent, raising agent, firming agent, anticaking"
+    },
+    {
+      "sl": 192,
+      "ins": "341",
+      "name": "Calcium phosphates",
+      "function": "agent acidity regulator, texturizer, water retention agent, flour treatment agent"
+    },
+    {
+      "sl": 193,
+      "ins": "341(i)",
+      "name": "Monocalcium orthophosphate",
+      "function": "firming agent, anticaking agent acidity regulator, texturizer, flour treatment agent, raising agent, firming"
+    },
+    {
+      "sl": 194,
+      "ins": "341(ii)",
+      "name": "Dicalcium orthophosphate",
+      "function": "agent, anticaking Agent acidity regulator, texturizer, water retention agent, flour treatment agent, firming agent"
+    },
+    {
+      "sl": 195,
+      "ins": "341(iii)",
+      "name": "Tricalcium orthophosphate",
+      "function": "anticaking agent acidity regulator, flour"
+    },
+    {
+      "sl": 196,
+      "ins": "342",
+      "name": "Ammonium phosphates",
+      "function": "treatment agent acidity regulator, flour"
+    },
+    {
+      "sl": 197,
+      "ins": "342(i)",
+      "name": "Monoamonium orthophosphate",
+      "function": "treatment agent acidity regulator, flour"
+    },
+    {
+      "sl": 198,
+      "ins": "342(ii)",
+      "name": "Diammonium orthophosphate",
+      "function": "treatment agent acidity regulator, anticaking"
+    },
+    {
+      "sl": 199,
+      "ins": "343",
+      "name": "Magnesium phosphates",
+      "function": "Agent acidity regulator, anticaking"
+    },
+    {
+      "sl": 200,
+      "ins": "343(i)",
+      "name": "Monomagnesium orthophosphate",
+      "function": "Agent acidity regluator, anticaking"
+    },
+    {
+      "sl": 201,
+      "ins": "343(ii)",
+      "name": "Dimagnesium orthophosphate",
+      "function": "Agent acidity regulator, anticaking"
+    },
+    {
+      "sl": 202,
+      "ins": "343(iii)",
+      "name": "Trimagnesium orthophosphate",
+      "function": "Agent"
+    },
+    {
+      "sl": 203,
+      "ins": "344",
+      "name": "Lecithin citrate",
+      "function": "Preservative"
+    },
+    {
+      "sl": 204,
+      "ins": "345",
+      "name": "Magnesium citrate",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 205,
+      "ins": "349",
+      "name": "Ammonium malate",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 206,
+      "ins": "350",
+      "name": "Sodium malates",
+      "function": "acidity regulator, humectant"
+    },
+    {
+      "sl": 207,
+      "ins": "350(i)",
+      "name": "Sodium hydrogen malate",
+      "function": "acidity regulator, humectant"
+    },
+    {
+      "sl": 208,
+      "ins": "350(ii)",
+      "name": "Sodium malate",
+      "function": "acidity regulator, humectant"
+    },
+    {
+      "sl": 209,
+      "ins": "351",
+      "name": "Potassium malates.",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 210,
+      "ins": "351(i)",
+      "name": "Potassium hydrogen malate",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 211,
+      "ins": "351(ii)",
+      "name": "Potassium malate",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 212,
+      "ins": "352",
+      "name": "Calcium malates",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 213,
+      "ins": "352(i)",
+      "name": "Calcium hydrogen malate",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 214,
+      "ins": "352(ii)",
+      "name": "Calcium malate",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 215,
+      "ins": "353",
+      "name": "Metatartaric acid",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 216,
+      "ins": "354",
+      "name": "Calcium tartrate",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 217,
+      "ins": "355",
+      "name": "Adipic acid",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 218,
+      "ins": "356",
+      "name": "Sodium adipates",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 219,
+      "ins": "357",
+      "name": "Potassium adipates",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 220,
+      "ins": "359",
+      "name": "Ammonium adipates",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 221,
+      "ins": "363",
+      "name": "Succinic acid",
+      "function": "acidity regulator acidity regulator, flavour"
+    },
+    {
+      "sl": 222,
+      "ins": "364(i)",
+      "name": "Monosodium succinate",
+      "function": "Enhancer acidity regulator, flavour"
+    },
+    {
+      "sl": 223,
+      "ins": "364(ii)",
+      "name": "Disodium succinate",
+      "function": "Enhancer"
+    },
+    {
+      "sl": 224,
+      "ins": "365",
+      "name": "Sodium fumarates",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 225,
+      "ins": "366",
+      "name": "Potassium fumarates",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 226,
+      "ins": "367",
+      "name": "Calcium fumarates",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 227,
+      "ins": "368",
+      "name": "Ammonium fumarates",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 228,
+      "ins": "370",
+      "name": "1, 4-Heptonolactone",
+      "function": "acidity regulator, sequestrant"
+    },
+    {
+      "sl": 229,
+      "ins": "375",
+      "name": "Nicotinic acid",
+      "function": "Colour retention agent"
+    },
+    {
+      "sl": 230,
+      "ins": "380",
+      "name": "Ammonium citrates",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 231,
+      "ins": "381",
+      "name": "Ferric ammonium citrate",
+      "function": "anticaking agent Thickener, gelling agent"
+    },
+    {
+      "sl": 232,
+      "ins": "383",
+      "name": "Calcium glycerophosphate",
+      "function": "Stabilizer Antioxidant, Preservative"
+    },
+    {
+      "sl": 233,
+      "ins": "384",
+      "name": "Isopropyl citrates",
+      "function": "Sequestrant Antioxidant, Preservative, Calcium disodium ethylene-"
+    },
+    {
+      "sl": 234,
+      "ins": "385",
+      "name": "diamine-tetra-acetate",
+      "function": "Sequestrant Disodium ethylene-diamine-tetra-   Antioxidant, Preservative",
+      "needs_review": true
+    },
+    {
+      "sl": 235,
+      "ins": "386",
+      "name": "acetate",
+      "function": "Sequestrant",
+      "needs_review": true
+    },
+    {
+      "sl": 236,
+      "ins": "387",
+      "name": "Oxy stearin",
+      "function": "Antioxidant, sequestrant"
+    },
+    {
+      "sl": 237,
+      "ins": "388",
+      "name": "Thiodipropionic acid",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 238,
+      "ins": "389",
+      "name": "Dilauryl thiodipropionate",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 239,
+      "ins": "390",
+      "name": "Distearyl thiodipropionate",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 240,
+      "ins": "391",
+      "name": "Phytic acid",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 241,
+      "ins": "399",
+      "name": "Calcium lactobionate",
+      "function": "Stabilizer"
+    },
+    {
+      "sl": 242,
+      "ins": "400",
+      "name": "Alginic acid",
+      "function": "Thickener, stabilizer Thickener, stabilizer, gelling"
+    },
+    {
+      "sl": 243,
+      "ins": "401",
+      "name": "Sodium alginate",
+      "function": "Agent"
+    },
+    {
+      "sl": 244,
+      "ins": "402",
+      "name": "Potassium alginate",
+      "function": "Thickener, stabilizer"
+    },
+    {
+      "sl": 245,
+      "ins": "403",
+      "name": "Ammonium alginate",
+      "function": "Thickener, stabilizer Thickener, stabilizer, gelling"
+    },
+    {
+      "sl": 246,
+      "ins": "404",
+      "name": "Calcium alginate",
+      "function": "Agent, antifoaming agent"
+    },
+    {
+      "sl": 247,
+      "ins": "405",
+      "name": "Propylene glycol alginate",
+      "function": "Thickener, emulsifier"
+    },
+    {
+      "sl": 248,
+      "ins": "406",
+      "name": "Agar",
+      "function": "Thickener, gelling agent, Stabilizer Carrageenan and its Na, K"
+    },
+    {
+      "sl": 249,
+      "ins": "407",
+      "name": "NH4 salts (includes furcellaran)",
+      "function": "Stabilizer"
+    },
+    {
+      "sl": 250,
+      "ins": "407a",
+      "name": "Processed Euchema Seaweed (PES)",
+      "function": "Thickener, stabilizer Thickener, gelling agent"
+    },
+    {
+      "sl": 251,
+      "ins": "408",
+      "name": "Bakers yeast glycan",
+      "function": "Stabilizer Thickener, gelling agent"
+    },
+    {
+      "sl": 252,
+      "ins": "409",
+      "name": "Arabinogalactan",
+      "function": "Stabilizer"
+    },
+    {
+      "sl": 253,
+      "ins": "410",
+      "name": "Carob bean gum",
+      "function": "Thickener, Stabilizer"
+    },
+    {
+      "sl": 254,
+      "ins": "411",
+      "name": "Oat gum",
+      "function": "Thickener, Stabilizer Thickener, Stabilizer"
+    },
+    {
+      "sl": 255,
+      "ins": "412",
+      "name": "Guar gum",
+      "function": "Emulsifier Thickener, Stabilizer"
+    },
+    {
+      "sl": 256,
+      "ins": "413",
+      "name": "Tragacanth gum",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 257,
+      "ins": "414",
+      "name": "Gum arabic (acacia gum)",
+      "function": "Thickener, Stabilizer Thickener, Stabilizer"
+    },
+    {
+      "sl": 258,
+      "ins": "415",
+      "name": "Xanthan gum",
+      "function": "emulsifier, foaming agent"
+    },
+    {
+      "sl": 259,
+      "ins": "416",
+      "name": "Karaya gum",
+      "function": "Thickener, Stabilizer"
+    },
+    {
+      "sl": 260,
+      "ins": "417",
+      "name": "Tara gum",
+      "function": "Thickener, Stabilizer Thickener, Stabilizer, gelling"
+    },
+    {
+      "sl": 261,
+      "ins": "418",
+      "name": "Gellan gum",
+      "function": "Agent Thickener, Stabilizer"
+    },
+    {
+      "sl": 262,
+      "ins": "419",
+      "name": "Gum ghatti",
+      "function": "Emulsifier Sweetener, Humectant, sequestrant, Texturizer"
+    },
+    {
+      "sl": 263,
+      "ins": "420",
+      "name": "Sorbitol and sorbitol syrup",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 264,
+      "ins": "421",
+      "name": "Mannitol",
+      "function": "Sweetener, anticaking agent"
+    },
+    {
+      "sl": 265,
+      "ins": "422",
+      "name": "Glycerol",
+      "function": "Humectant, bodying agent"
+    },
+    {
+      "sl": 266,
+      "ins": "424",
+      "name": "Curd lan",
+      "function": "Thickener, Stabilizer"
+    },
+    {
+      "sl": 267,
+      "ins": "425",
+      "name": "Konjac flour",
+      "function": "Thickener"
+    },
+    {
+      "sl": 268,
+      "ins": "429",
+      "name": "Peptones",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 269,
+      "ins": "430",
+      "name": "Polyoxyethylene (8) stearate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 270,
+      "ins": "431",
+      "name": "Polyoxyethylene (40) stearate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 271,
+      "ins": "432",
+      "name": "Polyoxyethylene (20) sorbitan",
+      "function": "Emulsifier, dispersing agent Monolaurate Polyoxyethylene (20) sorbitan"
+    },
+    {
+      "sl": 272,
+      "ins": "433",
+      "name": "Monoleate",
+      "function": "Emulsifier, dispersing agent Polyoxyethylene (20) sorbitan"
+    },
+    {
+      "sl": 273,
+      "ins": "434",
+      "name": "Monopalmitate",
+      "function": "Emulsifier, dispersing agent Polyoxyethylene (20) sorbitan"
+    },
+    {
+      "sl": 274,
+      "ins": "435",
+      "name": "Monostearate",
+      "function": "Emulsifier, dispersing agent Polyoxyethylene (20) sorbitan"
+    },
+    {
+      "sl": 275,
+      "ins": "436",
+      "name": "Tristearate",
+      "function": "Emulsifier, dispersing agent Thickener"
+    },
+    {
+      "sl": 276,
+      "ins": "440",
+      "name": "Pectins",
+      "function": "Stabilizer, gelling agent Superglycerinated hydrogenated"
+    },
+    {
+      "sl": 277,
+      "ins": "441",
+      "name": "rapeseed oil",
+      "function": "Emulsifier Ammonium salts of phosphatidic",
+      "needs_review": true
+    },
+    {
+      "sl": 278,
+      "ins": "442",
+      "name": "Acid",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 279,
+      "ins": "443",
+      "name": "Brominated vegetable oil",
+      "function": "Emulsifier, stabilizer"
+    },
+    {
+      "sl": 280,
+      "ins": "444",
+      "name": "Sucrose acetate isobutyrate",
+      "function": "Emulsifier, stabilizer"
+    },
+    {
+      "sl": 281,
+      "ins": "445",
+      "name": "Glycerol esters of wood resin",
+      "function": "Emulsifier, stabilizer"
+    },
+    {
+      "sl": 282,
+      "ins": "446",
+      "name": "Succistearin",
+      "function": "Emulsifier acidity regulator, texturizer, sequestrant, stabilizer, Emulsifier, water retention"
+    },
+    {
+      "sl": 283,
+      "ins": "450",
+      "name": "Diphosphates",
+      "function": "Agent acidity regulator, texturizer, sequestrant, stabilizer"
+    },
+    {
+      "sl": 284,
+      "ins": "450(i)",
+      "name": "Disodium diphosphate",
+      "function": "Emulsifier, water retention Agent acidity regulator, texturizer, sequestrant, stabilizer, water retention"
+    },
+    {
+      "sl": 285,
+      "ins": "450(ii)",
+      "name": "Trisodium diphosphate",
+      "function": "Agent acidity regulator, texturizer, sequestrant, stabilizer, Emulsifier, water retention"
+    },
+    {
+      "sl": 286,
+      "ins": "450(iii)",
+      "name": "Tetrasodium diphosphate",
+      "function": "Agent acidity regulator, texturizer, sequestrant, stabilizer, Emulsifier, water retention"
+    },
+    {
+      "sl": 287,
+      "ins": "450(iv)",
+      "name": "Dipotassium diphosphate",
+      "function": "Agent Emulsifier, Stabilizer, acidity regulator, raising agent Sequestrant, water retention"
+    },
+    {
+      "sl": 288,
+      "ins": "450(v)",
+      "name": "Tetrapotassium diphosphate",
+      "function": "Agent acidity regulator, texturizer, sequestrant stabilizer, Emulsifier, water retention"
+    },
+    {
+      "sl": 289,
+      "ins": "450(vi)",
+      "name": "Dicalcium diphosphate",
+      "function": "Agent Emulsifier, raising agent, stabilizer, sequestrant, acidity"
+    },
+    {
+      "sl": 290,
+      "ins": "450(vii)",
+      "name": "Calcium dihydrogen diphosphate",
+      "function": "regulator, water retention agent acidity regulator, texturizer, sequestrant, stabilizer, Agent Sequestrant, acidity regulator"
+    },
+    {
+      "sl": 291,
+      "ins": "450(viii)",
+      "name": "Dimagnesium diphosphate",
+      "function": "Emulsifier, water retention"
+    },
+    {
+      "sl": 292,
+      "ins": "451",
+      "name": "Triphosphates",
+      "function": "Texturizer Sequestrant, acidity regulator"
+    },
+    {
+      "sl": 293,
+      "ins": "451(i)",
+      "name": "Pentasodium",
+      "function": "Texturizer Sequestrant, acidity regulator"
+    },
+    {
+      "sl": 294,
+      "ins": "451(ii)",
+      "name": "Pentapotassium triphosphate",
+      "function": "Texturizer acidity regulator, texturizer, sequestrant stabilizer, Emulsifier, water retention"
+    },
+    {
+      "sl": 295,
+      "ins": "452",
+      "name": "Polyphosphates",
+      "function": "Agent acidity regulator, texturizer, sequestrant stabilizer, Emulsifier, water retention"
+    },
+    {
+      "sl": 296,
+      "ins": "452(i)",
+      "name": "Sodium polyphosphate",
+      "function": "Agent acidity regulator, texturizer, sequestrant stabilizer, Emulsifier, water retention"
+    },
+    {
+      "sl": 297,
+      "ins": "452(ii)",
+      "name": "Potassium Polyphosphate",
+      "function": "Agent Emulsifier, Stabilizer, acidity regulator, raising agent, Sequestrant, water retention"
+    },
+    {
+      "sl": 298,
+      "ins": "452(iii)",
+      "name": "Sodium calcium polyphosphate",
+      "function": "Agent Emulsifier, Stabilizer, acidity regulator, raising agent"
+    },
+    {
+      "sl": 299,
+      "ins": "452(iv)",
+      "name": "Calcium polyphosphates",
+      "function": "Sequestrant, water retention Agent Emulsifier, Stabilizer, acidity regulator, raising agent, water retention"
+    },
+    {
+      "sl": 300,
+      "ins": "452(v)",
+      "name": "Ammonium polyphosphates",
+      "function": "Agent"
+    },
+    {
+      "sl": 301,
+      "ins": "458",
+      "name": "Gamma Cyclodextrin",
+      "function": "Stabilizer, binder"
+    },
+    {
+      "sl": 302,
+      "ins": "459",
+      "name": "Beta-cyclodextrin",
+      "function": "Stabilizer, binder Emulsifier, dispersing agent"
+    },
+    {
+      "sl": 303,
+      "ins": "460",
+      "name": "Cellulose",
+      "function": "anticaking agent, texturizer Emulsifier, dispersing agent"
+    },
+    {
+      "sl": 304,
+      "ins": "460(i)",
+      "name": "Microcystalline cellulose",
+      "function": "anticaking agent Emulsifier dispersing agent"
+    },
+    {
+      "sl": 305,
+      "ins": "460(ii)",
+      "name": "Powdered cellulose",
+      "function": "anticaking agent Thickener, Emulsifier"
+    },
+    {
+      "sl": 306,
+      "ins": "461",
+      "name": "Methyl cellulose",
+      "function": "Stabilizer"
+    },
+    {
+      "sl": 307,
+      "ins": "462",
+      "name": "Ethyl cellulose",
+      "function": "Binder, filler Thickener, Emulsifier"
+    },
+    {
+      "sl": 308,
+      "ins": "463",
+      "name": "Hydroxypropyl cellulose",
+      "function": "Stabilizer Thickener, Emulsifier"
+    },
+    {
+      "sl": 309,
+      "ins": "464",
+      "name": "Hydroxypropyl methyl cellulose",
+      "function": "Stabilizer Thickener antifoaming agent"
+    },
+    {
+      "sl": 310,
+      "ins": "465",
+      "name": "Methyl ethyl cellulose",
+      "function": "Emulsifier, stabilizer Thickener"
+    },
+    {
+      "sl": 311,
+      "ins": "466",
+      "name": "Sodium carboxymethyl cellulose",
+      "function": "Stabilizer Thickener, Emulsifier"
+    },
+    {
+      "sl": 312,
+      "ins": "467",
+      "name": "Ethyl hydroxyethyl cellulose",
+      "function": "Stabilizer"
+    },
+    {
+      "sl": 313,
+      "ins": "468",
+      "name": "Croscaramellose",
+      "function": "Stabilizer, binder Sodium carboxymethyl cellulose"
+    },
+    {
+      "sl": 314,
+      "ins": "469",
+      "name": "enzymatically hydrolysed",
+      "function": "Thickener, stabilizer Salts of fatty acids (with base Al, Emulsifier, Stabilizer",
+      "needs_review": true
+    },
+    {
+      "sl": 315,
+      "ins": "470",
+      "name": "Ca, Na, Mg, K, and NH4)",
+      "function": "anticaking agent Mono-and di-glycerides of fatty"
+    },
+    {
+      "sl": 316,
+      "ins": "471",
+      "name": "acids",
+      "function": "Emulsifier, Stabilizer Acetic and fatty acid esters of           Emulsifier, Stabilizer",
+      "needs_review": true
+    },
+    {
+      "sl": 317,
+      "ins": "472a",
+      "name": "glycerol",
+      "function": "Sequestrant Lactic and fatty acid esters of           Emulsifier, Stabilizer",
+      "needs_review": true
+    },
+    {
+      "sl": 318,
+      "ins": "472b",
+      "name": "glycerol",
+      "function": "Sequestrant Citric and fatty acid esters of           Emulsifier, Stabilizer",
+      "needs_review": true
+    },
+    {
+      "sl": 319,
+      "ins": "472c",
+      "name": "glycerol",
+      "function": "Sequestrant Tartaric acid esters of mono and          Emulsifier, Stabilizer",
+      "needs_review": true
+    },
+    {
+      "sl": 320,
+      "ins": "472d",
+      "name": "diglycerides of fatty acids",
+      "function": "Sequestrant Emulsifier, Stabilizer, Diacetyltartric and fatty acid ester of",
+      "needs_review": true
+    },
+    {
+      "sl": 321,
+      "ins": "472e",
+      "name": "glycerol",
+      "function": "Sequestrant Mixed tartaric, acetic and fatty          Emulsifier, Stabilizers",
+      "needs_review": true
+    },
+    {
+      "sl": 322,
+      "ins": "472f",
+      "name": "acid esters of glycerol",
+      "function": "Sequestrant Emulsifier, Stabilizer",
+      "needs_review": true
+    },
+    {
+      "sl": 323,
+      "ins": "472g",
+      "name": "Succinylated monoglycerides",
+      "function": "Sequestrant Emulsifier, Stabilizer"
+    },
+    {
+      "sl": 324,
+      "ins": "473",
+      "name": "Sucrose esters of fatty acids",
+      "function": "Sequestrant Emulsifier, Stabilizer"
+    },
+    {
+      "sl": 325,
+      "ins": "474",
+      "name": "Sucroglycerides",
+      "function": "Sequestrant"
+    },
+    {
+      "sl": 326,
+      "ins": "475",
+      "name": "Polyglycerol esters of fatty acid",
+      "function": "Emulsifier, Stabilizer, Sequestrant Polyglycerol esters of interesteri-   Emulsifier"
+    },
+    {
+      "sl": 327,
+      "ins": "476",
+      "name": "fied ricinoleic acid",
+      "function": "Sequestrant Propylene glycol esters of fatty      Emulsifier, Stabilizer",
+      "needs_review": true
+    },
+    {
+      "sl": 328,
+      "ins": "477",
+      "name": "Acids",
+      "function": "Sequestrant Lactylated fatty acid esters of       Emulsifier, Stabilizer"
+    },
+    {
+      "sl": 329,
+      "ins": "478",
+      "name": "glycerol and propylene glycol",
+      "function": "Sequestrant Thermally oxidized soya bean oil with mono-and di-glycerides       Emulsifier, Stabilizer",
+      "needs_review": true
+    },
+    {
+      "sl": 330,
+      "ins": "479",
+      "name": "Thermally oxidized soya bean oil interacted with mono- and diglycerides of fatty acids",
+      "function": "Sequestrant",
+      "note": "name reconstructed from wrapped lines"
+    },
+    {
+      "sl": 331,
+      "ins": "480",
+      "name": "Dioctyl sodium sulphosuccinate",
+      "function": "Emulsifier, wetting agent"
+    },
+    {
+      "sl": 332,
+      "ins": "481",
+      "name": "Sodium lactylate",
+      "function": "Emulsifier, Stabilizer"
+    },
+    {
+      "sl": 333,
+      "ins": "481(i)",
+      "name": "Sodium stearoyl lactylates",
+      "function": "Emulsifier, Stabilizer"
+    },
+    {
+      "sl": 334,
+      "ins": "481(ii)",
+      "name": "Sodium oleyl lactylate",
+      "function": "Emulsifier, Stabilizer"
+    },
+    {
+      "sl": 335,
+      "ins": "482",
+      "name": "Calcium lactylates",
+      "function": "Emulsifier, Stabilizer"
+    },
+    {
+      "sl": 336,
+      "ins": "482(i)",
+      "name": "Calcium stearoyl lactylate",
+      "function": "Emulsifier, Stabilizer"
+    },
+    {
+      "sl": 337,
+      "ins": "482(ii)",
+      "name": "Calcium oleyl lactylates",
+      "function": "Emulsifier, Stabilizer"
+    },
+    {
+      "sl": 338,
+      "ins": "483",
+      "name": "Stearyl tartrate",
+      "function": "Flour treatment agent"
+    },
+    {
+      "sl": 339,
+      "ins": "484",
+      "name": "Stearyl citrate",
+      "function": "Emulsifier, sequestrant"
+    },
+    {
+      "sl": 340,
+      "ins": "485",
+      "name": "Sodium stearoyl fumarate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 341,
+      "ins": "486",
+      "name": "Calcium stearoyl fumarate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 342,
+      "ins": "487",
+      "name": "Sodium laurylsulphate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 343,
+      "ins": "488",
+      "name": "Ethoxylated mono-and di-glycerides",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 344,
+      "ins": "489",
+      "name": "Methyl glucoside-coconut oil ester",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 345,
+      "ins": "491",
+      "name": "Sorbitan monostearate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 346,
+      "ins": "492",
+      "name": "Sorbitan tristearate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 347,
+      "ins": "493",
+      "name": "Sorbitan monolaurate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 348,
+      "ins": "494",
+      "name": "Sorbitan monooleate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 349,
+      "ins": "495",
+      "name": "Sorbitan monopalmitate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 350,
+      "ins": "496",
+      "name": "Sorbitan trioleate",
+      "function": "Stabilizer, Emulsifier acidity regulator, raising agent"
+    },
+    {
+      "sl": 351,
+      "ins": "500",
+      "name": "Sodium carbonates",
+      "function": "anticaking agent acidity regluator, raising agent"
+    },
+    {
+      "sl": 352,
+      "ins": "500(i)",
+      "name": "Sodium carbonate",
+      "function": "anticaking agent acidity regulator, raising agent"
+    },
+    {
+      "sl": 353,
+      "ins": "500(ii)",
+      "name": "Sodium hydrogen carbonate",
+      "function": "anticaking agent acidity regulator, raising agent"
+    },
+    {
+      "sl": 354,
+      "ins": "500(iii)",
+      "name": "Sodium sesquicarbonate",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 355,
+      "ins": "501",
+      "name": "Potassium carbonates",
+      "function": "acidity regulator, stabilizer"
+    },
+    {
+      "sl": 356,
+      "ins": "501(i)",
+      "name": "Potassium carbonate",
+      "function": "acidity regulator, stabilizer"
+    },
+    {
+      "sl": 357,
+      "ins": "501(ii)",
+      "name": "Potassium hydrogen carbonate",
+      "function": "acidity regulator, stabilizer"
+    },
+    {
+      "sl": 358,
+      "ins": "503",
+      "name": "Ammonium carbonates",
+      "function": "acidity regulator, raising agent"
+    },
+    {
+      "sl": 359,
+      "ins": "503(i)",
+      "name": "Ammonium carbonate",
+      "function": "acidity regulator, raising agent"
+    },
+    {
+      "sl": 360,
+      "ins": "503(ii)",
+      "name": "Ammonium hydrogen carbonate",
+      "function": "acidity regulator, raising agent acidity regulator, anticaking"
+    },
+    {
+      "sl": 361,
+      "ins": "504",
+      "name": "Magnesium carbonates",
+      "function": "agent, colour retention agent acidity regulator, anticaking"
+    },
+    {
+      "sl": 362,
+      "ins": "504(i)",
+      "name": "Magnesium carbonate",
+      "function": "agent, colour retention agent acidity regulator, anticaking"
+    },
+    {
+      "sl": 363,
+      "ins": "504(ii)",
+      "name": "Magnesium hydrogen carbonate",
+      "function": "agent, colour retention agent"
+    },
+    {
+      "sl": 364,
+      "ins": "505",
+      "name": "Ferrous carbonate",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 365,
+      "ins": "507",
+      "name": "Hydrochloric acid",
+      "function": "acidity regulator acid"
+    },
+    {
+      "sl": 366,
+      "ins": "508",
+      "name": "Potassium chloride",
+      "function": "gelling agent"
+    },
+    {
+      "sl": 367,
+      "ins": "509",
+      "name": "Calcium chloride",
+      "function": "firming agent"
+    },
+    {
+      "sl": 368,
+      "ins": "510",
+      "name": "Ammonium chloride",
+      "function": "flour treatment agent"
+    },
+    {
+      "sl": 369,
+      "ins": "511",
+      "name": "Magnesium chloride",
+      "function": "firming agent Antioxidant, colour retention"
+    },
+    {
+      "sl": 370,
+      "ins": "512",
+      "name": "Stannous chloride",
+      "function": "Agent"
+    },
+    {
+      "sl": 371,
+      "ins": "513",
+      "name": "Sulphuric acid",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 372,
+      "ins": "514",
+      "name": "Sodium sulphates",
+      "function": "acidity regulator Dough conditioner"
+    },
+    {
+      "sl": 373,
+      "ins": "515",
+      "name": "Potassium sulphates",
+      "function": "Acidity regulator"
+    },
+    {
+      "sl": 374,
+      "ins": "516",
+      "name": "Calcium Sulphate",
+      "function": "Sequestrant, firming agent"
+    },
+    {
+      "sl": 375,
+      "ins": "517",
+      "name": "Ammonium sulphate",
+      "function": "Flour treatment agent, stabilizer"
+    },
+    {
+      "sl": 376,
+      "ins": "518",
+      "name": "Magnesium sulphate",
+      "function": "firming agent"
+    },
+    {
+      "sl": 377,
+      "ins": "519",
+      "name": "Cupric sulphate",
+      "function": "colour fixative, preservative"
+    },
+    {
+      "sl": 378,
+      "ins": "520",
+      "name": "Aluminium sulphate",
+      "function": "firming agent"
+    },
+    {
+      "sl": 379,
+      "ins": "521",
+      "name": "Aluminium sodium Sulphate",
+      "function": "firming agent"
+    },
+    {
+      "sl": 380,
+      "ins": "522",
+      "name": "Aluminium potassium Sulphate",
+      "function": "Acidity regulator, stabilizer"
+    },
+    {
+      "sl": 381,
+      "ins": "523",
+      "name": "Aluminium ammonium Sulphate",
+      "function": "Stabilizer, firming agent"
+    },
+    {
+      "sl": 382,
+      "ins": "524",
+      "name": "Sodium hydroxide",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 383,
+      "ins": "525",
+      "name": "Potassium hydroxide",
+      "function": "acidity regulator"
+    },
+    {
+      "sl": 384,
+      "ins": "526",
+      "name": "Calcium hydroxide",
+      "function": "acidity regulator, firming agent"
+    },
+    {
+      "sl": 385,
+      "ins": "527",
+      "name": "Ammonium hydroxide",
+      "function": "acidity regulator acidity regulator, colour"
+    },
+    {
+      "sl": 386,
+      "ins": "528",
+      "name": "Magnesium hydroxide",
+      "function": "retention agent acidity regulator, colour"
+    },
+    {
+      "sl": 387,
+      "ins": "529",
+      "name": "Calcium oxide",
+      "function": "retention agent"
+    },
+    {
+      "sl": 388,
+      "ins": "530",
+      "name": "Magnesium oxide",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 389,
+      "ins": "535",
+      "name": "Sodium ferrocyanide",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 390,
+      "ins": "536",
+      "name": "Potassium ferrocyanide",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 391,
+      "ins": "537",
+      "name": "Ferrous hexacyanomanganate",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 392,
+      "ins": "538",
+      "name": "Calcium ferrocyanide",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 393,
+      "ins": "539",
+      "name": "Sodium thiosulphate",
+      "function": "antioxidant, sequestrant"
+    },
+    {
+      "sl": 394,
+      "ins": "541",
+      "name": "Sodium aluminium phosphate",
+      "function": "acidity regulator, emulsifier"
+    },
+    {
+      "sl": 395,
+      "ins": "541(i)",
+      "name": "Sodium aluminium phosphate-acidic",
+      "function": "acidity regulator, emulsifier"
+    },
+    {
+      "sl": 396,
+      "ins": "541(ii)",
+      "name": "Sodium aluminium phosphate-basic",
+      "function": "acidity regulator, emulsifier Bone phosphate (essentially calcium   Emulsifier, anticaking agent"
+    },
+    {
+      "sl": 397,
+      "ins": "542",
+      "name": "phosphate, tribasic)",
+      "function": "water retention agent",
+      "needs_review": true
+    },
+    {
+      "sl": 398,
+      "ins": "550",
+      "name": "Sodium silicates",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 399,
+      "ins": "550(i)",
+      "name": "Sodium silicate",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 400,
+      "ins": "550(ii)",
+      "name": "Sodium metasilicate",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 401,
+      "ins": "551",
+      "name": "Silicon dioxide, amorphous",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 402,
+      "ins": "552",
+      "name": "Calcium silicate",
+      "function": "anticaking agent anticaking agent, dusting"
+    },
+    {
+      "sl": 403,
+      "ins": "553",
+      "name": "Magnesium silicates",
+      "function": "Powder anticaking agent, dusting"
+    },
+    {
+      "sl": 404,
+      "ins": "553(i)",
+      "name": "Magnesium silicate",
+      "function": "Powder anticaking agent, dusting"
+    },
+    {
+      "sl": 405,
+      "ins": "553(ii)",
+      "name": "Magnesium trisilicate",
+      "function": "Powder anticaking agent, dusting"
+    },
+    {
+      "sl": 406,
+      "ins": "553(iii)",
+      "name": "Talc",
+      "function": "Powder"
+    },
+    {
+      "sl": 407,
+      "ins": "554",
+      "name": "Sodium aluminosilicate",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 408,
+      "ins": "555",
+      "name": "Potassium aluminium silicate",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 409,
+      "ins": "556",
+      "name": "Calcium aluminium silicate",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 410,
+      "ins": "557",
+      "name": "Zinc silicate",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 411,
+      "ins": "558",
+      "name": "Bentonite",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 412,
+      "ins": "559",
+      "name": "Aluminium silicate",
+      "function": "anticaking agent"
+    },
+    {
+      "sl": 413,
+      "ins": "560",
+      "name": "Potassium silicate",
+      "function": "anticaking agent foam stabilizer, glazing agent"
+    },
+    {
+      "sl": 414,
+      "ins": "570",
+      "name": "Fatty acids",
+      "function": "antifoaming agent"
+    },
+    {
+      "sl": 415,
+      "ins": "574",
+      "name": "Gluconic acid (D-)",
+      "function": "acidity regulator, raising agent"
+    },
+    {
+      "sl": 416,
+      "ins": "575",
+      "name": "Glucono delta-lactone",
+      "function": "acidity regulator, raising agent"
+    },
+    {
+      "sl": 417,
+      "ins": "576",
+      "name": "Sodium gluconate",
+      "function": "Sequestrant"
+    },
+    {
+      "sl": 418,
+      "ins": "577",
+      "name": "Potassium gluconate",
+      "function": "Sequestrant"
+    },
+    {
+      "sl": 419,
+      "ins": "578",
+      "name": "Calcium gluconate",
+      "function": "acidity regluator, firming agent"
+    },
+    {
+      "sl": 420,
+      "ins": "579",
+      "name": "Ferrous gluconate",
+      "function": "Colour retention agent"
+    },
+    {
+      "sl": 421,
+      "ins": "580",
+      "name": "Magnesium gluconate",
+      "function": "acidity regulator, firming agent"
+    },
+    {
+      "sl": 422,
+      "ins": "585",
+      "name": "Ferrous lactate",
+      "function": "colour retention agent colour retention agent"
+    },
+    {
+      "sl": 423,
+      "ins": "586",
+      "name": "4-Hexylresorcinol",
+      "function": "Antioxidant"
+    },
+    {
+      "sl": 424,
+      "ins": "620",
+      "name": "Glutamic acid (L (+)-)",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 425,
+      "ins": "621",
+      "name": "Monosodium glutamate",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 426,
+      "ins": "622",
+      "name": "Monopotassium glutamate",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 427,
+      "ins": "623",
+      "name": "Calcium glutamate",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 428,
+      "ins": "624",
+      "name": "Monoammonium glutamate",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 429,
+      "ins": "625",
+      "name": "Magnesium glutamate",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 430,
+      "ins": "626",
+      "name": "Guanylic acid",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 431,
+      "ins": "627",
+      "name": "Disodium 5'-guanylate",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 432,
+      "ins": "628",
+      "name": "Dipotassium 5'-guanylate",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 433,
+      "ins": "629",
+      "name": "Calcium 5'-guanylate",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 434,
+      "ins": "630",
+      "name": "Inosinic acid",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 435,
+      "ins": "631",
+      "name": "Disodium 5'-inosinate",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 436,
+      "ins": "632",
+      "name": "Potassium Inosate",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 437,
+      "ins": "633",
+      "name": "Calcium 5'-inosinate",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 438,
+      "ins": "634",
+      "name": "Calcium 5'-ribonucleotides",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 439,
+      "ins": "635",
+      "name": "Disodium 5'-ribonucleotides",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 440,
+      "ins": "636",
+      "name": "Maltol",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 441,
+      "ins": "637",
+      "name": "Ethyl maltol",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 442,
+      "ins": "638",
+      "name": "Sodium L-Aspartate",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 443,
+      "ins": "639",
+      "name": "DL-Alanine",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 444,
+      "ins": "640",
+      "name": "Glycine",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 445,
+      "ins": "641",
+      "name": "L-Leucine",
+      "function": "flavour enhancer"
+    },
+    {
+      "sl": 446,
+      "ins": "642",
+      "name": "Lysin hydrochloride",
+      "function": "flavour enhancer antifoaming agent, anticaking"
+    },
+    {
+      "sl": 447,
+      "ins": "900a",
+      "name": "Polydimethylsiloxane",
+      "function": "agent, emulsifier"
+    },
+    {
+      "sl": 448,
+      "ins": "900b",
+      "name": "Methylphenylpolysiloxane",
+      "function": "antifoaming agent"
+    },
+    {
+      "sl": 449,
+      "ins": "901",
+      "name": "Beeswax, white and yellow",
+      "function": "glazing agent, release agent"
+    },
+    {
+      "sl": 450,
+      "ins": "902",
+      "name": "Candeilla Wax",
+      "function": "glazing agent"
+    },
+    {
+      "sl": 451,
+      "ins": "903",
+      "name": "Carnaubawax",
+      "function": "glazing agent"
+    },
+    {
+      "sl": 452,
+      "ins": "904",
+      "name": "Shellac",
+      "function": "glazing agent glazing agent, release agent"
+    },
+    {
+      "sl": 453,
+      "ins": "905a",
+      "name": "Mineral oil, food grade",
+      "function": "sealing agent glazing agent, release agent"
+    },
+    {
+      "sl": 454,
+      "ins": "905b",
+      "name": "Petrolatum Petroleumielly",
+      "function": "sealing agent"
+    },
+    {
+      "sl": 455,
+      "ins": "905c",
+      "name": "Petroleum wax",
+      "function": "glazing agent, release agent, sealing agent"
+    },
+    {
+      "sl": 456,
+      "ins": "905c(i)",
+      "name": "Microcrystallinewax",
+      "function": "glazing agent"
+    },
+    {
+      "sl": 457,
+      "ins": "905c(ii)",
+      "name": "Paraffin wax",
+      "function": "glazing agent"
+    },
+    {
+      "sl": 458,
+      "ins": "906",
+      "name": "Benzoin gum",
+      "function": "glazing agent"
+    },
+    {
+      "sl": 459,
+      "ins": "907",
+      "name": "Hydrogenated poly-1 decene",
+      "function": "glazing agent"
+    },
+    {
+      "sl": 460,
+      "ins": "908",
+      "name": "Rice bran wax",
+      "function": "glazing agent"
+    },
+    {
+      "sl": 461,
+      "ins": "909",
+      "name": "Spermaceti wax",
+      "function": "glazing agent"
+    },
+    {
+      "sl": 462,
+      "ins": "910",
+      "name": "Wax esters",
+      "function": "glazing agent"
+    },
+    {
+      "sl": 463,
+      "ins": "911",
+      "name": "Methyl esters of fatty acids",
+      "function": "glazing agent"
+    },
+    {
+      "sl": 464,
+      "ins": "913",
+      "name": "Lanolin",
+      "function": "glazing agent Glycerol-, methyl-, or penta-"
+    },
+    {
+      "sl": 465,
+      "ins": "915",
+      "name": "erithrytol esters of colophane",
+      "function": "glazing agent",
+      "needs_review": true
+    },
+    {
+      "sl": 466,
+      "ins": "916",
+      "name": "Calcium iodate",
+      "function": "flour treatment agent"
+    },
+    {
+      "sl": 467,
+      "ins": "917",
+      "name": "Potassium iodate",
+      "function": "flour treatment agent"
+    },
+    {
+      "sl": 468,
+      "ins": "918",
+      "name": "Nitrogen oxide",
+      "function": "flour treatment agent"
+    },
+    {
+      "sl": 469,
+      "ins": "919",
+      "name": "Nitrosyl chloride",
+      "function": "flour treatment agent L-Cysteine and its hydrochlorides-"
+    },
+    {
+      "sl": 470,
+      "ins": "920",
+      "name": "sodium and potassium salts",
+      "function": "flour treatment agent L-Cysteine and its hydrochlorides-",
+      "needs_review": true
+    },
+    {
+      "sl": 471,
+      "ins": "921",
+      "name": "sodium and potassium salts",
+      "function": "flour treatment agent",
+      "needs_review": true
+    },
+    {
+      "sl": 472,
+      "ins": "922",
+      "name": "Potassium persulphate",
+      "function": "flour treatment agent"
+    },
+    {
+      "sl": 473,
+      "ins": "923",
+      "name": "Ammonium persulphate",
+      "function": "flour treatment agent"
+    },
+    {
+      "sl": 474,
+      "ins": "924a",
+      "name": "Potassium bromate",
+      "function": "flour treatment agent"
+    },
+    {
+      "sl": 475,
+      "ins": "924b",
+      "name": "Calcium bromate",
+      "function": "flour treatment agent"
+    },
+    {
+      "sl": 476,
+      "ins": "925",
+      "name": "Chlorine",
+      "function": "flour treatment agent"
+    },
+    {
+      "sl": 477,
+      "ins": "926",
+      "name": "Chlorine dioxide",
+      "function": "flour treatment agent"
+    },
+    {
+      "sl": 478,
+      "ins": "927a",
+      "name": "Azodicarbonamide",
+      "function": "flour treatment agent"
+    },
+    {
+      "sl": 479,
+      "ins": "927b",
+      "name": "Carbamide (urea)",
+      "function": "flour treatment agent flour treatment agent"
+    },
+    {
+      "sl": 480,
+      "ins": "928",
+      "name": "Benzoyl peroxide",
+      "function": "Preservative"
+    },
+    {
+      "sl": 481,
+      "ins": "929",
+      "name": "Acetone peroxide",
+      "function": "flour treatment agent"
+    },
+    {
+      "sl": 482,
+      "ins": "930",
+      "name": "Calcium peroxide",
+      "function": "flour treatment agent"
+    },
+    {
+      "sl": 483,
+      "ins": "938",
+      "name": "Argon",
+      "function": "packing gas"
+    },
+    {
+      "sl": 484,
+      "ins": "939",
+      "name": "Helium",
+      "function": "packing gas"
+    },
+    {
+      "sl": 485,
+      "ins": "940",
+      "name": "Dichlorodifluoromethane",
+      "function": "Propellant, liquid freezant"
+    },
+    {
+      "sl": 486,
+      "ins": "941",
+      "name": "Nitrogen",
+      "function": "Packing gas, freezant"
+    },
+    {
+      "sl": 487,
+      "ins": "942",
+      "name": "Nitrous oxide",
+      "function": "Propellant"
+    },
+    {
+      "sl": 488,
+      "ins": "943a",
+      "name": "Butane",
+      "function": "Propellant"
+    },
+    {
+      "sl": 489,
+      "ins": "943b",
+      "name": "Isobutane",
+      "function": "Propellant"
+    },
+    {
+      "sl": 490,
+      "ins": "944",
+      "name": "Propane",
+      "function": "Propellant"
+    },
+    {
+      "sl": 491,
+      "ins": "945",
+      "name": "Chloropentafluoroethane",
+      "function": "Propellant"
+    },
+    {
+      "sl": 492,
+      "ins": "946",
+      "name": "Octafluorocyclobutane",
+      "function": "Propellant"
+    },
+    {
+      "sl": 493,
+      "ins": "948",
+      "name": "Oxygen",
+      "function": "packing gas"
+    },
+    {
+      "sl": 494,
+      "ins": "950",
+      "name": "Acesulfame potassium",
+      "function": "Sweetener, flavour enhancer"
+    },
+    {
+      "sl": 495,
+      "ins": "951",
+      "name": "Aspartame",
+      "function": "Sweetener, flavour enhancer"
+    },
+    {
+      "sl": 496,
+      "ins": "952",
+      "name": "Cyclamic acid (and Na, K, Ca Salts)",
+      "function": "Sweetener Sweetener, anticaking agent"
+    },
+    {
+      "sl": 497,
+      "ins": "953",
+      "name": "Isomalt (isomaltitol)",
+      "function": "Sweetener, anticaking agent, bulking agent, glazing agent"
+    },
+    {
+      "sl": 498,
+      "ins": "954",
+      "name": "Saccharin (and Na, K, Ca salts)",
+      "function": "Sweetener"
+    },
+    {
+      "sl": 499,
+      "ins": "955",
+      "name": "Sucralose (trichlorogalactosucrose)",
+      "function": "Sweetener"
+    },
+    {
+      "sl": 500,
+      "ins": "956",
+      "name": "(omitted in source list)",
+      "function": "",
+      "note": "row shown as omitted in the Compendium"
+    },
+    {
+      "sl": 501,
+      "ins": "957",
+      "name": "Thaumatin",
+      "function": "Sweetener, flavour enhancer"
+    },
+    {
+      "sl": 502,
+      "ins": "958",
+      "name": "Glycyrrhizin",
+      "function": "Sweetener, flavour enhancer"
+    },
+    {
+      "sl": 503,
+      "ins": "959",
+      "name": "Neohesperidine dihydrochalcone",
+      "function": "Sweetener"
+    },
+    {
+      "sl": 504,
+      "ins": "960",
+      "name": "Stevioside",
+      "function": "Sweetener"
+    },
+    {
+      "sl": 505,
+      "ins": "964",
+      "name": "Polyglycitol syrup",
+      "function": "Sweetener"
+    },
+    {
+      "sl": 506,
+      "ins": "965",
+      "name": "Maltitol and matitol Syrup",
+      "function": "Sweetener, stabilizer, emulsifier"
+    },
+    {
+      "sl": 507,
+      "ins": "966",
+      "name": "Lactitol",
+      "function": "Sweetener, texturizer Sweetener, humectant"
+    },
+    {
+      "sl": 508,
+      "ins": "967",
+      "name": "Xylitol",
+      "function": "stabilizer, Emulsifier, thickener Sweetener, flavour enhancer"
+    },
+    {
+      "sl": 509,
+      "ins": "968",
+      "name": "Erythritol",
+      "function": "Humectant"
+    },
+    {
+      "sl": 510,
+      "ins": "999",
+      "name": "Qulillaia extracts",
+      "function": "foaming agent"
+    },
+    {
+      "sl": 511,
+      "ins": "1000",
+      "name": "Cholic acid",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 512,
+      "ins": "1001",
+      "name": "Choline salts and esters",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 513,
+      "ins": "1001(i)",
+      "name": "Choline acentate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 514,
+      "ins": "1001(ii)",
+      "name": "Choline carbonate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 515,
+      "ins": "1001(iii)",
+      "name": "Choline chloride",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 516,
+      "ins": "1001(iv)",
+      "name": "Choline citrate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 517,
+      "ins": "1001(v)",
+      "name": "Choline tartrate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 518,
+      "ins": "1001(vi)",
+      "name": "Choline lactate",
+      "function": "Emulsifier"
+    },
+    {
+      "sl": 519,
+      "ins": "1100",
+      "name": "Amylases",
+      "function": "flour treatment agent flour treatment agent, stabilizer"
+    },
+    {
+      "sl": 520,
+      "ins": "1101",
+      "name": "Proteases",
+      "function": "tenderizer, flavour enhancer flour treatment agent, stabilizer"
+    },
+    {
+      "sl": 521,
+      "ins": "1101(i)",
+      "name": "Protease",
+      "function": "tenderizer, flavour enhancer flour treatment agent, stabilizer, flour treatment agent, bulking agent, bodying agent, clarifying agent, dispersing colour stabilizer, colloidal, Humectant, Wetting agent, Supplementary List-Modified Starches Dextrins, roasted starch white Distarch phosphate esterified with Starch acetate esterified with Starch acetate esterified with Stabilizer, thickener, binder"
+    }
+  ]
+}
