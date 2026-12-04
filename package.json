@@ -3,11 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "description": "Scan an Indian packaged-food label and get an FSSAI-based Green/Yellow/Red verdict",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "test:engine": "node server/classifier/run_tests.js",
     "test:server": "npm --prefix server test",
-    "test": "npm run test:engine && npm run test:server",
-    "start": "node server/index.js"
+    "test": "npm run test:engine && npm run test:server && npm run test:client",
+    "start": "node server/index.js",
+    "test:client": "npm --prefix client test"
   }
 }
