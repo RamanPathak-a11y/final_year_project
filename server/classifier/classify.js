@@ -10,7 +10,12 @@ const NAME = ['green', 'yellow', 'red'];
 function loadData(dir) {
   dir = dir || process.env.DATA_DIR || path.join(__dirname, 'datasets');
   const rd = (f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+  // Open Food Facts snapshot: optional. Identification only; it never decides a status or a colour.
+  const rdOpt = (f) => (fs.existsSync(path.join(dir, f)) ? rd(f) : null);
   return {
+    off: rdOpt('off_ingredients_identification.json'),
+    offAdditives: rdOpt('off_additives_names.json'),
+    offMap: rdOpt('off_processing_map.json'),
     additives: rd('additives.json').additives,
     ingredients: rd('ingredients.json').ingredients,
     thresholds: rd('nutrient_thresholds.json'),
@@ -30,6 +35,10 @@ function wordRe(alias) {
   if (!reCache.has(alias)) reCache.set(alias, new RegExp('(^|[^a-z0-9])' + esc(alias) + '(?:s|es)?($|[^a-z0-9])', 'i'));
   return reCache.get(alias);
 }
+// Name key for Open Food Facts lookups: lower-case, accents stripped, punctuation collapsed to single spaces.
+// Shared by tools/build_off_index.js so index keys and label text are normalised the same way.
+const normName = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  .replace(/[^a-z0-9]+/g, ' ').trim();
 const ncode = (s) => String(s || '').toLowerCase().replace(/\s+/g, '');
 const codeVariants = (s) => { const a = ncode(s); return [...new Set([a, a.replace(/[()]/g, '')])]; };
 
@@ -108,7 +117,14 @@ function buildIndex(data) {
   const ingAliases = [];
   for (const g of data.ingredients) for (const al of g.aliases) ingAliases.push([al.toLowerCase(), g]);
   ingAliases.sort((x, y) => y[0].length - x[0].length);
-  return { byCode, names, insByCode, ingAliases };
+  // Open Food Facts lookups (null when the snapshot is absent).
+  const offLookup = data.off && data.off.lookup ? data.off.lookup : null;
+  const offEntries = data.off && data.off.entries ? data.off.entries : null;
+  const offAdditiveByName = data.offAdditives && data.offAdditives.byName ? data.offAdditives.byName : null;
+  // The processing map counts only after the owner has approved it.
+  const offMarkers = data.offMap && data.offMap._meta && data.offMap._meta.approved_by_owner === true && Array.isArray(data.offMap.entries)
+    ? data.offMap.entries.filter((e) => e && e.off_id && e.marker) : [];
+  return { byCode, names, insByCode, ingAliases, offLookup, offEntries, offAdditiveByName, offMarkers };
 }
 
 // ---------- label parsing ----------
@@ -231,8 +247,17 @@ const GENERAL_ANTICAKING = ['salt', 'onion powder', 'garlic powder', 'fruit powd
 
 function evaluateAdditive(item, ctx) {
   const { data, idx, prodCodes, carryCodes, input } = ctx;
-  const found = findAdditive(item, idx);
+  let found = findAdditive(item, idx);
+  // An additive named without a number: Open Food Facts supplies the INS code; the status still comes from FSSAI data.
+  if (!found && !item.code) {
+    const code = offAdditiveCode(item.text, idx);
+    if (code) {
+      item = Object.assign({}, item, { code, codeVia: 'open_food_facts' });
+      found = findAdditive(item, idx);
+    }
+  }
   const out = { label: item.text, code: item.code || null, className: item.className || null, position: item.position };
+  if (item.codeVia) out.codeVia = item.codeVia;
   let entry = found && found.entry;
   let insRow = null;
   if (item.code) for (const v of codeVariants(item.code)) if (!insRow && idx.insByCode.has(v)) insRow = idx.insByCode.get(v);
@@ -366,6 +391,32 @@ function additiveLayer(items, ctx) {
   return { items: evals, summary, color };
 }
 
+// ---------- Open Food Facts identification (identifies only; never judges) ----------
+// Keys tried in order: the text, the text without bracketed parts, then a simple singular.
+function offKeys(text) {
+  const base = String(text || '');
+  const keys = [normName(base), normName(base.replace(/\(.*?\)/g, ' '))];
+  for (const k of [...keys]) if (k.endsWith('s') && k.length > 4) keys.push(k.slice(0, -1));
+  return [...new Set(keys.filter((k) => k.length >= 3))];
+}
+function offIdentify(text, idx) {
+  if (!idx.offLookup || !idx.offEntries) return null;
+  for (const k of offKeys(text)) {
+    const id = idx.offLookup[k];
+    const e = id && idx.offEntries[id];
+    if (e) {
+      const parent = e.parents && e.parents[0] && idx.offEntries[e.parents[0]];
+      return { id, name: e.name, parents: e.parents || [], category: parent ? parent.name : null };
+    }
+  }
+  return null;
+}
+function offAdditiveCode(text, idx) {
+  if (!idx.offAdditiveByName) return null;
+  for (const k of offKeys(text)) if (idx.offAdditiveByName[k]) return idx.offAdditiveByName[k];
+  return null;
+}
+
 const INFORMATIONAL = new Set(['neutral', 'dairy_fat', 'whole_natural_ingredient', 'whole_grain', 'acidulant', 'dairy_derivative', 'protein_isolate',
   'processing_aid', 'protein_additive', 'dairy_derivative/protein_isolate']);
 function ingredientLayer(items, idx, topLevelCount) {
@@ -391,7 +442,12 @@ function ingredientLayer(items, idx, topLevelCount) {
         rec.layerColor = 'yellow'; if (LEVEL.yellow > LEVEL[color]) color = 'yellow';
         reasons.push({ color: 'yellow', text: best.canonical_name + ' (moderate-risk ingredient)' });
       }
-    } else { rec.status = 'unclassified'; }
+    } else {
+      // Not in ingredients.json: try Open Food Facts identification. Identified items get no colour.
+      const off = offIdentify(it.text, idx);
+      if (off) Object.assign(rec, { status: 'identified_off', offId: off.id, offName: off.name, offParents: off.parents, offCategory: off.category });
+      else rec.status = 'unclassified';
+    }
     out.push(rec);
   }
   const unclassified = out.filter((o) => o.status === 'unclassified').length;
@@ -406,6 +462,18 @@ function processingLayer(addEvals, ingItems, data, idx) {
       if (c === 'Sweetener' && e.artificial) m = 'artificial_sweetener';
       if (c === 'Colour' && !e.artificial) m = 'artificial_colour';
       if (m) hit.add(m);
+    }
+  }
+  // Open Food Facts identified items: only through the owner-approved map, matched at the id or an ancestor.
+  for (const g of ingItems) {
+    if (g.status !== 'identified_off' || !idx.offMarkers || !idx.offMarkers.length) continue;
+    const ids = [g.offId, ...(g.offParents || [])];
+    for (const m of idx.offMarkers) {
+      if (!ids.includes(m.off_id)) continue;
+      if ((data.markers.marker_categories || []).some((mk) => mk.marker_category === m.marker)) {
+        hit.add(m.marker);
+        g.processingMarker = m.marker;
+      }
     }
   }
   for (const g of ingItems) {
@@ -427,6 +495,17 @@ function classify(input, data, idx) {
   const prodCodes = productCodes(input, data);
   const carryCodes = input.componentCategories || null;
   const parsed = parseLabel(input.ingredientsText);
+  // A plain list item that is not in ingredients.json but is an additive name in Open Food Facts
+  // (e.g. "Monosodium Glutamate") is checked as an additive, against the FSSAI tables.
+  if (idx.offAdditiveByName) {
+    parsed.items = parsed.items.map((it) => {
+      if (it.type !== 'unknown') return it;
+      const t = String(it.text || '').toLowerCase();
+      if (idx.ingAliases.some(([al]) => wordRe(al).test(t))) return it;
+      const code = offAdditiveCode(it.text, idx);
+      return code ? { type: 'additive', text: it.text, code, codeVia: 'open_food_facts', className: null, position: it.position } : it;
+    });
+  }
   const ctx = { data, idx, prodCodes, carryCodes, input, cleaned: parsed.cleaned };
   const nutrition = nutritionLayer(input, data);
   const additives = additiveLayer(parsed.items, ctx);
@@ -456,4 +535,4 @@ function classify(input, data, idx) {
   return { overall, layers, reasons, nutrition, additives, ingredients, processing, confidence, productCodes: prodCodes };
 }
 
-module.exports = { loadData, buildIndex, classify, parseLabel, NAME };
+module.exports = { loadData, buildIndex, classify, parseLabel, NAME, normName };

@@ -54,7 +54,7 @@ OVERALL: YELLOW   nutrition=green additives=green ingredients=yellow   processin
     150d     Sulphite Ammonia Caramel           permitted  50,000 mg/kg [note_127] - 14.1.4
     211      Sodium Benzoate (via BENZOATES gro permitted  600 mg/kg (as benzoic acid, via BENZOATES group) [note_13,note_123] - 14.1.4
   Ingredients: Carbonated Water=?, Sugar=moderate, Caffeine=?, Added Flavours=uncertain_opaque
-  Confidence: partial (thresholds verified: false, unverified additives: 0, unclassified ingredients: 2/4)
+  Confidence: partial (thresholds verified: false, unverified additives: 0, unclassified ingredients: 0/4)
   PASS  150d permitted with a limit
   PASS  211 permitted with a limit
   PASS  338 resolved through the PHOSPHATES group, with a limit or an honest no-row result
@@ -86,7 +86,7 @@ OVERALL: RED   nutrition=green additives=red ingredients=yellow   processing=Pro
     924a     Potassium Bromate                  prohibited
     471      Mono- and Diglycerides of Fatty Ac no_row_for_category
   Ingredients: Refined Wheat Flour (Maida)=moderate, Water=?, Yeast=?, Sugar=moderate, Iodised Salt=low, Edible Vegetable Oil=uncertain_opaque
-  Confidence: partial (thresholds verified: false, unverified additives: 1, unclassified ingredients: 2/6)
+  Confidence: partial (thresholds verified: false, unverified additives: 1, unclassified ingredients: 0/6)
   PASS  overall red from the additive layer
   PASS  potassium bromate prohibited
   PASS  nutrition layer alone is green
@@ -116,7 +116,7 @@ OVERALL: GREEN   nutrition=green additives=green ingredients=green   processing=
   Nutrition: Added sugar 0 g Low | Saturated fat 3.8 g Moderate | Sodium 1 mg Low
   Additives:
   Ingredients: Almonds=?
-  Confidence: partial (thresholds verified: false, unverified additives: 0, unclassified ingredients: 1/1)
+  Confidence: partial (thresholds verified: false, unverified additives: 0, unclassified ingredients: 0/1)
   PASS  579 kcal does not trigger red
 ==============================================================================
 H. Frozen pizza, carry-over (constructed)  [constructed]
@@ -130,7 +130,7 @@ OVERALL: YELLOW   nutrition=green additives=yellow ingredients=yellow   processi
     330      Citric Acid                        no_row_for_category
     110      Sunset Yellow FCF                  permitted_via_carry_over  100 mg/kg - 12.6
   Ingredients: Pizza Base=moderate, Refined Wheat Flour (Maida)=moderate, Yeast=?, Palm Oil=high, Salt=low, Processed Cheese=moderate, Milk Solids=low, Vegetable Fat=?, Tomato Sauce=?, Tomato Puree=low, Sugar=moderate
-  Confidence: partial (thresholds verified: false, unverified additives: 1, unclassified ingredients: 3/11)
+  Confidence: partial (thresholds verified: false, unverified additives: 1, unclassified ingredients: 0/11)
   PASS  451(i) permitted via the cheese component
   PASS  202 permitted via the cheese component
   PASS  no false "banned" outcome
@@ -156,7 +156,7 @@ OVERALL: YELLOW   nutrition=yellow additives=yellow ingredients=green   processi
     451(i)   Pentasodium Triphosphate           permitted  9,000 mg/kg (via PHOSPHATES group) [note_33] - 1.6.4
     110      Sunset Yellow FCF                  permitted_with_conditions  100 mg/kg [note_3] - 1.6
   Ingredients: Cheese=?, Milk Solids=low
-  Confidence: partial (thresholds verified: false, unverified additives: 1, unclassified ingredients: 1/2)
+  Confidence: partial (thresholds verified: false, unverified additives: 1, unclassified ingredients: 0/2)
   PASS  colour row for cheese is surface-treatment only, so it is a condition, not plain permission
   PASS  condition text is shown
 ==============================================================================

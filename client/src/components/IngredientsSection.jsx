@@ -40,6 +40,8 @@ export default function IngredientsSection({ result }) {
                 <span className="xsmall faint" title={i.offId || ''}>
                   {' '}
                   identified via Open Food Facts{i.offName ? `: ${i.offName}` : ''}
+                  {i.offCategory ? ` (${i.offCategory})` : ''}
+                  {i.processingMarker ? ` · counts as ${pretty(i.processingMarker).toLowerCase()}` : ''}
                 </span>
               )}
               {i.rationale && <span className="ing-why xsmall faint">{i.rationale}</span>}

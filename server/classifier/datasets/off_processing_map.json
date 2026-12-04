@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "purpose": "Which ingredients identified through Open Food Facts count as a processing marker. They raise the processing badge only; they never change the Green/Yellow/Red colour.",
+    "match": "An entry applies when an ingredient's Open Food Facts id, or one of its ancestor ids, equals off_id.",
+    "marker_categories": "Each marker must be a marker_category that already exists in processing_markers.json.",
+    "approved_by_owner": false,
+    "approval_note": "DRAFT written by the build assistant. The engine ignores this whole file until the project owner reviews every entry and sets approved_by_owner to true (and fills approved_on).",
+    "approved_on": null,
+    "drafted_on": "2026-12-05",
+    "source_snapshot": "off_ingredients_identification.json (Open Food Facts ingredients taxonomy retrieved 2026-12-04)"
+  },
+  "entries": [
+    { "off_id": "en:glucose-syrup", "marker": "refined_carbohydrate_filler", "rationale": "Starch broken down industrially into a sugar syrup; a cheap added sugar and bulking agent." },
+    { "off_id": "en:glucose-fructose-syrup", "marker": "refined_carbohydrate_filler", "rationale": "Industrial sugar syrup made from starch (covers high fructose corn syrup as a child)." },
+    { "off_id": "en:corn-syrup", "marker": "refined_carbohydrate_filler", "rationale": "Starch-derived sugar syrup used as an added sweetener and filler." },
+    { "off_id": "en:invert-sugar", "marker": "refined_carbohydrate_filler", "rationale": "Sucrose split into glucose and fructose by acid or enzyme; an industrially processed added sugar." },
+    { "off_id": "en:maltodextrin", "marker": "refined_carbohydrate_filler", "rationale": "Starch hydrolysed into a powder; used as a filler and thickener with no kitchen equivalent." },
+    { "off_id": "en:dextrose", "marker": "refined_carbohydrate_filler", "rationale": "Refined glucose made from starch, added for sweetness and bulk." },
+    { "off_id": "en:modified-starch", "marker": "modified_starch_processing_aid", "rationale": "Starch chemically or physically altered to change texture; covers modified corn starch as a child." },
+    { "off_id": "en:soy-protein-isolate", "marker": "protein_isolate", "rationale": "Protein extracted and purified from soy; an industrial ingredient, not a whole food." },
+    { "off_id": "en:whey-protein-isolate", "marker": "protein_isolate", "rationale": "Purified milk protein fraction made by industrial filtration." },
+    { "off_id": "en:pea-protein-isolate", "marker": "protein_isolate", "rationale": "Protein extracted and purified from peas." },
+    { "off_id": "en:milk-protein-isolate", "marker": "protein_isolate", "rationale": "Purified milk protein fraction made by industrial filtration." },
+    { "off_id": "en:wheat-protein-isolate", "marker": "protein_isolate", "rationale": "Protein extracted and purified from wheat." },
+    { "off_id": "en:rice-protein-isolate", "marker": "protein_isolate", "rationale": "Protein extracted and purified from rice." },
+    { "off_id": "en:hydrolysed-vegetable-protein", "marker": "protein_isolate", "rationale": "Plant protein broken down by acid or enzymes, mainly to add savoury flavour." },
+    { "off_id": "en:hydrolysed-protein", "marker": "protein_isolate", "rationale": "Protein broken down by acid or enzymes; covers hydrolysed soy, corn, pea and milk protein as children." },
+    { "off_id": "en:hydrogenated-oil", "marker": "non_dairy_industrial_fat", "rationale": "Oil hardened by hydrogenation; partial hydrogenation is the main source of industrial trans fat." },
+    { "off_id": "en:hydrogenated-fat", "marker": "non_dairy_industrial_fat", "rationale": "Fat hardened by hydrogenation; an industrial fat and a possible trans fat source." }
+  ],
+  "not_included_for_owner_to_decide": [
+    "en:vegetable-fat: generic 'vegetable fat' is often palm-based or hydrogenated in Indian packs, but the name alone does not say so. Left out until the owner decides.",
+    "en:mechanically-separated-meat: no matching marker category exists in processing_markers.json yet."
+  ]
+}

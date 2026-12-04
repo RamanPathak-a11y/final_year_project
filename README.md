@@ -35,7 +35,8 @@ A BTech final-year project. Mobile-first web app: open it in a phone browser, ta
 3. **You check the text.** Nothing is analysed until you've seen and corrected the ingredient list and the nutrition values and picked the product type.
 4. **A three-part verdict.** Nutrition, additives and ingredients each get a colour; the overall verdict is the worst of the three, and every flag shows the rule behind it.
 5. **Reference values for every nutrient.** Each row shows the provisional "High" cut-off for that product type, the FSSAI daily reference and the share of it. For added sugar the app shows both the FSSAI 50 g reference and the ICMR-NIN 2024 guidance. Every number comes from the dataset files, never from UI code.
-6. **Optional account.** Sign up to keep a history of your scans (the text and verdict only; photos are never saved). You can always scan without an account.
+6. **Processed ingredients identified.** Ingredients missing from the curated list (for example whey protein isolate or hydrolysed corn protein) are identified through an Open Food Facts snapshot, and additives printed by name only (for example "monosodium glutamate") get their INS code from it. Open Food Facts only identifies; the colour still comes from the FSSAI data.
+7. **Optional account.** Sign up to keep a history of your scans (the text and verdict only; photos are never saved). You can always scan without an account.
 
 ---
 
@@ -69,6 +70,7 @@ The decision engine is a dependency-free Node module, [`server/classifier/classi
 | **Additives** | Each INS code or name is matched to the FSSAI additive tables, then to the limit row for the product's FSSAI category, including carry-over from components. Colours are a closed list (regulation 3.1.2), so an unlisted synthetic colour is prohibited. Other classes are not closed lists, so "no row in the dataset" is **never reported as a ban**. |
 | **Ingredients** | Dictionary match with top-3 weighting: a high-concern ingredient in the first three is red, later it is yellow. Sub-ingredients of a compound ingredient never count as top 3. |
 | **Processing** | A separate badge from distinct processing markers (5 or more = ultra-processed). It is shown on its own and does not set the colour. |
+| **Open Food Facts fallback** | Order: `ingredients.json` first, then the Open Food Facts snapshot, then "unclassified". An identified item gets the status `identified_off` and **no colour**; it stops counting as unclassified. It can raise the processing badge only through `off_processing_map.json`, and only after the project owner has approved that map. |
 | **Overall** | The worst of the three layers, with the reasons listed worst first. |
 
 Additive statuses keep the engine's own vocabulary: `permitted`, `permitted_via_carry_over`, `permitted_with_conditions`, `permitted_general_regulation`, `listed_in_related_category`, `no_row_for_category`, `identified_unverified`, `unrecognized`, `not_permitted_in_category`, `prohibited`, `not_permitted`. The result screen explains the three yellow ones that people often mistake for bans.
@@ -112,6 +114,8 @@ No Python anywhere in the project.
 ├── CLAUDE.md                 build plan (phases, rules, acceptance criteria)
 ├── HANDOFF.md                locked design decisions and corrections for the engine
 ├── .env.example              every environment variable, documented
+├── tools/
+│   └── build_off_index.js    builds the Open Food Facts snapshot (run by hand: npm run build:off)
 ├── docs/
 │   ├── ocr-results.md        log for tuning OCR thresholds against real photos
 │   └── screenshots/
@@ -125,7 +129,7 @@ No Python anywhere in the project.
 │   │   ├── imageGuard.js     size, mime and magic-byte checks
 │   │   ├── auth/             password hashing, session cookies
 │   │   └── store/            account store: MongoDB and in-memory
-│   ├── classifier/           decision engine, 9 datasets, regression suite (run_tests.js, labels.js)
+│   ├── classifier/           decision engine, 9 FSSAI datasets + Open Food Facts snapshot, regression suite
 │   ├── scripts/gemini-smoke.js   manual check against the real Gemini API
 │   └── test/                 API, extract and auth tests
 └── client/
@@ -198,14 +202,14 @@ All settings are environment variables; see [`.env.example`](.env.example).
 ```bash
 npm test                      # everything below, in order
 npm run test:engine           # decision engine regression suite: 29 checks
-npm run test:server           # API tests: 39
+npm run test:server           # API and engine-extension tests: 52
 npm run test:client           # client unit and UI tests: 74
 ```
 
 | Suite | What it covers |
 |---|---|
 | **Engine** (29 checks) | Real noodles label plus constructed cases: carry-over, closed colour list, prohibited substances, dahi preservative rule, energy never driving colour. These assertions are never weakened to make a change pass. |
-| **Server** (39) | `/api/analyze` returns the engine result unchanged; readable 400s; 413 for oversize bodies; rate limits; `/api/meta` numbers trace to the datasets; Gemini route with a **mocked** client (valid, malformed, `[unclear]`, oversize, wrong magic bytes, daily cap, timeout, retry); accounts (hashing, cookies, duplicate email, same message for wrong password and unknown email, users see only their own scans, cross-site guard, accounts switched off). |
+| **Server** (52) | `/api/analyze` returns the engine result unchanged; readable 400s; 413 for oversize bodies; rate limits; `/api/meta` numbers trace to the datasets; Gemini route with a **mocked** client (valid, malformed, `[unclear]`, oversize, wrong magic bytes, daily cap, timeout, retry); accounts (hashing, cookies, duplicate email, same message for wrong password and unknown email, users see only their own scans, cross-site guard, accounts switched off); Open Food Facts fallback (identified, mapped through the id or an ancestor, not mapped, not found, map ignored until approved, colours of every original test label unchanged, additive INS code by name). |
 | **Client** (74) | Ingredient normaliser (the bulleted noodles list parses exactly like test A), nutrition parser (messy OCR, kJ, salt to sodium, per-serving), confidence scoring, nutrition reference rows (sodium 1000 mg: "High above 900 mg", 50% of 2000 mg), Gemini text round-trip, verdict banner, consent dialog, a full UI walkthrough of test A against the real server, and register, sign-in and history flows. |
 
 CI and tests need **no Gemini key and no database**.
@@ -250,7 +254,7 @@ curl -s -X POST http://localhost:5000/api/analyze \
 - **FSSAI**: Food Safety and Standards (Food Products Standards and Food Additives) Regulations, Appendix A and Annexure 1 (Compendium, December 2022), and the labelling regulation's daily reference values (Regulation 5(3)(b)). Hand-entered rows were checked against their cited PDF pages; 1,206 limit rows were extracted by a table parser and are marked `auto_extracted`. Details are in [`HANDOFF.md`](HANDOFF.md).
 - **ICMR-NIN Dietary Guidelines for Indians 2024**: guideline notes for added sugar and salt.
 - **Draft FSSAI HFSS front-of-pack proposal**: the per-100 g "High" cut-offs, which are **provisional** until the final rule is published.
-- **Open Food Facts**: contains information from Open Food Facts, available under the [Open Database Licence (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). The identification snapshot is still being built (see the roadmap).
+- **Open Food Facts**: contains information from Open Food Facts, available under the [Open Database Licence (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). The ingredient and additive taxonomies are turned into a static snapshot (`server/classifier/datasets/off_*.json`, about 0.8 MB, 5,975 ingredients and 663 additive names) by `npm run build:off`; each file records its source URL, retrieval date and SHA-256. The app never calls Open Food Facts at request time, and deploys never rebuild the snapshot. Because the snapshot is an adapted database published in a public repository, ODbL share-alike terms may apply to it; the owner is confirming the licensing position with their guide.
 
 ---
 
@@ -261,7 +265,7 @@ curl -s -X POST http://localhost:5000/api/analyze \
 - **Nutrition "High" cut-offs are provisional**, reconstructed from the draft FSSAI HFSS proposal, and shown as such.
 - **The datasets are not the full regulation.** `no_row_for_category` means the dataset has no row, not that the additive is banned; `unrecognized` means the data has no answer.
 - **The added-sugar reference is not settled.** FSSAI labelling uses 50 g a day; ICMR-NIN 2024 says under 5% of energy (about 25 g). Both are shown until one is chosen and cited.
-- **Ingredient dictionary gaps**: 39 curated ingredients so far, with no Hindi or regional aliases yet.
+- **Ingredient dictionary gaps**: 39 curated ingredients, backed by the Open Food Facts snapshot for identification only. No Hindi or regional aliases yet, and the Open Food Facts files have English names but no synonyms, so names like "ajinomoto" or "hydrolysed groundnut protein" are not matched.
 - **Free hosting sleeps when idle**, so the first request after a pause can be slow.
 - **No password reset or Google sign-in yet.**
 
@@ -278,7 +282,7 @@ curl -s -X POST http://localhost:5000/api/analyze \
 | 4. Self-hosted Tesseract, preprocessing, confidence scoring | Done; thresholds still need tuning on 10+ real photos ([docs/ocr-results.md](docs/ocr-results.md)) |
 | 5. Gemini fallback reader with consent | Done; needs a key for live use |
 | Accounts, saved history, landing page and dark design | Done |
-| 6. Open Food Facts identification backup | In progress |
+| 6. Open Food Facts identification backup | Done; `off_processing_map.json` awaits the owner's approval before it affects the processing badge |
 | 7. CI on GitHub Actions | Next |
 | 8. Deploy on Render with a public HTTPS link | Next |
 | 9. Real-label testing, final HFSS cut-offs, MongoDB for the datasets | After launch |

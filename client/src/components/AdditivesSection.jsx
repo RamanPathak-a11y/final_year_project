@@ -46,6 +46,7 @@ export default function AdditivesSection({ result }) {
                   <code>{e.status}</code>
                   {e.limits && e.limits.length > 0 && <span> · Limit: {e.limits.join('; ')}</span>}
                 </span>
+                {e.codeVia === 'open_food_facts' && <span className="xsmall faint">Printed without a number; the INS code was found via Open Food Facts.</span>}
                 {e.detail && <span className="xsmall faint">{e.detail}</span>}
                 {e.condition && <span className="xsmall faint">Condition: {e.condition}</span>}
               </li>
